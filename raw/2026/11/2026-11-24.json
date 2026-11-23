@@ -1,0 +1,146 @@
+{
+  "report_date": "2026-11-24",
+  "timezone": "Asia/Shanghai",
+  "collection_window": {
+    "primary_start": "2026-11-23T08:00:00+08:00",
+    "supplement_start": "2026-11-17T08:00:00+08:00",
+    "note": "优先最近一日的消息；仅公布日期的来源按原文日期展示，不推定发布时分。"
+  },
+  "collection_summary": {
+    "total_items": 6,
+    "categories": {
+      "AI 大模型与 Agent": 2,
+      "精密自动化与半导体装备": 1,
+      "运动控制与机器视觉": 1,
+      "工业软件与智能制造": 1,
+      "GitHub 值得关注的开源项目": 1
+    },
+    "high_priority_items": 5,
+    "high_priority_rule": "相关性 ≥ 4/5",
+    "media_reports": 1
+  },
+  "items": [
+    {
+      "id": "20261124-gemini-files",
+      "title": "Gemini API 支持按页、单元格范围和时间片读取文件",
+      "category": "AI 大模型与 Agent",
+      "source": "Google DeepMind",
+      "source_type": "official_announcement",
+      "published_at": "2026-11-23",
+      "event_time": "11 月 23 日公布并开放 API 功能",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/",
+      "summary": "上传文件后，Agent 可指定 PDF 页码、工作表单元格或音视频片段。Google 表示按模型实际检查的部分计算输入 token。",
+      "keywords": [
+        "文件切片",
+        "RAG",
+        "多模态"
+      ],
+      "technical_value": "内网知识库可借鉴这个接口：让检索返回页码或单元格坐标，再读取对应原文。用同一组故障问题比较答案引用准确率与输入量。",
+      "relevance_score": 5,
+      "confidence": "high",
+      "status": "官方已公布"
+    },
+    {
+      "id": "20261124-chatgpt-evals",
+      "title": "OpenAI 公布 ChatGPT 版 GPT-6.2 的指令遵循评测",
+      "category": "AI 大模型与 Agent",
+      "source": "OpenAI",
+      "source_type": "official_system_card",
+      "published_at": "2026-11-23",
+      "event_time": "11 月 23 日发布系统卡；对照组为 10 月 7 日版 GPT-6 Sol",
+      "url": "https://deploymentsafety.openai.com/gpt-6-2-chatgpt/gpt-6-2-chatgpt.pdf",
+      "summary": "系统卡披露两项走势不同的结果：指定合规用例通过率由 76.6% 升至 78.1%，可控性用例通过率由 60.6% 降至 48.6%。这是 ChatGPT 版本的厂商评测。",
+      "keywords": [
+        "模型评测",
+        "指令遵循",
+        "回归测试"
+      ],
+      "technical_value": "评估代码 Agent 时，可分别统计“修好缺陷”和“只改允许的文件”两项通过率，避免总分掩盖越界修改。",
+      "relevance_score": 4,
+      "confidence": "high",
+      "status": "官方已公布"
+    },
+    {
+      "id": "20261124-elephantech",
+      "title": "Elephantech 公布玻璃通孔填铜与铜铜键合展项",
+      "category": "精密自动化与半导体装备",
+      "source": "Elephantech",
+      "source_type": "official_announcement",
+      "published_at": "2026-11-20",
+      "event_time": "计划于 12 月 9–11 日在东京 SEMICON Japan 展出",
+      "url": "https://elephantech.com/en/news/semicon-japan-2026/",
+      "summary": "公司预告将展示纳米铜沉积、玻璃通孔（TGV）填铜和铜铜键合技术，面向先进封装的细间距互连与热管理。",
+      "keywords": [
+        "先进封装",
+        "TGV",
+        "铜铜键合"
+      ],
+      "technical_value": "评估设备适配性时，可向厂商索取样品的孔径、填充缺陷和键合截面数据，并核对检测条件。",
+      "relevance_score": 3,
+      "confidence": "high",
+      "status": "官方展前预告，尚待展示"
+    },
+    {
+      "id": "20261124-evision",
+      "title": "Allied Vision 发布 eVision 26.10，增加线检测与掩膜填孔",
+      "category": "运动控制与机器视觉",
+      "source": "Allied Vision",
+      "source_type": "official_announcement",
+      "published_at": "2026-11-18",
+      "event_time": "11 月 18 日宣布新版可下载",
+      "url": "https://www.alliedvision.com/en/company/news/view/now-available-allied-visions-evision-machine-vision-software-release-26-10",
+      "summary": "EasyImage 新增线检测和填孔，Studio 加入 RTSP 视频流等工具。原 Euresys Open eVision 的安装目录和技术标识也有调整。",
+      "keywords": [
+        "机器视觉",
+        "C#",
+        "划痕检测",
+        "部署"
+      ],
+      "technical_value": "对 Windows x64 上的 C# 视觉 DLL，先在干净工控机验证依赖加载，再用有反光和划痕的留样比较误检率、漏检率与处理耗时。",
+      "relevance_score": 5,
+      "confidence": "high",
+      "status": "官方已公布"
+    },
+    {
+      "id": "20261124-rockwell",
+      "title": "罗克韦尔演示 FactoryTalk Conductor 的工业 AI 工作流",
+      "category": "工业软件与智能制造",
+      "source": "Manufacturing Dive",
+      "source_type": "industry_media",
+      "published_at": "2026-11-23",
+      "event_time": "10 月下旬首次介绍；11 月波士顿 Automation Fair 展示；按报道计划 2027 年第一季度提供",
+      "url": "https://www.manufacturingdive.com/news/how-rockwell-automation-evolving-digital-age-plcs-ai-orchestration/875468/",
+      "summary": "展会报道介绍了用自然语言发起工程任务的演示。首批计划连接的软件包括 Logix Echo、Emulate3D 和 FactoryTalk Optix。",
+      "keywords": [
+        "虚拟调试",
+        "工业AI",
+        "回归测试"
+      ],
+      "technical_value": "为仿真回归平台设计一个可验收的流程：同一测试编号关联控制程序版本、仿真输入、执行日志和断言结果，再检验 Agent 能否准确定位失败步骤。",
+      "relevance_score": 4,
+      "confidence": "medium",
+      "status": "行业媒体现场报道，供货时间为计划"
+    },
+    {
+      "id": "20261124-opencode",
+      "title": "OpenCode 2.4.0 支持由 MCP 事件触发自动化任务",
+      "category": "GitHub 值得关注的开源项目",
+      "source": "OpenCode / anomalyco",
+      "source_type": "official_github_release",
+      "published_at": "2026-11-23",
+      "event_time": "11 月 23 日发布 v2.4.0",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.0",
+      "summary": "项目加入自动化任务，可通过定时器、cron 或 MCP 服务事件触发提示词、脚本或命令，并在 /automation 中管理。",
+      "keywords": [
+        "开源",
+        "Agent",
+        "MCP",
+        "自动化"
+      ],
+      "technical_value": "设备测试结束后，可让只读分析任务处理已落盘的 CSV；用测试编号去重，让重复事件复用同一份报告。",
+      "relevance_score": 5,
+      "confidence": "high",
+      "status": "官方已公布"
+    }
+  ]
+}
