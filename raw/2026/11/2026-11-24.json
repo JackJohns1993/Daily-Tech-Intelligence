@@ -7,16 +7,18 @@
     "note": "优先最近一日的消息；仅公布日期的来源按原文日期展示，不推定发布时分。"
   },
   "collection_summary": {
-    "total_items": 8,
+    "total_items": 11,
     "categories": {
       "精密自动化与半导体装备": 2,
       "AI 大模型与 Agent": 2,
       "运动控制与机器视觉": 1,
       "工业软件与智能制造": 1,
       "GitHub 值得关注的开源项目": 1,
-      "科技界动态": 1
+      "科技界动态": 1,
+      "精密制造与装备论文": 2,
+      "国际贸易政策变化": 1
     },
-    "high_priority_items": 6,
+    "high_priority_items": 9,
     "high_priority_rule": "相关性 ≥ 4/5",
     "media_reports": 2
   },
@@ -185,6 +187,69 @@
       "relevance_score": 3,
       "confidence": "high",
       "status": "董事会决定已由公司正式公告确认"
+    },
+    {
+      "id": "20261124-xy-stage",
+      "title": "XY 纳米定位台：同时测量平移与偏航",
+      "category": "精密制造与装备论文",
+      "source": "Hao Sun 等，Precision Engineering",
+      "source_type": "journal_article",
+      "published_at": "已在线；卷期为 2027-01（第 103 卷）",
+      "event_time": "专题选读，实验日期未披露",
+      "url": "https://doi.org/10.1016/j.precisioneng.2026.11.003",
+      "summary": "作者用直角簧片柔性铰链降低两轴串扰，对称布置电容传感器，同时估计平移和偏航，再以前馈与反馈抑制压电迟滞和振荡。",
+      "conclusion": "作者认为结构解耦与偏航测量应配合设计。样机 X、Y 方向耦合位移分别占对应行程的 0.35% 和 0.29%，混合控制响应时间为 46 ms。",
+      "keywords": [
+        "压电平台",
+        "偏航",
+        "柔性铰链"
+      ],
+      "technical_value": "贴装验证台可分别做单轴往返，同时记录另一轴位移和台面偏航，判断误差来自串扰还是姿态变化。",
+      "relevance_score": 5,
+      "confidence": "high",
+      "status": "已发表；依据公开摘要提炼"
+    },
+    {
+      "id": "20261124-wafer-ff",
+      "title": "晶圆台：让前馈补偿随工作位置变化",
+      "category": "精密制造与装备论文",
+      "source": "Tao Liu、Kaiming Yang、Sen Lu、Yu Zhu，Precision Engineering",
+      "source_type": "journal_article",
+      "published_at": "2026 年（第 102 卷，258–273 页）",
+      "event_time": "专题选读，多芯片曝光轨迹实验日期未披露",
+      "url": "https://doi.org/10.1016/j.precisioneng.2026.06.015",
+      "summary": "作者用时空基函数描述随位置变化的前馈控制器，再用实际轨迹数据和高斯–牛顿迭代辨识参数，减少对高精度对象模型的依赖。",
+      "conclusion": "晶圆台实验覆盖了不同曝光位置、芯片尺寸与轨迹参数。作者报告这些条件下跟踪性能得到改善，公开摘要未给出统一降幅。",
+      "keywords": [
+        "晶圆台",
+        "前馈控制",
+        "轨迹跟踪"
+      ],
+      "technical_value": "在龙门平台上以相同速度和加速度回放同一轨迹，仅改变起始位置。若误差随位置稳定复现，再用未参与拟合的位置检验补偿效果。",
+      "relevance_score": 5,
+      "confidence": "high",
+      "status": "已发表；依据公开摘要提炼"
+    },
+    {
+      "id": "20261124-eu-2288",
+      "title": "欧盟更新两用物项出口管制清单，涉及半导体制造和光刻设备",
+      "category": "国际贸易政策变化",
+      "source": "欧盟官方公报，授权条例 (EU) 2026/2288",
+      "source_type": "official_regulation",
+      "published_at": "2026-11-19",
+      "event_time": "2026-09-14 通过；2026-11-20 起生效",
+      "url": "https://data.europa.eu/eli/reg_del/2026/2288/oj",
+      "summary": "欧盟以新版附件 I 替换条例 (EU) 2021/821 的出口管制清单。新版 3B001 涵盖符合技术描述的半导体制造设备，其中列有光刻设备。",
+      "conclusion": "本次确认的变化是适用清单换版；具体机型是否受控须按新版条目和设备规格判断。",
+      "keywords": [
+        "欧盟",
+        "出口管制",
+        "半导体装备"
+      ],
+      "technical_value": "设备选型或跨境交付时，可将型号、光刻方式、关键参数与所用清单版本一起记录，供出口分类复核。",
+      "relevance_score": 4,
+      "confidence": "high",
+      "status": "已生效"
     }
   ]
 }
