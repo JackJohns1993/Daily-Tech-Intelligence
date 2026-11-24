@@ -7,13 +7,14 @@
     "note": "优先最近一日的消息；仅公布日期的来源按原文日期展示，不推定发布时分。"
   },
   "collection_summary": {
-    "total_items": 7,
+    "total_items": 8,
     "categories": {
       "精密自动化与半导体装备": 2,
       "AI 大模型与 Agent": 2,
       "运动控制与机器视觉": 1,
       "工业软件与智能制造": 1,
-      "GitHub 值得关注的开源项目": 1
+      "GitHub 值得关注的开源项目": 1,
+      "科技界动态": 1
     },
     "high_priority_items": 6,
     "high_priority_rule": "相关性 ≥ 4/5",
@@ -163,6 +164,27 @@
       "relevance_score": 5,
       "confidence": "high",
       "status": "官方已公布"
+    },
+    {
+      "id": "20261124-nvidia-ceo",
+      "title": "英伟达董事会恢复黄仁勋总裁、CEO 和董事职务",
+      "category": "科技界动态",
+      "source": "NVIDIA 投资者关系",
+      "source_type": "official_announcement",
+      "published_at": "2026-11-23",
+      "event_time": "2026-11-23，公告称即刻生效",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/default.aspx",
+      "summary": "英伟达宣布董事会已恢复黄仁勋的总裁、首席执行官及董事职务，决定即刻生效。",
+      "keywords": [
+        "英伟达",
+        "黄仁勋",
+        "CEO",
+        "公司治理"
+      ],
+      "technical_value": "对使用 NVIDIA GPU 的实验室，这条人事公告可作为供应商跟踪记录。评估本地推理环境是否需要调整，仍应查具体 GPU、驱动和软件支持公告。",
+      "relevance_score": 3,
+      "confidence": "high",
+      "status": "董事会决定已由公司正式公告确认"
     }
   ]
 }
