@@ -7,19 +7,61 @@
     "note": "优先最近一日的消息；仅公布日期的来源按原文日期展示，不推定发布时分。"
   },
   "collection_summary": {
-    "total_items": 6,
+    "total_items": 7,
     "categories": {
+      "精密自动化与半导体装备": 2,
       "AI 大模型与 Agent": 2,
-      "精密自动化与半导体装备": 1,
       "运动控制与机器视觉": 1,
       "工业软件与智能制造": 1,
       "GitHub 值得关注的开源项目": 1
     },
-    "high_priority_items": 5,
+    "high_priority_items": 6,
     "high_priority_rule": "相关性 ≥ 4/5",
-    "media_reports": 1
+    "media_reports": 2
   },
   "items": [
+    {
+      "id": "20261124-protec-hbm",
+      "title": "行业媒体报道三星追加 HBM 临时贴合设备订单",
+      "category": "精密自动化与半导体装备",
+      "source": "Industrial Gemba",
+      "source_type": "industry_media",
+      "published_at": "2026-11-22",
+      "event_time": "据报道，Protec 于 11 月 19 日接单，11 月 20 日披露合同。",
+      "url": "https://industrialgemba.com/samsung-orders-additional-protec-bonding-equipment-for-hbm-expansion/",
+      "secondary_source_url": "https://www.thelec.net/news/articleView.html?idxno=15806",
+      "summary": "媒体援引 Protec 披露称，三星追加半导体设备订单，金额为 234.1 亿韩元。报道将其识别为最终键合前用于芯片对准与临时贴合的设备。",
+      "keywords": [
+        "HBM",
+        "临时贴合",
+        "对准",
+        "键合设备"
+      ],
+      "technical_value": "在贴装验证台上可分别测量对准后、临时贴合后和最终键合后的 X/Y/θ 偏差，区分视觉定位误差、贴合位移与后续工艺漂移。",
+      "relevance_score": 5,
+      "confidence": "medium",
+      "status": "媒体援引公司披露；本次未取得合同原文，设备用途按媒体报道标注。"
+    },
+    {
+      "id": "20261124-elephantech",
+      "title": "Elephantech 公布玻璃通孔填铜与铜铜键合展项",
+      "category": "精密自动化与半导体装备",
+      "source": "Elephantech",
+      "source_type": "official_announcement",
+      "published_at": "2026-11-20",
+      "event_time": "计划于 12 月 9–11 日在东京 SEMICON Japan 展出",
+      "url": "https://elephantech.com/en/news/semicon-japan-2026/",
+      "summary": "公司预告将展示纳米铜沉积、玻璃通孔（TGV）填铜和铜铜键合技术，面向先进封装的细间距互连与热管理。",
+      "keywords": [
+        "先进封装",
+        "TGV",
+        "铜铜键合"
+      ],
+      "technical_value": "评估设备适配性时，可向厂商索取样品的孔径、填充缺陷和键合截面数据，并核对检测条件。",
+      "relevance_score": 3,
+      "confidence": "high",
+      "status": "官方展前预告，尚待展示"
+    },
     {
       "id": "20261124-gemini-files",
       "title": "Gemini API 支持按页、单元格范围和时间片读取文件",
@@ -59,26 +101,6 @@
       "relevance_score": 4,
       "confidence": "high",
       "status": "官方已公布"
-    },
-    {
-      "id": "20261124-elephantech",
-      "title": "Elephantech 公布玻璃通孔填铜与铜铜键合展项",
-      "category": "精密自动化与半导体装备",
-      "source": "Elephantech",
-      "source_type": "official_announcement",
-      "published_at": "2026-11-20",
-      "event_time": "计划于 12 月 9–11 日在东京 SEMICON Japan 展出",
-      "url": "https://elephantech.com/en/news/semicon-japan-2026/",
-      "summary": "公司预告将展示纳米铜沉积、玻璃通孔（TGV）填铜和铜铜键合技术，面向先进封装的细间距互连与热管理。",
-      "keywords": [
-        "先进封装",
-        "TGV",
-        "铜铜键合"
-      ],
-      "technical_value": "评估设备适配性时，可向厂商索取样品的孔径、填充缺陷和键合截面数据，并核对检测条件。",
-      "relevance_score": 3,
-      "confidence": "high",
-      "status": "官方展前预告，尚待展示"
     },
     {
       "id": "20261124-evision",
