@@ -1,0 +1,242 @@
+{
+  "report_date": "2026-11-26",
+  "timezone": "Asia/Shanghai",
+  "collection_window": {
+    "primary_start": "2026-11-25T08:00:00+08:00",
+    "supplement_start": "2026-11-19T08:00:00+08:00",
+    "end": "2026-11-26T08:00:00+08:00",
+    "note": "原文仅有日期时保留日期精度；专题选读单列。"
+  },
+  "collection_summary": {
+    "total": 10,
+    "news": 9,
+    "papers": 1,
+    "high_value": 7,
+    "high_value_threshold": 4,
+    "by_category": {
+      "精密自动化与半导体装备": 3,
+      "AI 大模型与 Agent": 1,
+      "运动控制与机器视觉": 2,
+      "工业软件与智能制造": 1,
+      "科技界动态": 1,
+      "精密制造与装备论文": 1,
+      "GitHub 值得关注的开源项目": 1
+    },
+    "highlights": [
+      "尼得科披露一套可在一次扫描中检查封装基板凸点缺陷与厚度偏差的设备，计划 12 月在深圳展出。",
+      "PI 的平面直驱台提供 310 × 310 mm 行程，可为大通光孔晶圆检测设备提供选型参照。",
+      "今天的论文把机床热漂移从测量到刀路修正的耗时压到 100 秒以内，并用两类试件检验补偿效果。"
+    ]
+  },
+  "items": [
+    {
+      "id": "20261126-01",
+      "title": "尼得科预告深圳展项：一次扫描检查封装基板凸点与厚度",
+      "category": "精密自动化与半导体装备",
+      "source": "尼得科先进科技",
+      "source_type": "企业公告",
+      "published_at": "2026-11-25",
+      "event_time": "2026-12-02 至 12-04 拟展出",
+      "url": "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1125-01/261125-01jp.pdf",
+      "summary": "公司计划在深圳 HKPCA 展示基板检测设备。其中一套系统结合二维与三维激光，在一次扫描中判定 FCCSP 等基板的凸点缺陷和厚度偏差。",
+      "keywords": [
+        "凸点",
+        "FCCSP",
+        "激光检测"
+      ],
+      "technical_value": "评估在线检测节拍时，可要求供应商用同一批样件同时报告漏检率、厚度重复性和单板扫描时间。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "官方已披露"
+    },
+    {
+      "id": "20261126-02",
+      "title": "Resonac 开发面板级封装用水系碱显影绝缘膜",
+      "category": "精密自动化与半导体装备",
+      "source": "Resonac",
+      "source_type": "企业公告",
+      "published_at": "2026-11-25",
+      "event_time": "11 月 25 日披露开发成果，目标 2027 年量产",
+      "url": "https://eu.resonac.com/2511_26/",
+      "summary": "厂商称 RR-X 薄膜适用于线宽 2 μm 及以下的布线，并在直径 10 μm 的细孔上获得可靠连接。",
+      "keywords": [
+        "面板级封装",
+        "再布线",
+        "显影"
+      ],
+      "technical_value": "对面板级再布线试产，可据此选择测试线宽和孔径，再用实际设备验证显影均匀性与导通良率。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "官方已披露"
+    },
+    {
+      "id": "20261126-03",
+      "title": "佳能发布支持背面对准的 ArF 干式扫描光刻机",
+      "category": "精密自动化与半导体装备",
+      "source": "佳能",
+      "source_type": "企业公告",
+      "published_at": "2026-11-24",
+      "event_time": "11 月 24 日发布，计划 12 月初接受订单",
+      "url": "https://global.canon/en/news/2026/20261124-2.html",
+      "summary": "FPA-6300AS6 在既有平台上采用新投影镜头，可处理小直径衬底及不同厚度的衬底，并支持需要背面对准的工艺。",
+      "keywords": [
+        "ArF",
+        "背面对准",
+        "光刻"
+      ],
+      "technical_value": "导入功率器件或传感器产线时，选型验证应覆盖衬底厚度、夹持和背面对准误差。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "近7日补充"
+    },
+    {
+      "id": "20261126-04",
+      "title": "GitHub 公开用 Copilot 评估旧应用改造范围的方法",
+      "category": "AI 大模型与 Agent",
+      "source": "GitHub 技术博客",
+      "source_type": "官方技术博客",
+      "published_at": "2026-11-25",
+      "event_time": "11 月 25 日发表方法说明",
+      "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+      "summary": "文章介绍怎样评估旧应用、界定一项可独立实施的改动，并把这套评估方法封装成 Copilot Agent 可复用的技能。",
+      "keywords": [
+        "Copilot",
+        "Agent",
+        "软件维护"
+      ],
+      "technical_value": "维护设备上位机时，可把依赖梳理与改动范围审查做成固定步骤，再为选中的模块编写回归用例。",
+      "relevance_score": 3,
+      "confidence": "高",
+      "status": "官方已披露"
+    },
+    {
+      "id": "20261126-05",
+      "title": "Innomotics 在 SPS 预展电机与驱动器一体化方案",
+      "category": "运动控制与机器视觉",
+      "source": "Innomotics（公司新闻稿）",
+      "source_type": "企业新闻稿",
+      "published_at": "2026-11-25T14:08:36+08:00",
+      "event_time": "11 月 24—26 日展会预览，正式发布计划在 2027 年",
+      "url": "https://www.sttinfo.fi/tiedote/72534542/innomotics-unveils-motor-integrated-line-at-sps-2026?lang=en&publisherId=69821844",
+      "summary": "Motor Integrated Line 将电机和驱动器集成，面向真空泵、风机和压缩机等空间受限场景。",
+      "keywords": [
+        "电机驱动",
+        "真空泵",
+        "SPS"
+      ],
+      "technical_value": "对设备真空子系统，可比较一体化驱动与分体方案的布线空间、散热和现场更换时间。",
+      "relevance_score": 3,
+      "confidence": "高",
+      "status": "官方已披露"
+    },
+    {
+      "id": "20261126-06",
+      "title": "PI 推出面向晶圆检测的 V-783 平面直驱 XY 台",
+      "category": "运动控制与机器视觉",
+      "source": "Physik Instrumente（经 PR Newswire 发布）",
+      "source_type": "企业新闻稿",
+      "published_at": "2026-11-24T21:13:00+08:00",
+      "event_time": "11 月 24 日公布产品",
+      "url": "https://www.prnewswire.com/news-releases/large-xy-stage-with-360x360mm-aperture-brings-nanometer-precision-to-semiconductor-metrology-and-wafer-inspection-302947151.html",
+      "summary": "平台提供 310 × 310 mm 行程和 360 × 360 mm 通光孔。两轴采用平面集成结构，降低台体高度并增大轴承跨距。",
+      "keywords": [
+        "XY平台",
+        "晶圆检测",
+        "直驱"
+      ],
+      "technical_value": "光学检测设备可先按物镜与照明光路核对通光孔，再用带载扫描测试评价整机动态误差。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "近7日补充"
+    },
+    {
+      "id": "20261126-07",
+      "title": "研华在 SPS 展示工业边缘 AI 与软件定义自动化",
+      "category": "工业软件与智能制造",
+      "source": "研华",
+      "source_type": "企业公告",
+      "published_at": "2026-11-25",
+      "event_time": "11 月 24—26 日在纽伦堡展示",
+      "url": "https://www.advantech.com/emt/resources/news/advantech-accelerates-smart-manufacturing-transformation-with-industrial-edge-ai-and-software-defined-automation-at-sps-2026",
+      "summary": "研华将 WISE 工业 AI、IWS 集成工作站、边缘 AI 和软件定义自动化列为本次展示重点。",
+      "keywords": [
+        "工业边缘计算",
+        "软件定义自动化",
+        "SPS"
+      ],
+      "technical_value": "评估同机部署方案时，可用产线实测数据分别验证推理负载、控制周期抖动和异常恢复时间。",
+      "relevance_score": 3,
+      "confidence": "高",
+      "status": "官方已披露"
+    },
+    {
+      "id": "20261126-08",
+      "title": "三星显示与 ams OSRAM 公布超小型 microLED 合作",
+      "category": "科技界动态",
+      "source": "ams OSRAM 投资者说明会",
+      "source_type": "企业投资者材料",
+      "published_at": "2026-11-25",
+      "event_time": "11 月 25 日公布合作及投资安排",
+      "url": "https://ams-osram.com/documents/d/ams-osram/ams-osram-strategic-sdc-partnership",
+      "summary": "双方计划开发超小型 microLED，安排 Kulim 2 的产能预留，并披露三星显示拟进行 2.1 亿欧元战略股权投资。",
+      "keywords": [
+        "microLED",
+        "三星显示",
+        "产能"
+      ],
+      "technical_value": "产能预留为跟踪微显示制造需求提供了具体节点。设备侧可继续关注晶圆检测与缺陷筛选的后续规格。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "官方已披露"
+    },
+    {
+      "id": "20261126-09",
+      "title": "专题选读｜用主轴显微镜测量热漂移，在加工中修正刀路",
+      "category": "精密制造与装备论文",
+      "source": "美国国家标准与技术研究院（NIST）论文页",
+      "source_type": "期刊论文",
+      "published_at": "2026-06-09",
+      "event_time": "实验日期未披露，NIST 标注发表日为 6 月 9 日",
+      "url": "https://www.nist.gov/publications/process-optical-measurement-and-compensation-machine-tool-thermal-deformations",
+      "summary": "作者在主轴上安装数字显微镜，测量热漂移、拟合预测模型，再修正 G 代码。两种图像处理实现分别采用二维快速傅里叶变换和霍夫变换。",
+      "keywords": [
+        "机床热误差",
+        "在机测量",
+        "刀路补偿"
+      ],
+      "technical_value": "可在加工程序中设置测量检查点，将热漂移估计、刀路补偿及测量不确定度一并记录。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "专题选读",
+      "paper": {
+        "authors": "Zongze Li、Aaron Cornelius、Gonzalo Reyes、Edward Kinzel、Ryuta Sato、Gregory Vogl、Robert Landers",
+        "journal": "Journal of Manufacturing Processes，第 172 卷",
+        "doi": "10.1016/j.jmapro.2026.05.074",
+        "core_technology": "作者在主轴上安装数字显微镜，测量热漂移、拟合预测模型，再修正 G 代码。两种图像处理实现分别采用二维快速傅里叶变换和霍夫变换。",
+        "author_view": "作者认为，压缩从测量到补偿的耗时，使热误差修正可以插入加工过程。",
+        "evidence_limits": "两种实现均在 100 秒内完成测量到补偿。缩比 ISO 10791-7 M1 试件及较大孔阵列试件的对照实验中，工件误差最多降低一个数量级。残余误差低于测量不确定度，因而不能据此确定更小尺度上的改善幅度。",
+        "engineering_implication": "可在加工程序中设置测量检查点，将热漂移估计、刀路补偿及测量不确定度一并记录。"
+      }
+    },
+    {
+      "id": "20261126-10",
+      "title": "Qwen Code 0.28.4 增加工作区产物浏览页",
+      "category": "GitHub 值得关注的开源项目",
+      "source": "QwenLM 官方 GitHub 仓库",
+      "source_type": "官方仓库发行说明",
+      "published_at": "2026-11-22",
+      "event_time": "11 月 22 日发布 v0.28.4",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.28.4",
+      "summary": "本地守护进程模式下，Web Shell 可渐进扫描工作区并流式更新产物列表。中断的会话也增加了可继续执行的提示。",
+      "keywords": [
+        "Qwen Code",
+        "工作区",
+        "开源工具"
+      ],
+      "technical_value": "运行时间较长的回归任务可借此检查生成的日志、报告与中间文件，缩短人工定位产物的时间。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "近7日补充"
+    }
+  ]
+}
