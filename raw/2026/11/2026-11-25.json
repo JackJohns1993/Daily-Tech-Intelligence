@@ -8,19 +8,19 @@
     "note": "新闻保留原文日期精度，专题论文另列。"
   },
   "collection_summary": {
-    "total_items": 7,
-    "news_items": 5,
+    "total_items": 10,
+    "news_items": 8,
     "papers": 2,
-    "high_priority_items": 5,
+    "high_priority_items": 8,
     "high_priority_rule": "相关性 ≥ 4/5",
     "categories": {
-      "精密自动化与半导体装备": 1,
+      "精密自动化与半导体装备": 3,
       "AI 大模型与 Agent": 1,
-      "运动控制与机器视觉": 0,
+      "运动控制与机器视觉": 1,
       "工业软件与智能制造": 1,
-      "GitHub 值得关注的开源项目": 1,
       "科技界动态": 1,
-      "精密制造与装备论文": 2
+      "精密制造与装备论文": 2,
+      "GitHub 值得关注的开源项目": 1
     }
   },
   "items": [
@@ -44,6 +44,44 @@
       ]
     },
     {
+      "id": "20261125-ks-ftc",
+      "category": "精密自动化与半导体装备",
+      "title": "K&S 宣布向台湾两家客户发运无助焊剂热压键合设备",
+      "source": "Kulicke & Soffa",
+      "published_at": "2026-11-18",
+      "event_time": "11 月 18 日宣布已发运；具体发运日未披露",
+      "url": "https://investor.kns.com/2026-11-18-Kulicke-Soffa-Accelerates-Industry-Shift-to-Panel-Level-Capability-for-AI-Applications",
+      "summary": "设备面向基板级先进封装。公司称已向两家不同客户发运。",
+      "technical_value": "用相同试样记录热压前后的 X/Y/θ 偏差，并同步记录压头温度和压力曲线，区分对准偏差与热压位移。",
+      "relevance_score": 5,
+      "keywords": [
+        "无助焊剂",
+        "热压键合"
+      ],
+      "confidence": "high",
+      "source_type": "official_announcement",
+      "status": "官方公告，近七天补充"
+    },
+    {
+      "id": "20261125-riber-mbe",
+      "category": "精密自动化与半导体装备",
+      "title": "RIBER 获亚洲客户 MBE 6000 生产设备订单",
+      "source": "RIBER",
+      "published_at": "2026-11-19",
+      "event_time": "11 月 19 日宣布已获订单；签订日未披露",
+      "url": "https://www.riber.com/financial_documents/riber-secures-an-order-in-asia-for-an-mbe-6000-production-system/",
+      "summary": "客户已有多台 RIBER 设备，将新增生产系统以扩充砷化镓器件产能。",
+      "technical_value": "同型号设备扩产时，可在验收中用相同工艺配方比较设备之间的测量结果与批次一致性。",
+      "relevance_score": 4,
+      "keywords": [
+        "分子束外延",
+        "GaAs"
+      ],
+      "confidence": "high",
+      "source_type": "official_announcement",
+      "status": "官方公告，近七天补充"
+    },
+    {
       "id": "20261125-live",
       "category": "AI 大模型与 Agent",
       "title": "GPT-Live-1.1 接入 API，更新多语言语音转写",
@@ -63,6 +101,26 @@
       ]
     },
     {
+      "id": "20261125-allient-hpd",
+      "category": "运动控制与机器视觉",
+      "title": "Allient 在 SPS 展示 KinetiMax Housed HPD 电机",
+      "source": "Allient",
+      "published_at": "2026-11-23",
+      "event_time": "11 月 23 日公告，展期为 11 月 24–26 日",
+      "url": "https://allient.com/press-releases/allient-inc-to-present-advanced-motion-technologies-at-sps-2026/",
+      "summary": "Allient 宣布在 SPS 展示新款 KinetiMax Housed HPD 系列。公告属于展会信息，具体轴性能需要按选型资料和实测确认。",
+      "technical_value": "用于紧凑旋转轴时，可在实际负载下比较低速速度波动、换向误差和热稳态后的定位重复性。",
+      "relevance_score": 4,
+      "keywords": [
+        "旋转轴",
+        "电机",
+        "SPS"
+      ],
+      "confidence": "high",
+      "source_type": "official_announcement",
+      "status": "官方公告，近七天补充"
+    },
+    {
       "id": "20261125-siemens",
       "category": "工业软件与智能制造",
       "title": "西门子在 SPS 展示电子厂来料拆箱的工业 AI 应用",
@@ -80,26 +138,6 @@
         "来料拆包",
         "工业AI",
         "电子制造"
-      ]
-    },
-    {
-      "id": "20261125-llama",
-      "category": "GitHub 值得关注的开源项目",
-      "title": "llama.cpp 为命令工具增加可读的动作说明",
-      "source": "ggml-org / llama.cpp，构建 b12667",
-      "source_type": "github_release",
-      "published_at": "2026-11-24",
-      "event_time": "11 月 24 日发布该构建",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12667",
-      "summary": "服务端工具接口要求模型附带一句动作说明，客户端可在流式输出和日志中展示。发布说明指出，缺少说明的调用仍可执行。",
-      "technical_value": "自研 Agent 的调试界面可以并排保留模型说明、实际调用参数及返回值，方便核对动作与描述是否一致。",
-      "relevance_score": 4,
-      "status": "项目发布记录",
-      "confidence": "high",
-      "keywords": [
-        "本地推理",
-        "工具调用",
-        "日志"
       ]
     },
     {
@@ -159,6 +197,26 @@
         "ILC",
         "前馈补偿",
         "换向误差"
+      ]
+    },
+    {
+      "id": "20261125-llama",
+      "category": "GitHub 值得关注的开源项目",
+      "title": "llama.cpp 为命令工具增加可读的动作说明",
+      "source": "ggml-org / llama.cpp，构建 b12667",
+      "source_type": "github_release",
+      "published_at": "2026-11-24",
+      "event_time": "11 月 24 日发布该构建",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12667",
+      "summary": "服务端工具接口要求模型附带一句动作说明，客户端可在流式输出和日志中展示。发布说明指出，缺少说明的调用仍可执行。",
+      "technical_value": "自研 Agent 的调试界面可以并排保留模型说明、实际调用参数及返回值，方便核对动作与描述是否一致。",
+      "relevance_score": 4,
+      "status": "项目发布记录",
+      "confidence": "high",
+      "keywords": [
+        "本地推理",
+        "工具调用",
+        "日志"
       ]
     }
   ]
