@@ -1,0 +1,244 @@
+{
+  "report_date": "2026-11-27",
+  "timezone": "Asia/Shanghai",
+  "collection_window": {
+    "end": "2026-11-27T08:00:00+08:00",
+    "primary_start": "2026-11-26T08:00:00+08:00",
+    "supplement_start": "2026-11-20T08:00:00+08:00",
+    "note": "仅有日期的来源保留日期精度。"
+  },
+  "collection_summary": {
+    "total": 9,
+    "news": 8,
+    "papers": 1,
+    "high_value": 8,
+    "high_value_threshold": 4,
+    "by_category": {
+      "精密自动化与半导体装备": 3,
+      "AI 大模型与 Agent": 1,
+      "运动控制与机器视觉": 1,
+      "工业软件与智能制造": 1,
+      "科技界动态": 1,
+      "精密制造与装备论文": 1,
+      "GitHub 值得关注的开源项目": 1
+    },
+    "highlights": [
+      {
+        "item_id": "20261127-01",
+        "summary": "堀场的 PD10-BI 开始销售。掩模基板上的针孔与附着颗粒都能产生散射光，设备要进一步判别缺陷类型并估算尺寸。"
+      },
+      {
+        "item_id": "20261127-05",
+        "summary": "汇川预展用三维视觉从料箱抓取工件的方案，商业化目标为 2027 年中。"
+      },
+      {
+        "item_id": "20261127-08",
+        "summary": "五轴机床论文把零件公差传递到刀具轨迹。单一切削工况下，四个截面的轮廓误差预测与实测偏差均在 6% 以内。"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "20261127-01",
+      "title": "堀场推出掩模基板缺陷检测设备，可区分针孔与颗粒",
+      "category": "精密自动化与半导体装备",
+      "source": "堀场制作所（PR TIMES 企业原稿）",
+      "source_type": "企业公告",
+      "published_at": "2026-11-26T10:00:00+08:00",
+      "event_time": "2026-11-26 发售",
+      "url": "https://prtimes.jp/main/html/rd/p/000000065.000103757.html",
+      "summary": "PD10-BI 利用激光散射信号检测掩模基板上的微小针孔和表面附着颗粒，判别缺陷类型并估计尺寸。",
+      "keywords": [
+        "掩模基板",
+        "散射光",
+        "缺陷分类"
+      ],
+      "technical_value": "验收时可分别准备已知孔径与粒径的样品，按尺寸区间统计漏检率、两类缺陷混淆率及尺寸估计偏差。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "已发售",
+      "coverage": "11 月 26 日发布"
+    },
+    {
+      "id": "20261127-02",
+      "title": "高野公布微凸点高度全检展项",
+      "category": "精密自动化与半导体装备",
+      "source": "高野（PR TIMES 企业原稿）",
+      "source_type": "企业公告",
+      "published_at": "2026-11-25T08:00:00+08:00",
+      "event_time": "计划于 2026-12-09 至 12-11 在东京展出",
+      "url": "https://prtimes.jp/main/html/rd/p/000000204.000049013.html",
+      "summary": "ALTAX-300EX 使用自研高速相机与硬件处理算法测量微凸点高度。公司称可覆盖全部凸点，检测速度不受凸点数量影响。",
+      "keywords": [
+        "先进封装",
+        "微凸点",
+        "三维测量"
+      ],
+      "technical_value": "可用扫描面积相同、凸点密度不同的样板验证节拍，再用高度标准件检查全视场测量偏差。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "展会预告",
+      "coverage": "近7日补充"
+    },
+    {
+      "id": "20261127-03",
+      "title": "AlixLabs 披露 EUV 通孔缩孔实验结果",
+      "category": "精密自动化与半导体装备",
+      "source": "AlixLabs",
+      "source_type": "企业实验公告",
+      "published_at": "2026-11-24",
+      "event_time": "11 月 24 日披露，实验日期未公布",
+      "url": "https://alixlabs.com/2026/11/24/alixlabs-demonstrates-advanced-via-patterning-for-future-dram-applications/",
+      "summary": "公司用基于原子层刻蚀的工艺处理 EUV 图形。扫描电镜统计显示，平均开口直径从约 25.3 nm 降至 17.1 nm，缩小约 32%。结果处于概念验证阶段。",
+      "keywords": [
+        "原子层刻蚀",
+        "EUV",
+        "DRAM"
+      ],
+      "technical_value": "后续判断工艺能否导入时，还需掌握片内尺寸分布、侧壁轮廓和电性良率；平均孔径只回答了缩孔幅度。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "概念验证",
+      "coverage": "近7日补充"
+    },
+    {
+      "id": "20261127-04",
+      "title": "路透报道智谱与月之暗面的后续模型发布节奏面临不确定性",
+      "category": "AI 大模型与 Agent",
+      "source": "路透社",
+      "source_type": "媒体报道",
+      "published_at": "2026-11-26T15:19:35+08:00",
+      "event_time": "11 月 26 日报道；厂商新模型发布日期未确认",
+      "url": "https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26/",
+      "summary": "路透社援引知情人士称，智谱下一代旗舰模型进度落后于原计划。有关月之暗面的说法带有前提：若失去海外算力，其主要版本发布间隔可能拉长。",
+      "keywords": [
+        "模型发布",
+        "算力",
+        "部署"
+      ],
+      "technical_value": "为内网 Agent 选择模型时，可先在可取得的模型版本上固定测试集与通过标准，避免交付计划依赖传闻中的发布日期。",
+      "relevance_score": 3,
+      "confidence": "中",
+      "status": "知情人士说法，未经官方确认",
+      "coverage": "11 月 26 日发布"
+    },
+    {
+      "id": "20261127-05",
+      "title": "汇川在 SPS 预展三维视觉引导的料箱抓取方案",
+      "category": "运动控制与机器视觉",
+      "source": "汇川技术新闻中心",
+      "source_type": "企业公告",
+      "published_at": "2026-11-26",
+      "event_time": "2026-11-24 至 11-26 展示，计划 2027 年中商业化",
+      "url": "https://inovance.prezly.com/inovance-demonstrates-integrated-robotics-motion-control-and-functional-safety-at-sps-2026",
+      "summary": "汇川在纽伦堡展示以三维视觉引导机器人从料箱抓取工件的方案。公司将其列为预览项目，并公布预计商业化时间。",
+      "keywords": [
+        "三维视觉",
+        "机器人",
+        "手眼标定"
+      ],
+      "technical_value": "相机到机器人基座的标定残差可单独记录；再按料箱中央、边缘和遮挡程度统计抓取成功率，以区分坐标转换与识别误差。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "展会预览",
+      "coverage": "11 月 26 日发布"
+    },
+    {
+      "id": "20261127-06",
+      "title": "西门子梳理从子系统仿真扩展到整机装配时的几何管理问题",
+      "category": "工业软件与智能制造",
+      "source": "Siemens Simcenter 技术博客",
+      "source_type": "官方技术博客",
+      "published_at": "2026-11-26",
+      "event_time": "2026-11-26 发表技术文章",
+      "url": "https://blogs.sw.siemens.com/simcenter/simcenter-star-ccm-assemblies/",
+      "summary": "文章以 STAR-CCM+ 为例，分析装配规模扩大后，几何准备、内存占用和模型质量怎样影响整机仿真。",
+      "keywords": [
+        "整机仿真",
+        "几何模型",
+        "CAE"
+      ],
+      "technical_value": "同一设备可保留单模组和完整装配两个回归样例，分别记录几何准备耗时、峰值内存与关键结果偏差，再决定保留哪些细节。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "技术文章",
+      "coverage": "11 月 26 日发布"
+    },
+    {
+      "id": "20261127-07",
+      "title": "铠侠披露第三代 XL-FLASH 原型与客户送样计划",
+      "category": "科技界动态",
+      "source": "铠侠",
+      "source_type": "企业公告",
+      "published_at": "2026-11-25",
+      "event_time": "公告预定 11 月 26 日展示，计划 2027 年 3 月向指定客户送样",
+      "url": "https://www.kioxia.com/en-jp/business/news/2026/20261125-1.html",
+      "summary": "铠侠给出的原型指标为平均读取延迟 3 μs，位密度较上一代提高约 70%。公司正评估其在 DRAM 与传统闪存之间作为新存储层的用途。",
+      "keywords": [
+        "存储器",
+        "XL-FLASH",
+        "送样"
+      ],
+      "technical_value": "评估工业视觉数据缓存时，器件平均延迟可作参考，仍应在目标控制器上实测小块随机读尾延迟与持续写入表现。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "原型及送样预告",
+      "coverage": "近7日补充"
+    },
+    {
+      "id": "20261127-08",
+      "title": "专题选读｜把零件公差映射为五轴机床的轮廓误差",
+      "category": "精密制造与装备论文",
+      "source": "Mechanical Sciences",
+      "source_type": "期刊论文",
+      "published_at": "2026-11-17",
+      "event_time": "2026-11-17 发表；切削试验日期未披露",
+      "url": "https://ms.copernicus.org/articles/17/1091/2026/index.html",
+      "summary": "研究用傅里叶级数描述零件公差对应的周期性几何误差，再通过多体运动学与齐次变换矩阵沿 S 形轨迹计算轮廓误差。",
+      "keywords": [
+        "五轴机床",
+        "公差分配",
+        "轮廓误差"
+      ],
+      "technical_value": "可在回归测试中按截面保存预测与实测轮廓，先建立几何误差基线，再用不同温度、速度和载荷下的残差追踪模型遗漏项。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "专题选读",
+      "coverage": "专题选读",
+      "paper": {
+        "authors": [
+          "Hongxia Yan",
+          "Wenliang Luo",
+          "Yupeng Zhao"
+        ],
+        "journal": "Mechanical Sciences 17, 1091–1103",
+        "doi": "10.5194/ms-17-1091-2026",
+        "core_technology": "研究用傅里叶级数描述零件公差对应的周期性几何误差，再通过多体运动学与齐次变换矩阵沿 S 形轨迹计算轮廓误差。",
+        "author_view": "作者认为，先量化公差在运动链中的累积效应，可为设计阶段分配公差提供依据。",
+        "evidence_limits": "单一切削工况下，四个截面的平均轮廓误差预测为 44.6–45.5 μm，实测为 47.2–47.7 μm，各截面相对偏差均在 6% 以内。模型未计入热变形、振动或受力变形。",
+        "engineering_implication": "可在回归测试中按截面保存预测与实测轮廓，先建立几何误差基线，再用不同温度、速度和载荷下的残差追踪模型遗漏项。"
+      }
+    },
+    {
+      "id": "20261127-09",
+      "title": "Ollama 发布 v0.40.19-rc0，调整短会话推理和历史缓存",
+      "category": "GitHub 值得关注的开源项目",
+      "source": "Ollama 官方 GitHub 仓库",
+      "source_type": "官方仓库发行说明",
+      "published_at": "2026-11-26",
+      "event_time": "11 月 26 日发布候选标签 v0.40.19-rc0",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19-rc0",
+      "summary": "候选版本调整 Inkling2 的短历史处理、草稿提议和会话快照，并压缩 MLX 后端的 Engram 历史缓冲区，同时更新 llama-server。",
+      "keywords": [
+        "Ollama",
+        "推理服务",
+        "候选版本"
+      ],
+      "technical_value": "升级内网推理服务前，可固定模型、后端和对话长度比较首字延迟与内存峰值；MLX 的改动需要与 Windows CUDA 的测试结果分开记录。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "候选版本",
+      "coverage": "11 月 26 日发布"
+    }
+  ]
+}
