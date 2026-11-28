@@ -1,0 +1,248 @@
+{
+  "report_date": "2026-11-28",
+  "timezone": "Asia/Shanghai",
+  "collection_window": {
+    "end": "2026-11-28T08:00:00+08:00",
+    "primary_start": "2026-11-27T08:00:00+08:00",
+    "supplement_start": "2026-11-21T08:00:00+08:00",
+    "note": "保留原始发布时间精度，日期级公告不推算时分。"
+  },
+  "collection_summary": {
+    "total": 9,
+    "news": 8,
+    "papers": 1,
+    "high_value_threshold": 4,
+    "high_value": 8,
+    "by_category": {
+      "精密自动化与半导体装备": 3,
+      "AI 大模型与 Agent": 1,
+      "运动控制与机器视觉": 1,
+      "工业软件与智能制造": 1,
+      "科技界动态": 1,
+      "精密制造与装备论文": 1,
+      "GitHub 值得关注的开源项目": 1
+    },
+    "highlights": [
+      {
+        "id": "20261128-01",
+        "summary": "佳能营销日本公布晶圆面形和玻璃通孔无损检测展项，预定 12 月在东京介绍。"
+      },
+      {
+        "id": "20261128-05",
+        "summary": "川崎重工与倍福启动下一代机器人控制合作，重点是 EtherCAT 与基于 PC 的控制平台。"
+      },
+      {
+        "id": "20261128-08",
+        "summary": "本期论文给出可复现的主轴加载试验：三向力幅值各 1500 N、5 Hz，主轴以 4000 r/min 连续运行两小时。"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "20261128-01",
+      "title": "佳能营销日本公布晶圆面形与玻璃通孔无损测量展项",
+      "category": "精密自动化与半导体装备",
+      "source": "佳能营销日本（经 PR TIMES 发布）",
+      "source_type": "企业新闻稿",
+      "published_at": "2026-11-27T09:00:00+08:00",
+      "event_time": "计划于 12 月 9—11 日在东京展出",
+      "url": "https://prtimes.jp/main/html/rd/p/000001484.000013943.html",
+      "summary": "展品清单包含 Wooptix 晶圆面形测量设备和 OmniMeasure 玻璃通孔（TGV）无损测量设备。晶圆面形方案属于公司拟在日本介绍的新技术。",
+      "keywords": [
+        "晶圆面形",
+        "玻璃通孔",
+        "无损检测"
+      ],
+      "technical_value": "评估玻璃基板检测时，可分别用已标定的面形件和通孔件检查全局翘曲与孔内缺陷的测量能力。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "展项预告",
+      "coverage": "11 月 27 日发布"
+    },
+    {
+      "id": "20261128-02",
+      "title": "日本精工公布超低发尘导轨、滚珠丝杠与振动监测展项",
+      "category": "精密自动化与半导体装备",
+      "source": "日本精工（经 PR TIMES 发布）",
+      "source_type": "企业新闻稿",
+      "published_at": "2026-11-27T12:28:00+08:00",
+      "event_time": "计划于 12 月 9—11 日在东京展出",
+      "url": "https://prtimes.jp/main/html/rd/p/000000103.000139963.html",
+      "summary": "NSK 将展示用于洁净环境的直线导轨和滚珠丝杠，以及利用振动数据识别故障模式和润滑状态变化的设备监测方案。",
+      "keywords": [
+        "低发尘",
+        "丝杠",
+        "状态监测"
+      ],
+      "technical_value": "洁净轴的寿命试验可同步记录颗粒计数、振动频谱与运行里程，观察润滑退化是否先于定位性能下降。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "展项预告",
+      "coverage": "11 月 27 日发布"
+    },
+    {
+      "id": "20261128-03",
+      "title": "AGC 将展出带微孔的玻璃芯基板及封装用玻璃载板",
+      "category": "精密自动化与半导体装备",
+      "source": "AGC",
+      "source_type": "企业公告",
+      "published_at": "2026-11-27",
+      "event_time": "计划在 12 月 9—11 日的 SEMICON Japan 展示",
+      "url": "https://www.agc.com/news/detail/1212754_2148.html",
+      "summary": "AGC 公布先进封装展项，涵盖已加工微孔的玻璃芯基板、玻璃载板，以及面向共封装光学的聚合物和玻璃光波导。",
+      "keywords": [
+        "玻璃芯基板",
+        "TGV",
+        "先进封装"
+      ],
+      "technical_value": "为玻璃基板搬运和对准工位准备样件时，可分开验证透明材料对标记成像的影响，以及吸附支撑引起的基板变形。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "展项预告",
+      "coverage": "11 月 27 日发布"
+    },
+    {
+      "id": "20261128-04",
+      "title": "GitHub 公布 Copilot 代码审查的组织计费调整",
+      "category": "AI 大模型与 Agent",
+      "source": "GitHub Changelog",
+      "source_type": "官方更新日志",
+      "published_at": "2026-11-25",
+      "event_time": "计划于 12 月 30 日调整默认设置",
+      "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/",
+      "summary": "对使用 Copilot Business 或 Enterprise 且尚未选择计费方的组织，符合条件的持证成员代码审查将默认计入仓库所属组织。已选定的策略继续生效；未启用付费额度等例外情况仍按成员处理。",
+      "keywords": [
+        "Copilot",
+        "代码审查",
+        "自动化工作流"
+      ],
+      "technical_value": "给设备软件仓库启用自动审查时，可同时核对策略归属和审查触发次数，避免按旧默认值估算团队用量。",
+      "relevance_score": 3,
+      "confidence": "高",
+      "status": "官方公告",
+      "coverage": "近 7 日补充"
+    },
+    {
+      "id": "20261128-05",
+      "title": "川崎重工与倍福签署机器人控制合作备忘录",
+      "category": "运动控制与机器视觉",
+      "source": "川崎重工、倍福",
+      "source_type": "企业联合公告",
+      "published_at": "2026-11-27",
+      "event_time": "11 月 24—26 日 SPS 展会期间签署，27 日公布",
+      "url": "https://www.khi.co.jp/pressrelease/news_261127-1.pdf",
+      "summary": "双方将围绕下一代工业机器人控制器研究 EtherCAT 与 TwinCAT 的应用，并成立联合工作组，探索不同厂商设备、软件与机器人控制系统的集成。",
+      "keywords": [
+        "EtherCAT",
+        "TwinCAT",
+        "机器人控制"
+      ],
+      "technical_value": "已有 EtherCAT 平台可据此梳理机器人接口需求，尤其是总线时钟、轨迹触发和错误复位的责任边界。现阶段公开的是合作意向。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "已签合作备忘录",
+      "coverage": "11 月 27 日发布"
+    },
+    {
+      "id": "20261128-06",
+      "title": "台达在 SPS 展示结合数字孪生与协作机器人的控制方案",
+      "category": "工业软件与智能制造",
+      "source": "台达 EMEA",
+      "source_type": "企业新闻稿",
+      "published_at": "2026-11-25",
+      "event_time": "11 月 24—26 日在纽伦堡 SPS 展示",
+      "url": "https://www.deltaww.com/en-GB/press/deltas-embodied-ai-solution-at-sps-2026",
+      "summary": "台达将 D-Bot 协作机器人与 AI 机器人控制平台结合，展示高保真仿真、数据分析与运动控制在同一应用中的配合。",
+      "keywords": [
+        "数字孪生",
+        "协作机器人",
+        "回归测试"
+      ],
+      "technical_value": "仿真回归可为同一抓取任务保留虚拟与实机两组轨迹，比对到位时间、末端偏差和异常退出行为。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "展会展示",
+      "coverage": "近 7 日补充"
+    },
+    {
+      "id": "20261128-07",
+      "title": "台积电计划于 12 月 4 日举行动工仪式，推进亚利桑那扩建",
+      "category": "科技界动态",
+      "source": "美联社",
+      "source_type": "媒体报道",
+      "published_at": "2026-11-26T06:56:36+08:00",
+      "event_time": "预计美国当地 12 月 4 日举行动工仪式",
+      "url": "https://apnews.com/article/cdc7faa84895ddeb19bd114061e9dd85",
+      "summary": "美联社援引白宫和台积电确认的安排称，凤凰城地区下一座晶圆厂将举行动工仪式。此次消息给出了扩建项目的下一项公开节点。",
+      "keywords": [
+        "台积电",
+        "亚利桑那",
+        "晶圆厂"
+      ],
+      "technical_value": "对设备供应商而言，土建动工、机台进场、工艺验证应作为三个独立节点跟踪；本次披露覆盖首个节点。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "媒体报道，获公司确认",
+      "coverage": "近 7 日补充"
+    },
+    {
+      "id": "20261128-08",
+      "title": "新论文｜用三向动态加载检验机床能否长期保持精度",
+      "category": "精密制造与装备论文",
+      "source": "Mechanical Sciences",
+      "source_type": "期刊论文",
+      "published_at": "2026-11-27",
+      "event_time": "11 月 27 日发表；试验日期未披露",
+      "url": "https://ms.copernicus.org/articles/17/1105/2026/",
+      "summary": "研究团队把紧凑的三自由度 Delta 并联加载装置安装在立式加工中心内，以三维力传感器反馈修正位移指令，使主轴同时承受三个方向的目标载荷。",
+      "keywords": [
+        "精度保持性",
+        "三向加载",
+        "力闭环"
+      ],
+      "technical_value": "建立机床精度保持性回归试验时，可复用同一载荷谱，同步记录三轴目标力、实测力、主轴转速和加载前后几何误差。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "期刊正式发表",
+      "coverage": "11 月 27 日发布",
+      "paper": {
+        "authors": [
+          "Hongqiang Liu",
+          "Mingsheng Hu",
+          "Jiapeng Xing",
+          "Huan Yang",
+          "Wei Hong",
+          "Kuo Liu",
+          "Dongming Guo"
+        ],
+        "journal": "Mechanical Sciences 17, 1105–1119",
+        "doi": "10.5194/ms-17-1105-2026",
+        "core_technology": "研究团队把紧凑的三自由度 Delta 并联加载装置安装在立式加工中心内，以三维力传感器反馈修正位移指令，使主轴同时承受三个方向的目标载荷。",
+        "author_view": "作者认为，在机主动施加可控的动态力，可用来定量研究切削载荷对精度保持性的影响。",
+        "evidence_limits": "作者进行了对比试验和在机加载验证。其中一次在机试验设定三个方向力幅值各 1500 N、频率 5 Hz，主轴以 4000 r/min 运行，持续加载 2 小时。该试验给出了可复现的工况，更长时间或其他载荷谱下的表现仍需另测。",
+        "engineering_implication": "建立机床精度保持性回归试验时，可复用同一载荷谱，同步记录三轴目标力、实测力、主轴转速和加载前后几何误差。"
+      }
+    },
+    {
+      "id": "20261128-09",
+      "title": "Codex CLI 0.172.0 修复任务恢复时的工作区与权限继承",
+      "category": "GitHub 值得关注的开源项目",
+      "source": "OpenAI 官方 GitHub 仓库",
+      "source_type": "官方发布仓库",
+      "published_at": "2026-11-24",
+      "event_time": "11 月 24 日发布 rust-v0.172.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
+      "summary": "执行 codex exec resume 时会恢复保存的工作目录、工作区根目录及沙箱权限，显式覆盖项优先。远程会话也改进了跨操作系统时工作目录和可写路径的保留。",
+      "keywords": [
+        "Codex CLI",
+        "任务恢复",
+        "工作目录"
+      ],
+      "technical_value": "迁移 Windows 项目或切换远程客户端后，可分别测试新建会话与恢复会话的实际工作目录、读取范围和可写路径。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "正式版本",
+      "coverage": "近 7 日补充"
+    }
+  ]
+}
