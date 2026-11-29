@@ -1,0 +1,268 @@
+{
+  "report_date": "2026-11-29",
+  "timezone": "Asia/Shanghai",
+  "collection_window": {
+    "end": "2026-11-29T08:00:00+08:00",
+    "primary_start": "2026-11-28T08:00:00+08:00",
+    "supplement_start": "2026-11-22T08:00:00+08:00",
+    "note": "来源仅给日期时保留其日期精度。"
+  },
+  "collection_summary": {
+    "total": 10,
+    "news": 9,
+    "papers": 1,
+    "high_value_threshold": 4,
+    "high_value": 9,
+    "by_category": {
+      "精密自动化与半导体装备": 4,
+      "AI 大模型与 Agent": 1,
+      "运动控制与机器视觉": 1,
+      "工业软件与智能制造": 1,
+      "科技界动态": 1,
+      "精密制造与装备论文": 1,
+      "GitHub 值得关注的开源项目": 1
+    },
+    "highlights": [
+      {
+        "id": "20261129-01",
+        "summary": "芯片切割后，对准标记只能占用很小的芯片面积。Lasertec 新发布的 OLIC 通过硅层采集标记的红外反射图像，用于测量堆叠偏差。"
+      },
+      {
+        "id": "20261129-03",
+        "summary": "AI Mechatec 披露约 60 亿日元临时键合与解键合设备订单，预计在截至 2028 年 6 月的财年确认收入。"
+      },
+      {
+        "id": "20261129-09",
+        "summary": "龙门机床论文在 156 个留出目标上获得 7.849 μm 的预测均方根误差，但标称 95% 区间实际仅覆盖 82.69%，用于报警前还需独立校准。"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "20261129-01",
+      "title": "Lasertec 发布 OLIC，用红外反射光测量芯片堆叠套刻误差",
+      "category": "精密自动化与半导体装备",
+      "source": "Lasertec",
+      "source_type": "企业公告",
+      "published_at": "2026-11-27",
+      "event_time": "11 月 27 日公布产品",
+      "url": "https://www.lasertec.co.jp/en/news/2026/20261127_3944.html",
+      "summary": "芯片切割后，可用于对准标记的空间缩小，标记下方的器件也会限制透射成像。OLIC 用红外光穿过硅层，采集微小标记的反射图像，以测量芯片到晶圆的对准偏差。",
+      "keywords": [
+        "先进封装",
+        "套刻",
+        "红外成像"
+      ],
+      "technical_value": "贴装验收可用不同标记尺寸和硅层厚度的样品，分别统计成像成功率、定位重复性和测量节拍，检验最差工况。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "产品发布",
+      "coverage": "近 7 日补充"
+    },
+    {
+      "id": "20261129-02",
+      "title": "Lasertec 发布 BS300，将颗粒高度纳入晶圆背面检测",
+      "category": "精密自动化与半导体装备",
+      "source": "Lasertec",
+      "source_type": "企业公告",
+      "published_at": "2026-11-27",
+      "event_time": "11 月 27 日公布产品",
+      "url": "https://www.lasertec.co.jp/en/news/2026/20261127_3943.html",
+      "summary": "背面颗粒会局部抬高晶圆，使 EUV 曝光出现离焦或套刻误差。BS300 在发现颗粒的同时获取高度信息，帮助筛选可能影响曝光的颗粒。",
+      "keywords": [
+        "EUV",
+        "晶圆背面",
+        "颗粒高度"
+      ],
+      "technical_value": "可将背面颗粒高度图与同片曝光焦差图配准，验证哪些颗粒确实造成局部抬升，再设定清洁或复检阈值。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "产品发布",
+      "coverage": "近 7 日补充"
+    },
+    {
+      "id": "20261129-03",
+      "title": "AI Mechatec 获约 60 亿日元晶圆临时键合与解键合设备订单",
+      "category": "精密自动化与半导体装备",
+      "source": "AI Mechatec（日本交易所披露）",
+      "source_type": "交易所公司公告",
+      "published_at": "2026-11-25",
+      "event_time": "11 月 25 日披露已获订单，预计于截至 2028 年 6 月的财年确认收入",
+      "url": "https://www2.jpx.co.jp/disc/62270/140120261125585782.pdf",
+      "summary": "海外半导体客户订购用于晶圆级封装的临时键合及解键合系统，服务于薄片堆叠、支撑玻璃剥离和后续清洗。公告未披露客户名称。",
+      "keywords": [
+        "晶圆级封装",
+        "临时键合",
+        "解键合"
+      ],
+      "technical_value": "开发薄片搬运和解键合动作时，可将支撑玻璃剥离、晶圆交接与清洗结果关联到同一片号，定位破片和残胶出现的工序。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "订单已披露",
+      "coverage": "近 7 日补充"
+    },
+    {
+      "id": "20261129-04",
+      "title": "SCHMID 推出 QuantumLine P+ 面板级玻璃通孔填铜设备",
+      "category": "精密自动化与半导体装备",
+      "source": "SCHMID Group",
+      "source_type": "企业公告",
+      "published_at": "2026-11-23",
+      "event_time": "11 月 23 日发布平台",
+      "url": "https://schmidgroup.gcs-web.com/news-releases/news-release-details/schmid-launches-quantumline-p-void-free-bottom-copper-filling",
+      "summary": "平台从孔底向上电镀填铜。厂商报告可在最高 50∶1 深宽比的玻璃通孔内实现无空洞填充，公开数据来自厂商。",
+      "keywords": [
+        "TGV",
+        "玻璃芯基板",
+        "电镀"
+      ],
+      "technical_value": "试产验收可按孔径、深宽比和面板位置分层取样，同时记录截面空洞率与电阻分布，验证整板的一致性。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "厂商发布",
+      "coverage": "近 7 日补充"
+    },
+    {
+      "id": "20261129-05",
+      "title": "Railtown AI 推出基于真实 Agent 运行记录的模型评估功能",
+      "category": "AI 大模型与 Agent",
+      "source": "Railtown AI Technologies",
+      "source_type": "企业公告",
+      "published_at": "2026-11-27",
+      "event_time": "11 月 27 日公布功能",
+      "url": "https://railtownaitechnologies.com/railtown-ai-introduces-model-evaluation-technology-to-help-reduce-inference-costs-and-expand-model-choice/",
+      "summary": "开发者可以用实际 Agent 运行时采集的数据比较候选模型，评估更低成本的模型或其他部署环境是否仍能满足应用的质量要求。",
+      "keywords": [
+        "Agent",
+        "模型评估",
+        "运行记录"
+      ],
+      "technical_value": "为设备调试助手选型时，可保留真实问题、工具返回和预期结论，用同一批样本比较故障定位正确率、推理耗时与成本。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "官方公告",
+      "coverage": "近 7 日补充"
+    },
+    {
+      "id": "20261129-06",
+      "title": "Teledyne 将在横滨首次面向亚洲现场演示 Linea ML 32K 线扫成像",
+      "category": "运动控制与机器视觉",
+      "source": "Teledyne Vision Solutions",
+      "source_type": "企业公告",
+      "published_at": "2026-11-24",
+      "event_time": "计划于 12 月 2—4 日在横滨 ITE 演示",
+      "url": "https://www.teledynevisionsolutions.com/company/news/dalsa/teledyne-to-showcase-advanced-imaging-technologies-at-ite-2026-in-japan/",
+      "summary": "公司公布展项，包括 Linea ML 32K 高分辨率线扫相机、TDI 线扫以及面向 PCB 和基板连续检测的 AxCIS 接触式图像传感器。",
+      "keywords": [
+        "线扫相机",
+        "编码器触发",
+        "机器视觉"
+      ],
+      "technical_value": "高速平台上可用编码器同步拍摄标定板，分别改变速度和触发间距，测量沿运动方向的拉伸量及跨行拼接残差。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "展项预告",
+      "coverage": "近 7 日补充"
+    },
+    {
+      "id": "20261129-07",
+      "title": "泛林与奥尔巴尼大学将虚拟晶圆制造引入工程课程",
+      "category": "工业软件与智能制造",
+      "source": "Lam Research",
+      "source_type": "企业公告",
+      "published_at": "2026-11-23",
+      "event_time": "11 月 23 日公布合作协议",
+      "url": "https://newsroom.lamresearch.com/2026-11-23-Lam-Research%2C-University-at-Albany-Partner-to-Develop-Future-Semiconductor-Engineers",
+      "summary": "双方将使用 SEMulator3D 虚拟制造软件，让学生在仿真环境中练习纳米尺度制造工艺，观察工艺步骤怎样改变器件结构。",
+      "keywords": [
+        "虚拟制造",
+        "工艺仿真",
+        "SEMulator3D"
+      ],
+      "technical_value": "设备仿真回归可借鉴这个做法：对同一个初始结构只改一个工艺步骤，保存前后截面，使变化能追溯到具体步骤。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "合作已公布",
+      "coverage": "近 7 日补充"
+    },
+    {
+      "id": "20261129-08",
+      "title": "小米披露第三季度研发费用约 92 亿元，AI 投入增加",
+      "category": "科技界动态",
+      "source": "小米集团投资者关系",
+      "source_type": "公司财报",
+      "published_at": "2026-11-24",
+      "event_time": "统计期为截至 9 月 30 日的第三季度；11 月 24 日公布业绩",
+      "url": "https://ir.mi.com/static-files/e0d8d0c0-ee3e-40b3-9c2c-b31833e2abc9",
+      "summary": "未经审计的业绩公告显示，第三季度研发费用同比增长 2.0%。公司将增量主要归因于新能源汽车、AI 等新业务的研发，其中提到 AI 投入增加。",
+      "keywords": [
+        "小米",
+        "研发投入",
+        "AI"
+      ],
+      "technical_value": "跟踪端侧 AI 的产业投入时，92 亿元可以作为集团研发规模的参考，AI 单项金额需要另行披露才能量化。",
+      "relevance_score": 3,
+      "confidence": "高",
+      "status": "公司业绩披露",
+      "coverage": "近 7 日补充"
+    },
+    {
+      "id": "20261129-09",
+      "title": "龙门机床 Y 轴跨日误差预测：把干涉仪测得的位置误差曲线纳入模型",
+      "category": "精密制造与装备论文",
+      "source": "Machines",
+      "source_type": "期刊论文",
+      "published_at": "2026-11-23",
+      "event_time": "2026-11-23 期刊在线发表",
+      "url": "https://www.mdpi.com/2075-1702/14/12/1396",
+      "summary": "研究对正、反向各十次干涉仪扫描去中心并取平均，得到随位置变化的误差曲线，再用跟踪仪训练数据调整幅值。LSTM 估计温度、进给和方向相关的剩余误差，高斯过程回归进一步修正残差。",
+      "keywords": [
+        "龙门机床",
+        "定位误差",
+        "激光干涉仪"
+      ],
+      "technical_value": "轴验收可分别保存正反向误差曲线，留出整天的数据检验跨日表现。若要把预测区间写入报警规则，还需独立校准区间覆盖率。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "期刊正式发表",
+      "coverage": "近 7 日补充",
+      "paper": {
+        "authors": [
+          "Wenqiang Gao",
+          "Zhaojun Yang",
+          "Chuanhai Chen",
+          "Jinyan Guo",
+          "Zhijie Li",
+          "Yan Gao"
+        ],
+        "journal": "Machines，14 卷 12 期，1396",
+        "doi": "10.3390/machines14121396",
+        "core_technology": "研究对正、反向各十次干涉仪扫描去中心并取平均，得到随位置变化的误差曲线，再用跟踪仪训练数据调整幅值。LSTM 估计温度、进给和方向相关的剩余误差，高斯过程回归进一步修正残差。",
+        "author_view": "作者认为，将独立测得的位置误差曲线纳入预测，有助于描述跨日仍存在的误差形状。预测的是总定位误差，其中的热误差分量尚未单独识别。",
+        "evidence_limits": "在一台 FV-4224E 龙门铣床的 156 个留出目标上，组合模型 RMSE 为 7.849 μm，直接 LSTM 为 8.738 μm。标称 95% 的预测区间实际仅覆盖 82.69% 的留出观测。",
+        "engineering_implication": "轴验收可分别保存正反向误差曲线，留出整天的数据检验跨日表现。若要把预测区间写入报警规则，还需独立校准区间覆盖率。"
+      }
+    },
+    {
+      "id": "20261129-10",
+      "title": "Qwen Code 0.29.0 支持跨工作树保留记忆并恢复中断任务",
+      "category": "GitHub 值得关注的开源项目",
+      "source": "QwenLM 官方 GitHub 仓库",
+      "source_type": "官方仓库发行说明",
+      "published_at": "2026-11-28",
+      "event_time": "11 月 28 日发布 v0.29.0",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0",
+      "summary": "工作区记忆可在任务工作树之间保留。托管运行环境在消息代理故障切换后，核验结果与检查点再恢复原任务；自定义兼容接口还可自动获取候选模型。",
+      "keywords": [
+        "Qwen Code",
+        "工作树",
+        "故障恢复"
+      ],
+      "technical_value": "并行维护设备软件分支时，可验证项目约定能否跨工作树共享、不同项目的记忆能否隔离；故障恢复测试应检查一次工具操作是否只执行了一次。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "正式版本",
+      "coverage": "11 月 28 日发布"
+    }
+  ]
+}
