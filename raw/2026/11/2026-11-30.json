@@ -1,0 +1,246 @@
+{
+  "report_date": "2026-11-30",
+  "timezone": "Asia/Shanghai",
+  "collection_window": {
+    "end": "2026-11-30T08:00:00+08:00",
+    "primary_start": "2026-11-29T08:00:00+08:00",
+    "supplement_start": "2026-11-23T08:00:00+08:00",
+    "note": "仅给出日期的来源保留原始精度。"
+  },
+  "collection_summary": {
+    "total": 9,
+    "news": 8,
+    "papers": 1,
+    "high_value_threshold": 4,
+    "high_value": 7,
+    "by_category": {
+      "精密自动化与半导体装备": 3,
+      "AI 大模型与 Agent": 1,
+      "运动控制与机器视觉": 1,
+      "工业软件与智能制造": 1,
+      "科技界动态": 1,
+      "精密制造与装备论文": 1,
+      "GitHub 值得关注的开源项目": 1
+    },
+    "highlights": [
+      {
+        "id": "20261130-01",
+        "summary": "上海精测签订 1.998 亿元前道量检测设备销售合同，客户验收与交付进展仍待后续披露。"
+      },
+      {
+        "id": "20261130-06",
+        "summary": "CODESYS 文件式工程存储支持加载外部修改，可用分支切换测试验证 PLC 编辑器是否正确反映磁盘变化。"
+      },
+      {
+        "id": "20261130-08",
+        "summary": "回流焊论文用七个热电偶重建整板温度场。五个内部测点的留一验证平均绝对误差为 1.39 °C，实验覆盖一块板的一个时刻。"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "20261130-01",
+      "title": "上海精测签订 1.998 亿元半导体前道量检测设备合同",
+      "category": "精密自动化与半导体装备",
+      "source": "武汉精测电子集团（新浪财经转载公告全文）",
+      "source_type": "公司公告转载",
+      "published_at": "2026-11-27",
+      "event_time": "11 月 27 日披露，公告称近日签约",
+      "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12727073&stockid=300567",
+      "summary": "控股子公司上海精测与客户签订设备销售合同，总金额为人民币 1.998 亿元。公告披露了前道量检测用途，具体设备组合和验收结果尚未公布。",
+      "keywords": [
+        "前道量测",
+        "检测设备",
+        "订单"
+      ],
+      "technical_value": "跟踪国产量检测设备导入时，可将签约、交付、量测重复性验收和客户放行分项记录。本次能确认的是签约。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "公司公告",
+      "coverage": "近7日补充"
+    },
+    {
+      "id": "20261130-02",
+      "title": "普达特披露半导体设备新增 14 台订单，其中 12 台为单片清洗设备",
+      "category": "精密自动化与半导体装备",
+      "source": "普达特科技（香港交易所公告）",
+      "source_type": "交易所公司公告",
+      "published_at": "2026-11-27T22:48:00+08:00",
+      "event_time": "统计期为截至 9 月 30 日的六个月；11 月 27 日披露",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112702010_c.pdf",
+      "summary": "新增订单包括 3 台 CUBE、9 台 OCTOPUS/OCTOPUS-SP 和 2 台 LP-SiN 炉管设备。其中 4 台硫酸清洗设备已计入 9 台 OCTOPUS 系列，在手订单为 4.56 亿港元。",
+      "keywords": [
+        "单片清洗",
+        "LPCVD",
+        "设备订单"
+      ],
+      "technical_value": "清洗设备验收应分别记录背面清洗、去胶和金属残留去除的结果；订单结构也提示这些配方需分别规划测试样片。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "中期业绩披露",
+      "coverage": "近7日补充"
+    },
+    {
+      "id": "20261130-03",
+      "title": "研华预告晶圆前道检测用高速对准演示",
+      "category": "精密自动化与半导体装备",
+      "source": "研华日本",
+      "source_type": "企业公告",
+      "published_at": "2026-11-25",
+      "event_time": "计划于 12 月 9—11 日在东京 SEMICON Japan 展示",
+      "url": "https://www.advantech.com/ja-jp/resources/news/77397d69-33cb-4584-9871-6ee05f0cadd3",
+      "summary": "研华公布面向前道晶圆检测与计量的高速对准动态演示，并列出基于 AMAX 和 EtherCAT 的控制平台。公告未给出对准精度与节拍的实测数值。",
+      "keywords": [
+        "晶圆检测",
+        "对准",
+        "前道计量"
+      ],
+      "technical_value": "评估类似设备时，可以同一晶圆标记重复测量，将识别耗时、平台稳定时间和对准残差分开记录，判断节拍受哪一步限制。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "展项预告",
+      "coverage": "近7日补充"
+    },
+    {
+      "id": "20261130-04",
+      "title": "星辰 Xing4.1-Preview 公布模型配置与推理接口",
+      "category": "AI 大模型与 Agent",
+      "source": "星辰团队（ModelScope 模型卡）",
+      "source_type": "官方模型卡",
+      "published_at": "2026-11-25",
+      "event_time": "11 月 25 日模型卡更新；该日期为文档更新时间",
+      "url": "https://modelscope.cn/models/XingChen-AGI/Xing4.1-Preview",
+      "summary": "模型采用混合专家架构，总参数 285B，每个 token 激活 17B 参数，原生上下文上限为 1M token。团队同时提供兼容 OpenAI 的推理接口。",
+      "keywords": [
+        "MoE",
+        "长上下文",
+        "推理部署"
+      ],
+      "technical_value": "做本地部署预算时，要按总权重和目标上下文核算显存。17B 是每个 token 激活的参数量，不能据此估算整模型的权重占用。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "预览版模型卡更新",
+      "coverage": "近7日补充",
+      "supporting_url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview"
+    },
+    {
+      "id": "20261130-05",
+      "title": "倍福在 SPS 展示 TwinCAT MC3 运动控制软件",
+      "category": "运动控制与机器视觉",
+      "source": "倍福",
+      "source_type": "企业活动记录",
+      "published_at": "2026-11-25",
+      "event_time": "11 月 25 日 SPS 第二天专题演示",
+      "url": "https://www.beckhoff.com/ja-jp/company/news/multimedia-sps-2026-day-2-beckhoff-live-interactive-november-25-2026.html",
+      "summary": "倍福将 TwinCAT MC3 列入展会直播，介绍新一代运动控制软件。公开展会页可作为查找演示与产品资料的入口。",
+      "keywords": [
+        "TwinCAT MC3",
+        "运动控制",
+        "SPS"
+      ],
+      "technical_value": "在既有轴控项目评估迁移时，可用同一组点位、插补及复位动作回放，对比周期抖动、跟随误差和异常恢复行为。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "展会演示",
+      "coverage": "近7日补充"
+    },
+    {
+      "id": "20261130-06",
+      "title": "CODESYS 文件式工程存储更新，支持加载外部修改",
+      "category": "工业软件与智能制造",
+      "source": "CODESYS 官方版本记录",
+      "source_type": "官方更新日志",
+      "published_at": "2026-11-26",
+      "event_time": "11 月 26 日发布 File-Based Storage 1.1.0.0",
+      "url": "https://www.codesys.com/",
+      "summary": "版本说明列出两项更新：加载外部修改，以及针对 CODESYS Git 2.0 的优化。PLC 工程通过 Git 切换分支或合并后，这直接关系到编辑器如何获取磁盘上的变化。",
+      "keywords": [
+        "PLC",
+        "Git",
+        "工程版本管理"
+      ],
+      "technical_value": "可用两条分支修改同一功能块，验证切换后编辑器内容、磁盘文件和重新编译结果一致，再纳入团队回归流程。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "官方版本更新",
+      "coverage": "近7日补充"
+    },
+    {
+      "id": "20261130-07",
+      "title": "媒体称三星争取谷歌与亚马逊下一代服务器 CPU 代工机会",
+      "category": "科技界动态",
+      "source": "观点网",
+      "source_type": "媒体报道",
+      "published_at": "2026-11-29T22:25:00+08:00",
+      "event_time": "11 月 29 日报道；订单签署与量产日期未经确认",
+      "url": "https://www.guandian.hk/article/20261129/10081796.html",
+      "summary": "报道指三星正争取用 2 nm 工艺承接服务器 CPU 项目，涉及亚马逊和谷歌。现有报道未确认订单归属、投片量或量产时间。",
+      "keywords": [
+        "三星代工",
+        "服务器CPU",
+        "2nm"
+      ],
+      "technical_value": "这条消息可用于跟踪先进制程的客户验证进展；设备需求测算仍需等待客户定点、投片或产能配置披露。",
+      "relevance_score": 3,
+      "confidence": "中",
+      "status": "媒体报道，未经官方确认",
+      "coverage": "最近一日"
+    },
+    {
+      "id": "20261130-08",
+      "title": "回流焊温度场重建：用七个热电偶估计整板温度分布",
+      "category": "精密制造与装备论文",
+      "source": "Machines",
+      "source_type": "期刊论文",
+      "published_at": "2026-11-24",
+      "event_time": "11 月 24 日发表；测量数据对应一次选定时刻",
+      "url": "https://www.mdpi.com/2075-1702/14/12/1399",
+      "summary": "作者将约 10 × 15 cm 的 PCB 离散成 10 × 15 个网格，以七个 K 型热电偶读数为输入。预先计算各测点单位激励的温度场后，即可在线叠加重建整板温度分布。",
+      "keywords": [
+        "SMT",
+        "回流焊",
+        "温度场重建"
+      ],
+      "technical_value": "换型验证可先在同一板型上留出独立热电偶，对升温、峰值和冷却阶段分别计算误差，再决定哪些工况适合在线估计。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "期刊正式发表",
+      "coverage": "近7日补充",
+      "paper": {
+        "authors": [
+          "Árpád Gábor Móré",
+          "Ádám Móré",
+          "Rafael Ruben Boros",
+          "Attila Trohák"
+        ],
+        "journal": "Machines，第 14 卷第 12 期，1399",
+        "doi": "10.3390/machines14121399",
+        "core_technology": "作者将约 10 × 15 cm 的 PCB 离散成 10 × 15 个网格，以七个 K 型热电偶读数为输入。预先计算各测点单位激励的温度场后，即可在线叠加重建整板温度分布。",
+        "author_view": "在网格与测点布局固定时，预计算影响矩阵可减少在线求解耗时，让少量实测值更快转换成温度分布估计。",
+        "evidence_limits": "单板、单时刻的数据中，五个内部测点逐个留出，平均绝对误差为 1.39 °C；影响矩阵在线求值比基线迭代约快 54 倍。该倍数只衡量计算阶段，现有试验也不足以说明整条回流曲线的精度。",
+        "engineering_implication": "换型验证可先在同一板型上留出独立热电偶，对升温、峰值和冷却阶段分别计算误差，再决定哪些工况适合在线估计。"
+      }
+    },
+    {
+      "id": "20261130-09",
+      "title": "Lithe Desktop 0.8.21 在编辑器中预览本机 Agent 对话",
+      "category": "GitHub 值得关注的开源项目",
+      "source": "Lithe-IDEA 官方 GitHub 仓库",
+      "source_type": "官方仓库发行说明",
+      "published_at": "2026-11-29",
+      "event_time": "11 月 29 日发布 desktop-v0.8.21",
+      "url": "https://github.com/1lck/Lithe-IDEA/releases/tag/desktop-v0.8.21",
+      "summary": "安装对应插件后，可在 IDE 内与本机 Codex 或 Claude Code 命令行工具对话，附加文件并展开查看命令和文件改动。Agent 窗口仍为早期预览。",
+      "keywords": [
+        "开源IDE",
+        "代码Agent",
+        "插件"
+      ],
+      "technical_value": "测试代码助手接入时，可用一个小型工程检查附加文件、展示差异和撤销改动的流程。本机启动 CLI 与模型请求是否出网需分别验证。",
+      "relevance_score": 3,
+      "confidence": "高",
+      "status": "版本发布，Agent 功能为预览",
+      "coverage": "最近一日"
+    }
+  ]
+}
