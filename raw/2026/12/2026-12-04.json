@@ -1,0 +1,214 @@
+{
+  "report_date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "collection_window": {
+    "end": "2026-12-04T08:00:00+08:00",
+    "primary_start": "2026-12-03T08:00:00+08:00",
+    "supplement_start": "2026-11-27T08:00:00+08:00",
+    "date_precision": "未披露时刻的来源保留原日期；专题论文单列原始发表日。"
+  },
+  "collection_summary": {
+    "highlights": "日立高新与 Fractilia 将验证如何从电镜图像中分离成像噪声与工艺波动。东丽预告超薄芯片转移技术，富士胶片开始为先进封装客户制备感光干膜样品。论文专题讨论如何用三条轨迹定位轮廓误差来源。",
+    "total": 9,
+    "category_counts": {
+      "精密自动化与半导体装备": 3,
+      "AI 大模型与 Agent": 1,
+      "运动控制与机器视觉": 1,
+      "工业软件与智能制造": 1,
+      "科技界动态": 1,
+      "精密制造与装备论文": 1,
+      "GitHub 值得关注的开源项目": 1
+    },
+    "high_value": 8,
+    "high_value_min_score": 4
+  },
+  "items": [
+    {
+      "id": "20261204-01",
+      "title": "日立高新与 Fractilia 启动 CD-SEM 随机图形误差自动量测验证",
+      "category": "精密自动化与半导体装备",
+      "source": "日立高新",
+      "source_type": "企业公告",
+      "published_at": "2026-12-03",
+      "event_time": "12 月 3 日公布合作，概念验证待开展",
+      "url": "https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/12/261203.pdf",
+      "summary": "双方拟把关键尺寸扫描电镜（CD-SEM）的取像与 Fractilia 的分析软件连接起来，从电镜图像噪声中分离线边粗糙度、线宽粗糙度与局部尺寸波动。",
+      "keywords": [
+        "CD-SEM",
+        "线边粗糙度",
+        "量测重复性"
+      ],
+      "technical_value": "在重复拍摄同一区域时保留原图，可分别估算成像噪声与图形本身的波动；这两项混在一起会影响工艺报警阈值。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "合作验证"
+    },
+    {
+      "id": "20261204-02",
+      "title": "东丽将展示用于光电共封装的超薄芯片转移技术",
+      "category": "精密自动化与半导体装备",
+      "source": "东丽工程",
+      "source_type": "企业公告",
+      "published_at": "2026-12-03",
+      "event_time": "2026-12-09 至 12-11（计划展期）",
+      "url": "https://www.toray-eng.co.jp/news/2026/20261203.html",
+      "summary": "东丽在 SEMICON Japan 预告中将超薄芯片转移列为开发中技术，并列出面向光电共封装（CPO）的贴装与检测设备。",
+      "keywords": [
+        "CPO",
+        "芯片转移",
+        "精密贴装"
+      ],
+      "technical_value": "评估超薄芯片转移时，可用同一组基准标记测量拾取前、释放后的位置与角度，区分初始对准误差和释放引入的偏移。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "研发中，展前公告"
+    },
+    {
+      "id": "20261204-03",
+      "title": "富士胶片启动先进封装用感光聚酰亚胺干膜样品生产",
+      "category": "精密自动化与半导体装备",
+      "source": "富士胶片",
+      "source_type": "企业公告",
+      "published_at": "2026-12-03",
+      "event_time": "截至 12 月 3 日已启动制样，具体起始日未披露",
+      "url": "https://www.fujifilm.com/ae/en/news/hq/14262",
+      "summary": "富士胶片将用接近量产的条件制样，供客户验证。厂商报告在 10 µm 厚膜中形成直径 7 µm 的通孔，材料兼容光刻与激光加工。",
+      "keywords": [
+        "先进封装",
+        "聚酰亚胺",
+        "微孔"
+      ],
+      "technical_value": "同一孔径下可分别记录膜厚、孔口与孔底尺寸，并按板内位置统计偏差，用于评估贴膜和开孔设备的工艺窗口。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "厂商制样及测试结果"
+    },
+    {
+      "id": "20261204-04",
+      "title": "Ai2 开放 MolmoWeb 2 视觉网页 Agent 的权重和训练数据",
+      "category": "AI 大模型与 Agent",
+      "source": "Allen Institute for AI",
+      "source_type": "研究机构公告",
+      "published_at": "2026-12-02",
+      "event_time": "2026-12-02",
+      "url": "https://allenai.org/blog/molmoweb2",
+      "summary": "模型直接操作网页上的可见控件，面向多步浏览任务。团队发布三种规模的权重与训练数据，最小为 4B，最大为 27B。",
+      "keywords": [
+        "视觉Agent",
+        "网页自动化",
+        "开放权重"
+      ],
+      "technical_value": "评估内网页面回归测试时，可用同一批只读任务比较小模型与大模型的完成率、误点次数和端到端耗时。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "近七日补充"
+    },
+    {
+      "id": "20261204-05",
+      "title": "Linx 公布横滨展的在线三维测量与 HALCON 26.11 演示",
+      "category": "运动控制与机器视觉",
+      "source": "Linx",
+      "source_type": "企业展讯",
+      "published_at": "2026-12-01",
+      "event_time": "2026-12-02 至 12-04（公告所列展期）",
+      "url": "https://linx.jp/news/press261201/",
+      "summary": "Linx 列出面向在线三维测量与检测的智能传感器和 HALCON 26.11 图像处理软件，并安排机器视觉技术讲解。",
+      "keywords": [
+        "三维计量",
+        "HALCON",
+        "在线检测"
+      ],
+      "technical_value": "比较传感器内置测量和主机端算法时，可采同一阶差件，分别统计高度偏差、重复性与触发至输出的延迟。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "近七日补充，展讯"
+    },
+    {
+      "id": "20261204-06",
+      "title": "平田机工案例披露如何将设备干涉检查提前到三维仿真",
+      "category": "工业软件与智能制造",
+      "source": "日经 XTECH Active",
+      "source_type": "行业媒体刊载白皮书",
+      "published_at": "2026-12-03",
+      "event_time": "12 月 3 日刊载案例，产线实施日期未披露",
+      "url": "https://active.nikkeibp.co.jp/atcl/wp/b/26/11/26/06578/",
+      "summary": "案例称，原先需 3 人用 3 至 10 天执行的干涉检查和现场验证，导入三维数字仿真后由 1 人约 2 小时完成。数字针对案例所述环节。",
+      "keywords": [
+        "虚拟调试",
+        "干涉检测",
+        "三维仿真"
+      ],
+      "technical_value": "自建回归平台可同时统计单次检查工时和实机发现的漏检碰撞，观察仿真提速后是否仍覆盖真实边界。",
+      "relevance_score": 4,
+      "confidence": "中高",
+      "status": "案例方数据"
+    },
+    {
+      "id": "20261204-07",
+      "title": "Marvell 与 Lumentum 两位 CEO 讨论拟议合并的光互连路线",
+      "category": "科技界动态",
+      "source": "Marvell 投资者关系",
+      "source_type": "监管披露会议实录",
+      "published_at": "2026-12-03",
+      "event_time": "2026-12-02（UBS 会议）",
+      "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133996/tm2630233d8_425.htm",
+      "summary": "两家公司高管在会议上说明，拟将 Marvell 的半导体技术与 Lumentum 的光子技术结合，用于 AI 数据中心互连。Marvell 次日披露会议实录。",
+      "keywords": [
+        "光互连",
+        "光子器件",
+        "拟议合并"
+      ],
+      "technical_value": "对光耦合装备开发，后续可跟踪客户何时给出封装接口、对准容差和测试节拍，再判断设备需求。",
+      "relevance_score": 3,
+      "confidence": "高",
+      "status": "管理层观点"
+    },
+    {
+      "id": "20261204-08",
+      "title": "专题选读｜三轴轮廓误差究竟来自轨迹规划还是伺服执行？",
+      "category": "精密制造与装备论文",
+      "source": "Machines",
+      "source_type": "同行评审研究论文",
+      "published_at": "2026-11-12",
+      "event_time": "2026-11-12（在线发表）",
+      "url": "https://www.mdpi.com/2075-1702/14/11/1342",
+      "summary": "研究把 G 代码名义轨迹、控制器目标轨迹和实测轨迹映射到同一几何基准，分别计算规划与执行带来的偏差，并分析两者方向对最终轮廓误差的影响。",
+      "keywords": [
+        "轮廓误差",
+        "插补",
+        "伺服跟随"
+      ],
+      "technical_value": "贴装平台做转角回归时，可同步导出规划前路径、插补指令与编码器反馈，分段绘制误差。若目标轨迹已经偏离名义路径，应先检查轨迹规划参数。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "专题选读",
+      "paper": {
+        "作者": "Linwei Zhang、Kangyong Gao、Liaomo Zheng、Beibei Li、Shiyu Wang、Shu Li",
+        "期刊与DOI": "Machines 14(11), 1342；10.3390/machines14111342",
+        "核心技术": "将三条轨迹对齐至共同几何基准，分解控制参数改变引起的轮廓误差增量，保留规划偏差与执行偏差方向之间的相互作用。",
+        "作者观点": "进给速度扰动下，直线稳态段由伺服执行贡献主导；靠近转角，规划和方向交互的贡献增加。",
+        "实验证据与边界": "在 LinuxCNC/EtherCAT 三轴平动平台上评估 8 套控制配置，每套独立重复 4 次。实验对象是数控轮廓跟踪，贴装平台的停稳误差与视觉标定残差仍需独立验证。"
+      }
+    },
+    {
+      "id": "20261204-09",
+      "title": "Paperclip 更新中断恢复机制，任务可从最近保存的工作继续",
+      "category": "GitHub 值得关注的开源项目",
+      "source": "paperclipai/paperclip",
+      "source_type": "GitHub 官方发行记录",
+      "published_at": "2026-12-03",
+      "event_time": "2026-12-02（维护者标注发行日）；12-03 刊登于 GitHub",
+      "url": "https://github.com/paperclipai/paperclip/releases/tag/v2026.1202.0",
+      "summary": "v2026.1202.0 在无法原样恢复时，会从最后保存的工作启动新运行。服务重启或重新部署也不再消耗任务的失败次数额度。",
+      "keywords": [
+        "Agent编排",
+        "断点恢复",
+        "自动化"
+      ],
+      "technical_value": "用它编排采集或测试时，可在写文件后、发送通知前模拟重启，核对恢复位置和外部动作是否会重复。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "正式版本"
+    }
+  ]
+}
