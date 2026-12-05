@@ -1,0 +1,235 @@
+{
+  "report_date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "collection_window": {
+    "end": "2026-12-05T08:00:00+08:00",
+    "primary_start": "2026-12-04T08:00:00+08:00",
+    "supplement_start": "2026-11-28T08:00:00+08:00",
+    "date_precision": "仅披露日期时保留来源日期；已知发布时刻折算为北京时间。"
+  },
+  "collection_summary": {
+    "highlights": "Inter Action 公布用于测晶圆厚度、翘曲和边缘轮廓的两款原型；太阳控股报告在 12 英寸晶圆上形成关键尺寸 500 nm 的重布线层。本期论文给出了五类手眼标定评价指标，可用来核对图像残差与机器人实际定位表现。",
+    "total": 10,
+    "category_counts": {
+      "精密自动化与半导体装备": 4,
+      "AI 大模型与 Agent": 1,
+      "运动控制与机器视觉": 1,
+      "工业软件与智能制造": 1,
+      "科技界动态": 1,
+      "精密制造与装备论文": 1,
+      "GitHub 值得关注的开源项目": 1
+    },
+    "high_value": 9,
+    "high_value_min_score": 4
+  },
+  "items": [
+    {
+      "id": "20261205-01",
+      "title": "Inter Action 公布两款线边量测原型：分别测晶圆翘曲与边缘轮廓",
+      "category": "精密自动化与半导体装备",
+      "source": "Inter Action",
+      "source_type": "企业公告",
+      "published_at": "2026-12-04",
+      "event_time": "2026-12-04 产品页公开；12-09 起计划展示原型",
+      "url": "https://www.japaninvest.jp/contents/tdnetPdf.ashx?pkey=1573820",
+      "summary": "MicroGazer MT 测量晶圆厚度与翘曲，ME 测量边缘轮廓。公司将两者定位于工程人员在产线旁开展的测量。",
+      "keywords": [
+        "晶圆翘曲",
+        "边缘轮廓",
+        "线边量测"
+      ],
+      "technical_value": "评估薄片夹持方案时，可分别记录中心至边缘的翘曲分布和边缘截面，检查异常是否随支撑位置变化。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "原型展前公告"
+    },
+    {
+      "id": "20261205-02",
+      "title": "太阳控股报告在 12 英寸晶圆上形成关键尺寸 500 nm 的重布线层",
+      "category": "精密自动化与半导体装备",
+      "source": "太阳控股",
+      "source_type": "企业研究公告",
+      "published_at": "2026-12-04",
+      "event_time": "2026-12-04（新加坡 EPTC 报告）",
+      "url": "https://www.taiyo-hd.co.jp/en/news/news20261204000001/main/0/link/en20261204_01.pdf",
+      "summary": "公司在 EPTC 介绍与 imec 合作的先进封装研究。团队采用 FPIM 材料和双镶嵌工艺，在 12 英寸晶圆上形成关键尺寸为 500 nm 的重布线层（RDL）。",
+      "keywords": [
+        "先进封装",
+        "重布线",
+        "双镶嵌"
+      ],
+      "technical_value": "设备评估要区分图形关键尺寸、层间套刻误差和整片良率。此次披露的 500 nm 对应第一项。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "会议研究结果"
+    },
+    {
+      "id": "20261205-03",
+      "title": "三丰预告用非接触位移传感器实测玻璃基板",
+      "category": "精密自动化与半导体装备",
+      "source": "三丰 Mitutoyo",
+      "source_type": "企业展讯",
+      "published_at": "2026-12-04",
+      "event_time": "2026-12-09 至 12-11（计划展期）",
+      "url": "https://www.mitutoyo.co.jp/news/2026-12-04-0/",
+      "summary": "三丰计划使用配有非接触位移传感器的 QUICK VISION HYBRID TYPE4 系列演示玻璃基板测量，同场介绍先进封装计量案例。",
+      "keywords": [
+        "玻璃基板",
+        "位移传感器",
+        "非接触计量"
+      ],
+      "technical_value": "透明基板测高可用已知厚度的样件检查上下表面误识别，并记录倾斜、反光和支撑方式对读数的影响。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "展前公告"
+    },
+    {
+      "id": "20261205-04",
+      "title": "OpenLight 订购 Aehr 晶圆级激光器老化测试设备",
+      "category": "精密自动化与半导体装备",
+      "source": "Aehr Test Systems",
+      "source_type": "企业公告",
+      "published_at": "2026-12-01",
+      "event_time": "截至 12-01 已收到订单，签约及交付日期未披露",
+      "url": "https://www.aehr.com/2026/12/aehr-test-systems-receives-first-fox-xp-production-wafer-level-burn-in-order-from-openlight-photonics/",
+      "summary": "Aehr 披露首次收到 OpenLight 对整套 FOX-XP 晶圆级测试与老化单元的订单，面向集成激光器的硅光器件可靠性筛选。",
+      "keywords": [
+        "硅光",
+        "晶圆级老化",
+        "激光器"
+      ],
+      "technical_value": "将老化前后的光功率按晶圆坐标和通道编号关联，可给后段耦合调试提供器件基线，帮助定位低功率通道。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "近七日补充，订单披露"
+    },
+    {
+      "id": "20261205-05",
+      "title": "Ai2 发布可从文档构建训练环境的深度研究 Agent",
+      "category": "AI 大模型与 Agent",
+      "source": "Ai2",
+      "source_type": "研究机构公告",
+      "published_at": "2026-12-01",
+      "event_time": "2026-12-01",
+      "url": "https://allenai.org/blog/dr-tulu2",
+      "summary": "DR Tulu 2 是在模拟搜索环境中训练的 4B 研究 Agent。同步发布的 DR-Anything 框架可从文档集合生成训练所用的环境和任务。",
+      "keywords": [
+        "Agent",
+        "文档检索",
+        "开放模型"
+      ],
+      "technical_value": "内网设备知识库可用历史手册构造带已知出处的测试题，再按手册版本留出测试集，核查模型能否引用正确页段。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "近七日补充"
+    },
+    {
+      "id": "20261205-06",
+      "title": "Silicon Device 开始经销全局快门 HDR 工业相机 See3CAM_37CUGM",
+      "category": "运动控制与机器视觉",
+      "source": "Silicon Device（PR TIMES）",
+      "source_type": "经销商公告",
+      "published_at": "2026-12-04T10:50:00+08:00",
+      "event_time": "2026-12-03（日本开始经销）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000027.000195326.html",
+      "summary": "这款 300 万像素单色 USB 相机采用 IMX900 全局快门传感器，支持相机内 HDR 处理和高速局部区域采集。公告给出的最高动态范围为 120 dB。",
+      "keywords": [
+        "全局快门",
+        "HDR",
+        "机器视觉"
+      ],
+      "technical_value": "在移动高反光工件上，可分别测量开关 HDR 时的过曝比例、边缘位置偏差和周期抖动，判断定位工位能否受益。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "经销公告"
+    },
+    {
+      "id": "20261205-07",
+      "title": "neexo 用 Unity 数字孪生检验 AI 修改后的 PLC 程序",
+      "category": "工业软件与智能制造",
+      "source": "Unity／neexo",
+      "source_type": "企业技术博客",
+      "published_at": "2026-12-03",
+      "event_time": "2026-12-03（案例发表；部署日期未披露）",
+      "url": "https://unity.com/blog/ai-plc-testing-unity-digital-twin",
+      "summary": "neexo 介绍将 PLC 软件验证与 Unity 设备仿真串联的测试流程：修改程序后，先验证软件，再用虚拟设备运行并评价动作结果。",
+      "keywords": [
+        "PLC",
+        "数字孪生",
+        "回归测试"
+      ],
+      "technical_value": "设备回归库可先选物料交接用例，给出传感器初态、允许的动作顺序和超时判据，使仿真能自动判定是否卡在交接步骤。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "近七日补充，企业案例"
+    },
+    {
+      "id": "20261205-08",
+      "title": "台积电亚利桑那州第五期工程举行动土仪式",
+      "category": "科技界动态",
+      "source": "美联社",
+      "source_type": "现场媒体报道",
+      "published_at": "2026-12-04",
+      "event_time": "2026-12-04（美国亚利桑那州当地日期）",
+      "url": "https://apnews.com/article/66ca03be56e2b6c5606e1bb82b4d3b06",
+      "summary": "美联社报道，台积电在凤凰城园区举行动土仪式，启动第五期建设。此前早报收录的是活动预告，本次更新为施工里程碑。",
+      "keywords": [
+        "台积电",
+        "晶圆厂建设",
+        "凤凰城"
+      ],
+      "technical_value": "跟踪设备需求时，可把土建开工、洁净室移交、机台搬入和验收分开记录，避免用动土日期推算到货。",
+      "relevance_score": 3,
+      "confidence": "高",
+      "status": "媒体报道，动土已举行"
+    },
+    {
+      "id": "20261205-09",
+      "title": "手眼标定怎么验收？用五类残差交叉检查六种求解器",
+      "category": "精密制造与装备论文",
+      "source": "Machines",
+      "source_type": "同行评审论文",
+      "published_at": "2026-12-02",
+      "event_time": "2026-12-02（在线发表）",
+      "url": "https://www.mdpi.com/2075-1702/14/12/1432",
+      "summary": "研究把手眼矩阵误差、手眼方程残差、标定板观测误差、末端定位误差和图像重投影误差放在同一评估流程中，用于比较六种标定求解器。",
+      "keywords": [
+        "手眼标定",
+        "重投影",
+        "末端定位"
+      ],
+      "technical_value": "贴装后若仍用机上 Mark Camera 验收，可加一组由独立量具测得的位置作为盲测点，检查同一相机在标定和验收中共同带入的偏差。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "近七日补充，研究论文",
+      "paper": {
+        "作者": "Yingming Lv、Wenping Yuan、Yuanbin Cheng、Qili Jiang、Zhenghe Zhang、Yi Feng、Jiyu Li",
+        "期刊与DOI": "Machines，14(12)，1432。DOI 10.3390/machines14121432",
+        "核心技术": "统一生成数据、运行求解器并计算五类误差，再通过可控的噪声扰动检查不同指标的敏感性。",
+        "作者观点": "评价标定方法需要覆盖不同环节；图像重投影只是其中一项，还应看机器人末端的实际定位表现。",
+        "实验证据与边界": "作者使用 RoboDK 仿真、实机数据和蒙特卡洛扰动。理想仿真中大多数平移误差低于 0.1 mm；实机实验中平移误差在 0.6 mm 以内，旋转误差约 0.1°。这些是研究平台的结果，不能直接作为贴片机验收公差。"
+      }
+    },
+    {
+      "id": "20261205-10",
+      "title": "Codex CLI 0.174.0 可从终端创建或恢复云端会话",
+      "category": "GitHub 值得关注的开源项目",
+      "source": "OpenAI",
+      "source_type": "官方版本说明",
+      "published_at": "2026-12-04",
+      "event_time": "2026-12-04",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+      "summary": "新版支持 codex --cloud 启动云端对话，codex resume --cloud 恢复会话。新建会话时可选择环境，终端会记住该项目选取的环境。",
+      "keywords": [
+        "Codex",
+        "CLI",
+        "云端开发",
+        "会话恢复"
+      ],
+      "technical_value": "同时维护多个测试仓库时，可分别指定构建环境，再恢复旧会话核对项目与依赖，减少在错误环境中执行回归测试的机会。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "正式版本"
+    }
+  ]
+}
