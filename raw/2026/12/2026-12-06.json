@@ -1,0 +1,228 @@
+{
+  "report_date": "2026-12-06",
+  "timezone": "Asia/Shanghai",
+  "collection_window": {
+    "end": "2026-12-06T08:00:00+08:00",
+    "primary_start": "2026-12-05T08:00:00+08:00",
+    "supplement_start": "2026-11-29T08:00:00+08:00"
+  },
+  "collection_summary": {
+    "total": 9,
+    "high_value": 7,
+    "high_value_threshold": 4,
+    "category_counts": {
+      "精密自动化与半导体装备": 3,
+      "AI 大模型与 Agent": 1,
+      "运动控制与机器视觉": 1,
+      "工业软件与智能制造": 1,
+      "科技界动态": 1,
+      "精密制造与装备论文": 1,
+      "GitHub 值得关注的开源项目": 1
+    },
+    "primary_count": 0,
+    "supplement_count": 9
+  },
+  "items": [
+    {
+      "id": "20261206-01",
+      "title": "长电科技发布 XDIPE 光电集成封装平台",
+      "category": "精密自动化与半导体装备",
+      "source": "IT之家",
+      "source_type": "媒体报道",
+      "published_at": "2026-12-04",
+      "event_time": "2026-12-03",
+      "url": "https://www.ithome.com/1/036/958.htm",
+      "summary": "据大会报道，长电科技在 APDC 发布 XDIPE，将光子器件与电子器件集成封装，并披露已有产品小批量生产。",
+      "keywords": [
+        "光电共封装",
+        "XDIPE",
+        "贴装"
+      ],
+      "technical_value": "评估光电共封装贴装工位时，可把耦合损耗与对准偏差一起记录，检验机械重复定位精度能否预测光学良率。",
+      "relevance_score": 5,
+      "confidence": "中",
+      "status": "媒体报道",
+      "collection_window": "近7天补充"
+    },
+    {
+      "id": "20261206-02",
+      "title": "御微半导体签约在武汉光谷建设量检测设备研发生产中心",
+      "category": "精密自动化与半导体装备",
+      "source": "武汉市投资促进局（来源：中国光谷）",
+      "source_type": "政府发布",
+      "published_at": "2026-12-04T09:56:00+08:00",
+      "event_time": "2026-12-02",
+      "url": "https://tc.wuhan.gov.cn/tzwh/tzzx/202612/t20261204_2889220.shtml",
+      "summary": "御微半导体与光谷签约，计划在光谷中心城布局半导体量检测设备研发和生产。项目进度为签约。",
+      "keywords": [
+        "半导体量测",
+        "缺陷检测",
+        "光谷"
+      ],
+      "technical_value": "设备选型可跟踪后续发布的测量重复性、样片条件与客户验收数据；本次披露尚不能用于产能估算。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已核实",
+      "collection_window": "近7天补充"
+    },
+    {
+      "id": "20261206-03",
+      "title": "新宇宙电机公布半导体材料气体检测器展品清单",
+      "category": "精密自动化与半导体装备",
+      "source": "新宇宙电机（PR TIMES）",
+      "source_type": "企业公告",
+      "published_at": "2026-12-02T10:30:00+08:00",
+      "event_time": "2026-12-09 至 2026-12-11（计划）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000167.000077903.html",
+      "summary": "公司计划在 SEMICON Japan 展示 PS-8 系列检测单元、XPS-7II 半导体材料气体检测器及实时化学物质监测仪。",
+      "keywords": [
+        "半导体设备",
+        "气体检测",
+        "XPS-7II"
+      ],
+      "technical_value": "对接设备报警系统时，可按气体种类分别核对传感器量程、响应时间和校准周期。公告提供了具体型号，便于逐项查询。",
+      "relevance_score": 3,
+      "confidence": "高",
+      "status": "官方预告",
+      "collection_window": "近7天补充"
+    },
+    {
+      "id": "20261206-04",
+      "title": "通义千问开放 Qwen4-35B-A3B 权重",
+      "category": "AI 大模型与 Agent",
+      "source": "阿里通义千问、Hugging Face",
+      "source_type": "官方模型卡与平台发布",
+      "published_at": "2026-12-04",
+      "event_time": "2026-12-04",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "summary": "Qwen 团队公开 Qwen4-35B-A3B，部署团队可获取权重，在本地任务上复现实测。",
+      "keywords": [
+        "Qwen",
+        "本地推理",
+        "开放权重"
+      ],
+      "technical_value": "稀疏激活模型的驻留内存与每步计算量需要分别测量。设备维护助手可用同一批故障日志比较首字延迟、峰值内存和诊断准确率。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已核实",
+      "collection_window": "近7天补充",
+      "publication_source": "https://huggingface.co/blog/qwen4"
+    },
+    {
+      "id": "20261206-05",
+      "title": "矢崎公布面向机器视觉开发的图像标注服务展项",
+      "category": "运动控制与机器视觉",
+      "source": "矢崎总业（PR TIMES）",
+      "source_type": "企业公告",
+      "published_at": "2026-12-01T13:00:00+08:00",
+      "event_time": "2026-12-02 至 2026-12-04（公告所列展期）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000029.000101378.html",
+      "summary": "矢崎为横滨国际画像机器展公布展示内容，针对不同标注方之间的标签偏差、难以自动处理的图像及 CAD 标记规则差异提供数据整理服务。",
+      "keywords": [
+        "机器视觉",
+        "图像标注",
+        "缺陷检测"
+      ],
+      "technical_value": "训练外观缺陷检测器前，可让两组标注人员独立标同一批边界样本，按缺陷类型复核分歧，避免把标签差异误判为模型退化。",
+      "relevance_score": 3,
+      "confidence": "高",
+      "status": "已核实",
+      "collection_window": "近7天补充"
+    },
+    {
+      "id": "20261206-06",
+      "title": "富士通推出可自动组合模型与数据的数字孪生框架",
+      "category": "工业软件与智能制造",
+      "source": "富士通",
+      "source_type": "企业新闻稿",
+      "published_at": "2026-12-02",
+      "event_time": "2026-12-02（公布）；2026-12（计划开始试用）",
+      "url": "https://global.fujitsu/en-global/pr/news/2026/12/02-01",
+      "summary": "DTI 通过对话确定分析目标，选择模型、数据和仿真器，并检查组件前提、数据格式和时间粒度。配套开发库支持注册和复用组件。",
+      "keywords": [
+        "数字孪生",
+        "仿真",
+        "模型复用"
+      ],
+      "technical_value": "把运动轴、机器人和产线节拍模型接在一起时，可以先对照各模型的采样周期和输入输出单位，再用同一历史工单验证整线仿真。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "已核实",
+      "collection_window": "近7天补充"
+    },
+    {
+      "id": "20261206-07",
+      "title": "SEMI 公布三季度全球半导体设备销售额，同比增长 45%",
+      "category": "科技界动态",
+      "source": "SEMI",
+      "source_type": "行业协会原始统计",
+      "published_at": "2026-12-03",
+      "event_time": "2026 年第三季度",
+      "url": "https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-billings-increased-45-percent-year-over-year-in-q3-2026-semi-reports",
+      "summary": "SEMI 的 WWSEMS 统计显示，第三季度全球半导体设备销售额为 488.4 亿美元，同比增长 45%。",
+      "keywords": [
+        "设备市场",
+        "销售额",
+        "SEMI"
+      ],
+      "technical_value": "这是设备金额口径。评估贴装、检测等细分设备的需求时，还需核对产品分类和出货台数。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已核实",
+      "collection_window": "近7天补充"
+    },
+    {
+      "id": "20261206-08",
+      "title": "机器人标定如何结合可观测性分析与残差学习",
+      "category": "精密制造与装备论文",
+      "source": "Xiaoyu Li、Zhigang Gong，《Automation》",
+      "source_type": "同行评议论文",
+      "published_at": "2026-12-01",
+      "event_time": "2026-12-01（论文发表）",
+      "url": "https://www.mdpi.com/2673-4052/7/6/204",
+      "summary": "作者针对标量测距与三维位置测量的信息差异，先拟合运动学模型，再学习模型未能解释的残差。",
+      "keywords": [
+        "运动学标定",
+        "可观测性",
+        "残差补偿"
+      ],
+      "technical_value": "对贴装机构做标定时，可分别按工作区与负载留出独立验收集，检查误差补偿能否迁移到标定点之外。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "已核实",
+      "collection_window": "近7天补充",
+      "paper": {
+        "论文题名": "Observability-Aware Robot Calibration from Range and Position Measurements with Hybrid Residual Learning",
+        "作者": "Xiaoyu Li、Zhigang Gong",
+        "期刊": "Automation，7(6)，204",
+        "发表日期": "2026-12-01",
+        "DOI": "10.3390/automation7060204",
+        "核心技术": "根据测距与三维位置观测分别构建标定问题，在测量坐标系中学习运动学拟合后的残差。",
+        "作者观点": "消融实验中，移除残差补偿造成的平均误差增幅最大，说明单靠运动学参数拟合仍遗漏了重要误差项。",
+        "实验证据与边界": "在六轴和七轴机器人的八个开发评估数据块上，按块等权、五个随机种子取均值，误差为 1.325 mm，CatBoost 为 2.047 mm，降幅 35.25%。该平均值限于论文数据和划分，不能直接当作设备的绝对定位精度。",
+        "工程启发": "对贴装机构做标定时，可分别按工作区与负载留出独立验收集，检查误差补偿能否迁移到标定点之外。"
+      }
+    },
+    {
+      "id": "20261206-09",
+      "title": "Qwen Code v0.29.4 增加工具结果截断标记",
+      "category": "GitHub 值得关注的开源项目",
+      "source": "QwenLM/qwen-code",
+      "source_type": "GitHub 官方发行记录",
+      "published_at": "2026-12-04",
+      "event_time": "2026-12-04",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.4",
+      "summary": "嵌套工具或大型 MCP 响应被裁剪时，调用方可以读取截断标记；钩子失败时也可设置阻断行为。",
+      "keywords": [
+        "MCP",
+        "回归测试",
+        "工具调用"
+      ],
+      "technical_value": "让分析回归日志的 Agent 在输入不完整时按范围重读，避免把看不到的文件尾部当成测试全部通过。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已核实",
+      "collection_window": "近7天补充"
+    }
+  ]
+}
