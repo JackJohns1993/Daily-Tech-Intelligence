@@ -1,0 +1,228 @@
+{
+  "report_date": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "collection_window": {
+    "end": "2026-12-07T08:00:00+08:00",
+    "primary_start": "2026-12-06T08:00:00+08:00",
+    "supplement_start": "2026-11-30T08:00:00+08:00"
+  },
+  "collection_summary": {
+    "total": 9,
+    "category_counts": {
+      "精密自动化与半导体装备": 3,
+      "AI 大模型与 Agent": 1,
+      "运动控制与机器视觉": 1,
+      "工业软件与智能制造": 1,
+      "科技界动态": 1,
+      "精密制造与装备论文": 1,
+      "GitHub 值得关注的开源项目": 1
+    },
+    "high_value": 7,
+    "high_value_threshold": 4,
+    "primary_count": 2,
+    "supplement_count": 6,
+    "专题选读": 1
+  },
+  "items": [
+    {
+      "id": "20261207-01",
+      "title": "Nova 中标上海特色工艺产线的集成膜厚量测设备",
+      "category": "精密自动化与半导体装备",
+      "source": "上海采招网",
+      "source_type": "中标公告转载",
+      "published_at": "2026-12-04T16:05:00+08:00",
+      "event_time": "2026-12-04（中标结果公布）",
+      "url": "https://3101.bidcenter.com.cn/bidinfo-4-a0f73512c37219a939febc860bb8a03000ce0799db09d7c0.html",
+      "summary": "项目 4197-2340SHJT0002/190 的中标人和制造商均列为 Nova。公开页面未披露型号、数量及合同额。",
+      "keywords": [
+        "膜厚量测",
+        "特色工艺",
+        "招标"
+      ],
+      "technical_value": "集成量测的选型可同时考察膜厚重复性、取样位置和测量对工艺节拍的影响。后续应以设备规格和验收文件核对。",
+      "relevance_score": 4,
+      "confidence": "中",
+      "status": "转载可核对",
+      "collection_window": "近7天补充"
+    },
+    {
+      "id": "20261207-02",
+      "title": "深圳高端存储芯片封测基地确定设计中标单位",
+      "category": "精密自动化与半导体装备",
+      "source": "深科技，巨潮资讯网",
+      "source_type": "上市公司公告",
+      "published_at": "2026-12-05",
+      "event_time": "2026-12-02（发出中标通知书）",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225707763.PDF",
+      "summary": "深科技子公司宝安沛顿向中国电子系统工程第四建设有限公司发出中标通知书。约 869.24 万元的中标额对应基地设计，范围包括工艺设计、管线接口和 BIM 应用。",
+      "keywords": [
+        "先进封装",
+        "封测",
+        "工艺设计"
+      ],
+      "technical_value": "这是核对设备尺寸、供电和厂务接口的设计阶段，可据此跟踪后续具体的封测设备招标。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已核实",
+      "collection_window": "近7天补充"
+    },
+    {
+      "id": "20261207-03",
+      "title": "上海沿浦董事会通过半导体专用设备合资项目",
+      "category": "精密自动化与半导体装备",
+      "source": "上海沿浦，巨潮资讯网",
+      "source_type": "上市公司公告",
+      "published_at": "2026-12-05",
+      "event_time": "2026-12-04（董事会审议通过）",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225708574.PDF",
+      "summary": "公司拟出资 1,200 万元，在黄山设立注册资本 2,000 万元的合资公司，持股 60%。公告所列主营业务为半导体器件专用设备制造和销售。",
+      "keywords": [
+        "专用设备",
+        "装备制造",
+        "投资"
+      ],
+      "technical_value": "跟踪项目从投资决议到样机、客户验证的进度。公告尚未给出具体设备型号或交付时间。",
+      "relevance_score": 3,
+      "confidence": "高",
+      "status": "已核实·拟投资",
+      "collection_window": "近7天补充"
+    },
+    {
+      "id": "20261207-04",
+      "title": "DeepSeek 公布系统性风险管理政策摘要，说明开放权重的评估条件",
+      "category": "AI 大模型与 Agent",
+      "source": "DeepSeek",
+      "source_type": "官方政策文件",
+      "published_at": "2026-12（文件署期，12月3日已公开可见）",
+      "event_time": "2026-12；具体上线时刻未披露",
+      "url": "https://static.deepseek.com/chat/transparency/a683d4a380e91fbd5582f08ac33b1afc314e51b3d335c5bdf1827cf536498e18.pdf",
+      "summary": "文件说明模型风险评估与发布审批。对于拟公开权重的模型，评估还需考虑脱离服务端防护后的表现。",
+      "keywords": [
+        "DeepSeek",
+        "开放权重",
+        "模型评估"
+      ],
+      "technical_value": "采用开放权重搭建本地助手时，可单列一组脱离原厂 API 后的评测，用实际部署环境检验风险控制。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已核实",
+      "collection_window": "近7天补充",
+      "secondary_url": "https://www.ithome.com/1/036/622.htm"
+    },
+    {
+      "id": "20261207-05",
+      "title": "海康机器人公布视觉与伺服同机运行的 32 轴台架结果",
+      "category": "运动控制与机器视觉",
+      "source": "海康机器人，中国工控网",
+      "source_type": "厂商技术发布",
+      "published_at": "2026-12-04T13:58:00+08:00",
+      "event_time": "2026-12-04 公布；测试日期未披露",
+      "url": "https://www.gongkong.com/news/202612/455437.html",
+      "summary": "VCP5000 将 Windows 视觉程序和硬实时控制分配到独立物理核，经共享内存交接工件编号与判定。厂商报告在 500 μs EtherCAT 周期下驱动 32 轴持续运行 168 小时。",
+      "keywords": [
+        "运动控制",
+        "机器视觉",
+        "EtherCAT"
+      ],
+      "technical_value": "在自有工位复测时，可同步记录视觉结果对应的工件编号、最坏周期抖动和漏分选次数，检验相机高负载下的整线表现。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "已核实·厂商台架数据",
+      "collection_window": "近7天补充"
+    },
+    {
+      "id": "20261207-06",
+      "title": "西门子用 Simcenter Amesim 比较再生制动策略",
+      "category": "工业软件与智能制造",
+      "source": "西门子",
+      "source_type": "官方技术博客",
+      "published_at": "2026-12-04",
+      "event_time": "2026-12-04（案例发表）",
+      "url": "https://blogs.sw.siemens.com/simcenter/simcenter-amesim-goes-agentic-accelerate-brake-blending-exploration-in-view-of-euro-7-regulation/",
+      "summary": "案例以已有电动车模型为起点，让 Agent 找到控制制动力分配的参数，再在相同车辆条件下建立基线，比较能耗、制动温度和颗粒排放潜势。",
+      "keywords": [
+        "系统仿真",
+        "回归验证",
+        "数字孪生"
+      ],
+      "technical_value": "设备仿真回归可沿用这种比较方法：固定负载和初始条件，每轮只变更一项控制策略，保存基线及模型版本。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已核实·仿真案例",
+      "collection_window": "近7天补充"
+    },
+    {
+      "id": "20261207-07",
+      "title": "媒体报道马斯克公开寻租已上线的 GB300，用于 Grok 推理",
+      "category": "科技界动态",
+      "source": "IT之家",
+      "source_type": "媒体报道",
+      "published_at": "2026-12-06T08:05:37+08:00",
+      "event_time": "截至12月6日报道时已发言；发帖时刻未核实",
+      "url": "https://www.ithome.com/1/037/580.htm",
+      "summary": "据报道，马斯克希望租用可立即投入服务的 GB300，把集群中剩余自有容量用于训练。发言表达的是采购意向，报道未披露签约规模。",
+      "keywords": [
+        "Grok",
+        "推理算力",
+        "GB300"
+      ],
+      "technical_value": "评估外部推理容量时，除了单卡报价，还需核对到货可用时间和跨节点网络条件。",
+      "relevance_score": 3,
+      "confidence": "中",
+      "status": "媒体报道",
+      "collection_window": "近24小时"
+    },
+    {
+      "id": "20261207-08",
+      "title": "专题选读｜三轴加工中心补偿后的平均误差和最坏误差相差多少？",
+      "category": "精密制造与装备论文",
+      "source": "Limin Song、Guijun Gao，Array",
+      "source_type": "期刊论文",
+      "published_at": "2026-12（卷期）",
+      "event_time": "实验日期未披露；刊载于 2026 年 12 月卷",
+      "url": "https://doi.org/10.1016/j.array.2026.101074",
+      "summary": "作者用多个温度测点的空间关系及长时间序列重建机床误差场，并在三轴立式加工中心实施补偿。",
+      "keywords": [
+        "机床精度",
+        "热误差",
+        "定位补偿"
+      ],
+      "technical_value": "制定验收指标时，应分别报告平均绝对误差和最大残差，并检查极值是否集中在特定轴位置或热状态。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "专题选读",
+      "collection_window": "专题选读",
+      "paper": {
+        "题名": "Deep learning-based error compensation for high-precision CNC machining",
+        "作者": "Limin Song、Guijun Gao",
+        "期刊": "Array，第 32 卷，文章 101074，2026 年 12 月卷；未确认首次在线日期",
+        "DOI": "10.1016/j.array.2026.101074",
+        "核心技术": "MEPINO 对误差进行多尺度分解，用图网络表征温度测点间的空间关联，再用状态空间序列模型和傅里叶神经算子重建误差场。",
+        "作者观点": "结合物理关系与数据建模有助于提高预测精度，仍需改善局部极端误差。",
+        "实验证据与边界": "在所测三轴立式加工中心上，补偿后平均绝对定位误差为 2.43 μm，最大残差为 8.67 μm。仅凭均值不足以保证每个位置都满足 ±5 μm 公差。",
+        "工程启发": "制定验收指标时，应分别报告平均绝对误差和最大残差，并检查极值是否集中在特定轴位置或热状态。"
+      }
+    },
+    {
+      "id": "20261207-09",
+      "title": "Orca 1.4.292 支持分支对话，并在回退消息时提示恢复工作区文件",
+      "category": "GitHub 值得关注的开源项目",
+      "source": "stablyai/orca",
+      "source_type": "GitHub 官方发行记录",
+      "published_at": "2026-12-06T19:00:00+08:00",
+      "event_time": "2026-12-06（版本发布）",
+      "url": "https://github.com/stablyai/orca/releases/tag/v1.4.292",
+      "summary": "这版为缺少原生支持的代码 Agent 增加对话分支和回退。回退消息时，用户可决定是否同时恢复工作区文件。",
+      "keywords": [
+        "代码助手",
+        "工作区",
+        "回退"
+      ],
+      "technical_value": "比较两套回归修复方案时，可从同一对话节点分支，并核对文件状态，让每次试验对应明确的代码起点。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已核实",
+      "collection_window": "近24小时"
+    }
+  ]
+}
