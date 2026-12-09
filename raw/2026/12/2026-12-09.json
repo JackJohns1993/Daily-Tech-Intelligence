@@ -1,0 +1,216 @@
+{
+  "report_date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "collection_window": {
+    "end": "2026-12-09T08:00:00+08:00",
+    "primary_start": "2026-12-08T08:00:00+08:00",
+    "supplement_start": "2026-12-02T08:00:00+08:00",
+    "date_precision": "原文只标日期时沿用原日期，不推断具体时刻。"
+  },
+  "collection_summary": {
+    "total": 9,
+    "high_value": 7,
+    "high_value_threshold": 4,
+    "category_counts": {
+      "精密自动化与半导体装备": 3,
+      "AI 大模型与 Agent": 1,
+      "运动控制与机器视觉": 1,
+      "工业软件与智能制造": 1,
+      "科技界动态": 1,
+      "精密制造与装备论文": 1,
+      "GitHub 值得关注的开源项目": 1
+    }
+  },
+  "items": [
+    {
+      "id": "20261209-01",
+      "title": "爱德万与东京精密联合开发 HA1210，将探针筛选移到裸片堆叠之前",
+      "category": "精密自动化与半导体装备",
+      "source": "爱德万测试",
+      "source_type": "企业公告",
+      "published_at": "2026-12-08",
+      "event_time": "12月8日公布设备",
+      "url": "https://www.advantest.com/tw/news/2026/20261208_02.html",
+      "summary": "HA1210 对切割后的单颗芯片进行探测，可与 V93000 测试系统配合，在多芯片封装前筛选合格裸片。设备结合精密对准和主动温控，处理大尺寸裸片翘曲及高引脚数下的接触问题。",
+      "keywords": [
+        "探针测试",
+        "裸片",
+        "温控"
+      ],
+      "technical_value": "编写探测工位验收程序时，可关联裸片编号、对准偏差、温度与接触重试次数，区分器件失效与探针接触异常。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "已核实"
+    },
+    {
+      "id": "20261209-02",
+      "title": "兴研为 KOACH Duet 增加面向单工位的洁净装置",
+      "category": "精密自动化与半导体装备",
+      "source": "兴研",
+      "source_type": "企业公告",
+      "published_at": "2026-12-08",
+      "event_time": "12月8日公布立式机型",
+      "url": "https://www.koken-ltd.co.jp/preview_pdf.php?h=bf13ecfe46643fc5e8824c3f0f2e5332",
+      "summary": "立式装置在局部工位同时控制颗粒物和分子污染。厂商给出的 ISO 1 级指标针对颗粒洁净度，公告另列化学过滤后不同污染物的测量结果。",
+      "keywords": [
+        "局部洁净",
+        "分子污染",
+        "装备验收"
+      ],
+      "technical_value": "制定工位验收方案时，可分别记录粒子计数和目标分子污染物浓度，并标明取样点在出风口还是工件表面。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已核实·厂商测量"
+    },
+    {
+      "id": "20261209-03",
+      "title": "盛帷半导体中标上海特色工艺产线晶圆背面清洗设备",
+      "category": "精密自动化与半导体装备",
+      "source": "上海采招网",
+      "source_type": "中标公告转载",
+      "published_at": "2026-12-08",
+      "event_time": "12月4日公示候选人，12月8日公布中标结果",
+      "url": "https://3101.bidcenter.com.cn/bidinfo-4-a0f73512c37219a9625a915ba2b44ac40f421b7f1f9e93d3.html",
+      "summary": "上海特色工艺生产线项目的“晶圆背面清洗-铜”标段公布中标人，为盛帷半导体设备（上海）有限公司。",
+      "keywords": [
+        "晶圆清洗",
+        "铜污染",
+        "中标"
+      ],
+      "technical_value": "该标段可用来跟踪背面铜污染控制设备的采购进度。清洗后残留量、金属交叉污染及节拍仍需看工艺验证数据。",
+      "relevance_score": 4,
+      "confidence": "中",
+      "status": "公告转载"
+    },
+    {
+      "id": "20261209-04",
+      "title": "Google 在 Gemini 推出 Nano Banana 3，支持对图中单个对象进行编辑",
+      "category": "AI 大模型与 Agent",
+      "source": "Google",
+      "source_type": "官方产品公告",
+      "published_at": "2026-12-08",
+      "event_time": "12月8日宣布在 Gemini 推出",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+      "summary": "新版图像模型与编辑器支持选取画面中的对象、调整局部内容，并从参考图建立自定义风格。",
+      "keywords": [
+        "多模态模型",
+        "Gemini",
+        "图像编辑"
+      ],
+      "technical_value": "设备软件团队可据此制作操作指引的界面示意图。涉及尺寸测量或缺陷判定的验证数据应保留原始采图。",
+      "relevance_score": 3,
+      "confidence": "高",
+      "status": "已核实"
+    },
+    {
+      "id": "20261209-05",
+      "title": "三菱电机公布六自由度磁悬浮执行器的三轴停止精度",
+      "category": "运动控制与机器视觉",
+      "source": "三菱电机",
+      "source_type": "企业研发公告",
+      "published_at": "2026-12-08T11:30:00+08:00",
+      "event_time": "12月8日公布内部评测；目标2030年向设备厂提供",
+      "url": "https://www.mitsubishielectric.co.jp/ja/pr/2026/pdf/1208_rd.pdf",
+      "summary": "执行器以非接触磁悬浮控制三个平移和三个旋转自由度。厂商内部评测给出的 X、Y、Z 停止精度分别为 ±1 nm、±2 nm、±4 nm 以内，指标定义为实际停止位置相对理论停止位置的偏差。",
+      "keywords": [
+        "磁悬浮",
+        "六自由度",
+        "定位精度"
+      ],
+      "technical_value": "比较纳米平台时，应随误差数字记录测量基准、负载、行程与到位等待时间，再评估装入整机后的误差预算。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "已核实·内部评测"
+    },
+    {
+      "id": "20261209-06",
+      "title": "Asteelflash 选定 FactoryLogix 作为 13 座工厂的统一 MES",
+      "category": "工业软件与智能制造",
+      "source": "Aegis Software（PublicNow 分发）",
+      "source_type": "企业公告",
+      "published_at": "2026-12-08",
+      "event_time": "12月8日公布选型；各厂上线日期未披露",
+      "url": "https://www.publicnow.com/view/EA8C0238B83C5BFBDF678A93D9B73D0B851769EB",
+      "summary": "Asteelflash 在实际生产环境完成概念验证后，为八个国家的 13 座制造基地选定 FactoryLogix，覆盖追溯、质量和生产控制。",
+      "keywords": [
+        "MES",
+        "电子制造",
+        "追溯"
+      ],
+      "technical_value": "接入多站点 MES 时，可先用一块板验证从物料批次、工位配方到检测结果的完整追溯，再复制接口到其他产线。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已核实·选型"
+    },
+    {
+      "id": "20261209-07",
+      "title": "AMD 任命 Mark Papermaster 为总裁兼首席技术官",
+      "category": "科技界动态",
+      "source": "AMD 投资者关系",
+      "source_type": "企业公告",
+      "published_at": "2026-12-08",
+      "event_time": "12月8日公布任命；数据中心业务运营交接计划在2027年1月进行",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth",
+      "summary": "AMD 公布管理层调整，Papermaster 升任总裁兼 CTO，中央软件工程负责人 Anush Elangovan 进入执行团队。数据中心业务运营将从 Forrest Norrod 交接给 Dan McNamara。",
+      "keywords": [
+        "AMD",
+        "数据中心",
+        "软件工程"
+      ],
+      "technical_value": "后续评估 AMD 计算平台时，可一并跟踪软件栈版本、驱动支持和整机交付路线；本次公告给出了相关团队的职责变化。",
+      "relevance_score": 3,
+      "confidence": "高",
+      "status": "已核实"
+    },
+    {
+      "id": "20261209-08",
+      "title": "双滚珠丝杠龙门在负载变化时，如何压低停机后的残振？",
+      "category": "精密制造与装备论文",
+      "source": "Shuopeng Wang 等，Mathematics",
+      "source_type": "期刊论文",
+      "published_at": "2026-12-04",
+      "event_time": "12月4日发表；近7天补充",
+      "url": "https://www.mdpi.com/2227-7390/14/23/4477",
+      "summary": "论文根据台面位置、载荷质量与偏心位置更新结构模态，整形加速度指令，在满足终点位移和速度要求的同时抑制多个振型。",
+      "keywords": [
+        "龙门",
+        "残振",
+        "输入整形"
+      ],
+      "technical_value": "龙门回归试验可固定反馈参数，在相同负载、偏心距和行程下切换指令整形方法，同时比较停止时间、残振峰值及均方根。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "已核实·数值仿真",
+      "paper": {
+        "作者": "Shuopeng Wang、Rixin Wang、Zhiwei Wu、Zhi-Xin Yang、Yuhang Wang、Lina Hao",
+        "期刊": "Mathematics，14(23)，4477",
+        "发表时间": "2026-12-04",
+        "DOI": "10.3390/math14234477",
+        "核心技术": "在同一约束系统内求解刚体终点位移、速度和多个模态的末端响应，配合自抗扰控制跟踪整形后的轨迹。",
+        "作者观点": "负载和位置引起的模态漂移应进入指令整形模型，才能在运动终点同时控制轨迹误差和结构振动。",
+        "实验证据与边界": "同一龙门模型和反馈控制器下，数值仿真的残振峰值从 41.9704 μm 降到 0.4359 μm，均方根从 18.7231 μm 降到 0.1377 μm。这些数值来自模型，实机效果需用独立位移或振动测量验证。",
+        "工程启发": "龙门回归试验可固定反馈参数，在相同负载、偏心距和行程下切换指令整形方法，同时比较停止时间、残振峰值及均方根。"
+      }
+    },
+    {
+      "id": "20261209-09",
+      "title": "Qwen Code v0.29.7 改进大输入处理与远程 Agent 错误回传",
+      "category": "GitHub 值得关注的开源项目",
+      "source": "QwenLM/qwen-code",
+      "source_type": "GitHub 官方发行记录",
+      "published_at": "2026-12-09T00:49:00+08:00",
+      "event_time": "12月9日北京时间发布版本",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.7",
+      "summary": "托管钩子对超过 60 KiB 的输入分块或采用外部引用，输入与消息快照合计上限为 8 MiB。托管 Agent 的 ACP 接口统一使用含请求 ID 和 HTTP 状态的 JSON-RPC 错误响应。",
+      "keywords": [
+        "代码助手",
+        "ACP",
+        "回归日志"
+      ],
+      "technical_value": "对接回归日志时，可覆盖阈值两侧的输入并核对分块顺序，再凭请求 ID 串起失败响应与对应的测试任务。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已核实"
+    }
+  ]
+}
