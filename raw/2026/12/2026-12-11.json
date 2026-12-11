@@ -1,0 +1,223 @@
+{
+  "report_date": "2026-12-11",
+  "timezone": "Asia/Shanghai",
+  "cutoff": "2026-12-11T08:00:00+08:00",
+  "total": 9,
+  "high_value_threshold": 4,
+  "high_value_count": 8,
+  "category_counts": {
+    "精密自动化与半导体装备": 3,
+    "AI 大模型与 Agent": 1,
+    "运动控制与机器视觉": 1,
+    "工业软件与智能制造": 1,
+    "科技界动态": 1,
+    "精密制造与装备论文": 1,
+    "GitHub 值得关注的开源项目": 1
+  },
+  "highlights": [
+    "Rapidus 展示了大面板集成逻辑芯片与 HBM 的实物；每块面板可布置 121 个单元，量产良率尚未披露。",
+    "欧姆龙把每片基板的翘曲测量用于搬运轨迹补偿，直接针对料盒窄间隙内的碰撞风险。",
+    "本期论文提出混粉电火花加工的验证框架，解释为什么粗糙度改善还不足以证明零件服役性能改善。"
+  ],
+  "items": [
+    {
+      "id": "20261211-01",
+      "title": "Rapidus 展示 600 毫米方形面板上的芯粒封装样件",
+      "category": "精密自动化与半导体装备",
+      "source": "EE Times Japan",
+      "source_type": "展会现场报道",
+      "published_at": "2026-12-10T09:30:00+08:00",
+      "event_time": "2026-12-09 至 12-11 展期，演示日期未单列",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/10/news055.html",
+      "summary": "社长小池淳义展示了已集成芯片的再布线层（RDL）中介面板。按现场说明，每个 50 × 52 毫米单元装有 2 颗逻辑芯片和 8 颗 HBM，一块面板可布置 121 个单元。",
+      "technical_value": "可据此估算贴装点数与面板级检测负荷。121 是单元数，量产良率仍待披露。",
+      "keywords": [
+        "先进封装",
+        "RDL",
+        "HBM"
+      ],
+      "relevance_score": 5,
+      "confidence": "中高",
+      "status": "媒体现场报道",
+      "window_note": "近24小时"
+    },
+    {
+      "id": "20261211-02",
+      "title": "欧姆龙 DPS2 按每块面板的实际翘曲修正搬运轨迹",
+      "category": "精密自动化与半导体装备",
+      "source": "MONOist",
+      "source_type": "展会现场报道",
+      "published_at": "2026-12-10T05:00:00+08:00",
+      "event_time": "2026-12-09 至 12-11 展期",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/10/news051.html",
+      "summary": "机器人或载台上的多个传感器测量每块基板的形状，EFEM 据此调整叉臂进出料盒的路径，避开窄槽间隙内的干涉。",
+      "technical_value": "搬运验收可加入不同翘曲方向、槽位和叉臂挠度的组合，观察最小动态间隙。",
+      "keywords": [
+        "EFEM",
+        "翘曲",
+        "基板搬运"
+      ],
+      "relevance_score": 5,
+      "confidence": "中高",
+      "status": "媒体现场报道",
+      "window_note": "近7天补充"
+    },
+    {
+      "id": "20261211-03",
+      "title": "Cohu 收购陶瓷加热器供应商 Oasis Materials",
+      "category": "精密自动化与半导体装备",
+      "source": "Cohu",
+      "source_type": "企业公告",
+      "published_at": "2026-12-09",
+      "event_time": "截至公告日已完成，交割日未单列",
+      "url": "https://ir.cohu.com/news-releases/news-release-details/cohu-acquires-oasis-materials-expanding-thermal-portfolio-and",
+      "summary": "Oasis 的多层陶瓷加热器用于热压键合和高性能计算芯片热测试，也是 Cohu Eclipse 平台的关键部件。",
+      "technical_value": "同一类加热器跨越封装与测试。做设备选型时，可分别验证键合面的温度均匀性和测试负载切换后的恢复时间。",
+      "keywords": [
+        "热压键合",
+        "热测试",
+        "陶瓷加热器"
+      ],
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "一手来源已核实",
+      "window_note": "近7天补充"
+    },
+    {
+      "id": "20261211-04",
+      "title": "Google Cloud 发布 Cortex Framework 7.1，开放运营数据引擎预览申请",
+      "category": "AI 大模型与 Agent",
+      "source": "Google Cloud",
+      "source_type": "官方技术博客",
+      "published_at": "2026-12-10",
+      "event_time": "2026-12-10 发布框架并开放预览申请",
+      "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-cortex-framework-ground-gemini-agents-faster",
+      "summary": "Google 计划让 Operational Data Engine 将设备遥测关联到 ERP 和 CRM 记录，供 Gemini Agent 查询。引擎处于预览申请阶段。",
+      "technical_value": "评估这类 Agent 时，可用真实停机记录测试它能否找到对应设备、工单与交付承诺，并核对关联依据。",
+      "keywords": [
+        "Gemini",
+        "Agent",
+        "设备遥测"
+      ],
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "一手来源已核实",
+      "window_note": "来源标注日期，未按小时划窗"
+    },
+    {
+      "id": "20261211-05",
+      "title": "Vadzo 公布 1300 万像素 GMSL-2 相机的动态光学防抖验证",
+      "category": "运动控制与机器视觉",
+      "source": "Vadzo Imaging（经 ACCESS Newswire 发布）",
+      "source_type": "企业新闻稿",
+      "published_at": "2026-12-10",
+      "event_time": "动态验证已完成，未披露测试日期",
+      "url": "https://www.accessnewswire.com/newsroom/en/electronics-and-engineering/vadzo-imaging-validates-optical-image-stabilization-on-the-armor-1335cr-1551092",
+      "summary": "Armor-1335CRO-GMSL-2 在曝光期间移动光学元件，补偿相机运动造成的模糊。厂商报告了动态条件下的验证。",
+      "technical_value": "用于移动测量前，可在实际振动谱和曝光时间下对比防抖开关两组的边缘清晰度与定位偏差；目标自身运动需单独评估。",
+      "keywords": [
+        "光学防抖",
+        "GMSL-2",
+        "机器视觉"
+      ],
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "一手来源已核实",
+      "window_note": "来源标注日期，未按小时划窗"
+    },
+    {
+      "id": "20261211-06",
+      "title": "Fischer Sports 用关联式三维模型生成不同长度的滑雪板",
+      "category": "工业软件与智能制造",
+      "source": "Siemens",
+      "source_type": "企业案例",
+      "published_at": "2026-12-10",
+      "event_time": "案例于 12-10 公布，实施起止日期未披露",
+      "url": "https://news.siemens.com/en-us/siemens-xcelerator-fischer-sports/",
+      "summary": "Fischer 将设计、制造准备和产品数据关联。西门子报告，创建不同长度滑雪板设计变体所需时间最多缩短 80%。",
+      "technical_value": "设备产品族可借鉴其做法：改变一个尺寸后检查关联零部件和工装是否同步更新。80% 的指标限于变体设计耗时。",
+      "keywords": [
+        "关联建模",
+        "CAD",
+        "数字孪生"
+      ],
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "一手来源已核实",
+      "window_note": "来源标注日期，未按小时划窗"
+    },
+    {
+      "id": "20261211-07",
+      "title": "台积电公布 11 月营收，同比增加 63.5%",
+      "category": "科技界动态",
+      "source": "台积电",
+      "source_type": "公司月度公告",
+      "published_at": "2026-12-10",
+      "event_time": "2026-11（营收统计期）",
+      "url": "https://pr.tsmc.com/english/news/3361",
+      "summary": "11 月合并营收约为新台币 5,619.1 亿元，较 10 月下降 4.3%，较上年同期增加 63.5%。",
+      "technical_value": "月度营收可用来跟踪晶圆代工需求。拆解到设备采购仍需结合资本开支、产线扩建和订单数据。",
+      "keywords": [
+        "晶圆代工",
+        "月度营收"
+      ],
+      "relevance_score": 3,
+      "confidence": "高",
+      "status": "一手来源已核实",
+      "window_note": "来源标注日期，未按小时划窗"
+    },
+    {
+      "id": "20261211-08",
+      "title": "混粉电火花加工综述：如何验证放电参数真的改善了表面性能",
+      "category": "精密制造与装备论文",
+      "source": "Journal of Manufacturing and Materials Processing",
+      "source_type": "期刊综述",
+      "published_at": "2026-12-10",
+      "event_time": "2026-12-10 论文发表",
+      "url": "https://www.mdpi.com/2504-4494/10/12/576",
+      "summary": "作者把工艺参数、放电物理、重铸层及服役性能串联起来，提出九项可检验的关系，并给出按用途确定验证项目的方法。",
+      "technical_value": "做模具工艺试验时，可同步记录粉末悬浮稳定性和放电波形，随后测重铸层、耐磨性及重复性，避免仅按加工后的粗糙度选参数。",
+      "keywords": [
+        "混粉电火花加工",
+        "重铸层",
+        "精密制造"
+      ],
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "一手来源已核实",
+      "window_note": "来源标注日期，未按小时划窗",
+      "paper": {
+        "title": "Powder-Mixed EDM for Surface Functionalization: From Material Removal to Surface Engineering",
+        "authors": "Giuseppe Manuel Fiorentino、Francisco J. G. Silva、Naiara P. V. Sebbe、Arnaldo G. Pinto、Rafaela C. B. Casais",
+        "journal": "Journal of Manufacturing and Materials Processing",
+        "doi": "10.3390/jmmp10120576",
+        "published_at": "2026-12-10",
+        "core_technology": "作者把工艺参数、放电物理、重铸层及服役性能串联起来，提出九项可检验的关系，并给出按用途确定验证项目的方法。",
+        "author_view": "应分别验证可观察的表层变化及其物理解释，再判断工艺收益能否迁移到另一种材料。",
+        "evidence_limits": "叙述性综述汇集已有试验。摩擦、腐蚀等结果依赖材料体系；九项关系和最低验证要求仍需独立实验检验。",
+        "engineering_implication": "做模具工艺试验时，可同步记录粉末悬浮稳定性和放电波形，随后测重铸层、耐磨性及重复性，避免仅按加工后的粗糙度选参数。"
+      }
+    },
+    {
+      "id": "20261211-09",
+      "title": "Opik 2.4.11 可保留训练运行所用数据集并提供下载",
+      "category": "GitHub 值得关注的开源项目",
+      "source": "comet-ml/opik",
+      "source_type": "GitHub 官方发布记录",
+      "published_at": "2026-12-09T19:58:00+08:00",
+      "event_time": "2026-12-09 发布 2.4.11",
+      "url": "https://github.com/comet-ml/opik/releases/tag/2.4.11",
+      "summary": "该版本为训练运行保留其数据集，运行记录包含数据集统计并支持下载。",
+      "technical_value": "做 Agent 回归评测时，可从对应运行取回当时使用的数据，检查分数变化是否源于样本变化。",
+      "keywords": [
+        "Opik",
+        "回归评测",
+        "数据集"
+      ],
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "一手来源已核实",
+      "window_note": "近7天补充"
+    }
+  ]
+}
