@@ -1,0 +1,229 @@
+{
+  "report_date": "2026-12-13",
+  "timezone": "Asia/Shanghai",
+  "total": 9,
+  "high_value_threshold": 4,
+  "high_value_count": 8,
+  "category_counts": {
+    "精密自动化与半导体装备": 3,
+    "AI 大模型与 Agent": 1,
+    "运动控制与机器视觉": 1,
+    "工业软件与智能制造": 1,
+    "科技界动态": 1,
+    "精密制造与装备论文": 1,
+    "GitHub 值得关注的开源项目": 1
+  },
+  "highlights": [
+    "Qwen Code 可以按对话轮次查询生成文件及其修订，便于把一次 Agent 修改与相应的回归结果对应起来。",
+    "NX 2612 允许设置刀路进入和离开内角时的减速距离，可在同一轮廓上比较加工时间与拐角偏差。",
+    "金刚石加工论文报告，加入物理约束后，两个方向的切削力预测误差分别降低约 49.4% 和 9.1%，值得分轴验证。"
+  ],
+  "items": [
+    {
+      "id": "20261213-01",
+      "title": "绍芯实验室披露晶圆激光隐形切割机采购合同",
+      "category": "精密自动化与半导体装备",
+      "source": "中策大数据",
+      "source_type": "采购公告转载",
+      "published_at": "2026-12-11",
+      "event_time": "12 月 11 日公开合同，签署和验收日期未披露",
+      "url": "https://www.china0001.com.cn/biddingdetail/index/20fdf110fe9f4d33a9ab4b0d94888b5a.html",
+      "summary": "绍兴市越城区绍芯实验室有限公司为二维半导体和存算一体芯片中试平台采购晶圆激光隐形切割机，供应方为广东汉之匠半导体科技有限公司，合同金额 220 万元。",
+      "keywords": [
+        "晶圆切割",
+        "中试平台",
+        "激光加工"
+      ],
+      "technical_value": "对同类设备做验收时，可在不同厚度的晶圆上分别记录裂片成功率、崩边宽度和切割道偏移；公告金额不能说明这些指标已达标。",
+      "relevance_score": 4,
+      "confidence": "中高",
+      "status": "采购公告转载",
+      "window_note": "近7天补充"
+    },
+    {
+      "id": "20261213-02",
+      "title": "DIT 披露与 SK 海力士签订 478.8 亿韩元半导体设备供货合同",
+      "category": "精密自动化与半导体装备",
+      "source": "DIT（韩国金融监督院 DART 公示，SemiMap 核对公示内容）",
+      "source_type": "上市公司公告",
+      "published_at": "2026-12-11",
+      "event_time": "2026-12-10 签约，合同期至 2028-01-26",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900295",
+      "summary": "设备交付地点为韩国龙仁，合同额不含增值税。付款分两段：交货后 30 天内支付 90%，检验后 30 天内支付其余 10%。公开信息未列出机型。",
+      "keywords": [
+        "半导体设备",
+        "SK海力士",
+        "设备验收"
+      ],
+      "technical_value": "交货与检验对应不同付款节点。装备项目可据此分别留存交付配置、测试条件、检验数据和签收记录。",
+      "relevance_score": 3,
+      "confidence": "中高",
+      "status": "公告编号与条款经公开报道核对",
+      "window_note": "近7天补充",
+      "corroborating_url": "https://semimap.ai/site/semiconductor-news-db/2026-12-11-dit-sk-hynix-478-ac44/"
+    },
+    {
+      "id": "20261213-03",
+      "title": "深圳海关工业品检测技术中心确定半导体 X 射线检测设备采购结果",
+      "category": "精密自动化与半导体装备",
+      "source": "深圳加乐咨询",
+      "source_type": "采购代理机构公告",
+      "published_at": "2026-12-08",
+      "event_time": "2026-12-08 公布第四次招标结果；设备交付日未列明",
+      "url": "https://www.calebcn.com/h-nd-13723.html",
+      "summary": "中标清单列出一台定制 160 kV 半导体 X 射线检测设备，单价 95 万元。",
+      "keywords": [
+        "半导体检测",
+        "X射线",
+        "无损检测"
+      ],
+      "technical_value": "管电压是选型参数。对封装空洞做验收，还应固定样品厚度与放大倍率，实测可检缺陷尺寸、误判率及单件检测时间。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "一手来源已核实",
+      "window_note": "近7天补充"
+    },
+    {
+      "id": "20261213-04",
+      "title": "华为在昇腾开源软件大会说明下一代模型训练的软件投入重点",
+      "category": "AI 大模型与 Agent",
+      "source": "IT之家",
+      "source_type": "现场报道，附致辞全文",
+      "published_at": "2026-12-12T20:51:00+08:00",
+      "event_time": "2026-12-12 北京大会致辞",
+      "url": "https://m.ithome.com/html/1041040.htm",
+      "summary": "华为计算产品线总裁张熙伟表示，昇腾将继续投入融合算子、并行加速和系统稳定性。他对国内模型迈向 10T 级参数规模的判断属于对 2027 年的展望。",
+      "keywords": [
+        "昇腾",
+        "训练推理",
+        "算子"
+      ],
+      "technical_value": "评估推理服务迁移时，可先核对目标模型所用算子和后端版本，再用固定请求集测吞吐、长上下文显存占用和连续运行稳定性。",
+      "relevance_score": 4,
+      "confidence": "中高",
+      "status": "媒体现场报道",
+      "window_note": "近24小时"
+    },
+    {
+      "id": "20261213-05",
+      "title": "Stereolabs 发布面向移动机械的 ZED R 工业相机系列",
+      "category": "运动控制与机器视觉",
+      "source": "Stereolabs",
+      "source_type": "企业新闻稿",
+      "published_at": "2026-12-08T19:00:00+08:00",
+      "event_time": "2026-12-08 公布系列产品",
+      "url": "https://www.businesswire.com/news/home/20261208807296/en/",
+      "summary": "该系列包括单目和双目相机，采用 GMSL2 链路和 IP69K 外壳。按厂商说明，最长 15 米的锁紧同轴线可传输未压缩图像、电力与控制信号。",
+      "keywords": [
+        "双目视觉",
+        "GMSL2",
+        "移动机械"
+      ],
+      "technical_value": "对振动平台，宜在实际线长下同时记录丢帧、端到端延迟与双目标定残差，区分链路不稳定和机械安装漂移。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "一手来源已核实",
+      "window_note": "近7天补充"
+    },
+    {
+      "id": "20261213-06",
+      "title": "西门子 NX 2612 增加拐角刀路平滑与局部进给控制",
+      "category": "工业软件与智能制造",
+      "source": "Siemens Digital Industries Software",
+      "source_type": "官方工程博客",
+      "published_at": "2026-12-11",
+      "event_time": "2026 年 12 月版；12 月 11 日公布更新说明",
+      "url": "https://blogs.sw.siemens.com/nx-manufacturing/whats-new-in-nx-for-manufacturing-december-2026/",
+      "summary": "在相应刀路策略下，编程人员可平滑内角、选择外角过渡方式，并设置平滑内角前后的减速距离。圆弧运动支持进给调整。",
+      "keywords": [
+        "NX",
+        "CAM",
+        "刀路",
+        "进给控制"
+      ],
+      "technical_value": "可用同一轮廓对比更新前后的 NC 程序，再将实机跟随误差、拐角轮廓偏差和加工时间对齐，检验平滑策略的收益。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "一手来源已核实",
+      "window_note": "近7天补充"
+    },
+    {
+      "id": "20261213-07",
+      "title": "SEMI 年终预测拆分了测试与封装设备的需求增速",
+      "category": "科技界动态",
+      "source": "SEMI",
+      "source_type": "行业协会市场预测",
+      "published_at": "2026-12-09",
+      "event_time": "2026-12-09 东京发布，预测期为 2026–2028 年",
+      "url": "https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-dollars-in-2028-semi-reports",
+      "summary": "SEMI 预计 2026 年全球半导体测试设备销售额为 177 亿美元，同比增长 50.8%；组装与封装设备为 77 亿美元，同比增长 25.8%。两项均是年终预测。",
+      "keywords": [
+        "SEMI",
+        "测试设备",
+        "封装设备"
+      ],
+      "technical_value": "测试和封装分别统计，有助于区分可靠性筛选、测试产能与贴装产能的需求。用这些数字推算单家设备订单，还需客户实际扩产数据。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "协会预测",
+      "window_note": "近7天补充"
+    },
+    {
+      "id": "20261213-08",
+      "title": "切削力预测：加入物理约束后，两个方向的误差改善相差多少？",
+      "category": "精密制造与装备论文",
+      "source": "Scientific Reports",
+      "source_type": "同行评议论文，提前在线发表",
+      "published_at": "2026-12-11",
+      "event_time": "2026-12-01 接收，12 月 11 日在线发表",
+      "url": "https://www.nature.com/articles/s41598-026-83344-2",
+      "summary": "作者用真实金刚石加工数据训练并验证模型，将连续介质力学方程加入神经网络损失函数，使工艺参数与切削力的映射受到物理约束。",
+      "keywords": [
+        "金刚石加工",
+        "切削力",
+        "PINN"
+      ],
+      "technical_value": "做在线补偿前，可按轴向分别保存预测残差，并在独立工况验证力预测和工件轮廓误差。一个方向预测更准，不能替代对整机定位精度的测量。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "一手来源已核实",
+      "window_note": "近7天补充",
+      "paper": {
+        "title": "Adaptive in-position compensation process for ultra-precision CNC machine tools based on PINN",
+        "authors": [
+          "Chao Han",
+          "Guoqing Hu"
+        ],
+        "journal": "Scientific Reports",
+        "published_at": "2026-12-11",
+        "doi": "10.1038/s41598-026-83344-2",
+        "core_technology": "作者用真实金刚石加工数据训练并验证模型，将连续介质力学方程加入神经网络损失函数，使工艺参数与切削力的映射受到物理约束。",
+        "authors_view": "作者认为，在训练中约束力学方程残差，有助于改善切削力预测并保留物理可解释性。",
+        "evidence_and_limits": "对比普通神经网络，Fx 和 Fy 的均方根误差分别下降约 49.4% 和 9.1%，对应 R² 为 0.5982 和 0.3905。验证对象为切削力；上述结果不能换算成机床定位精度提升。",
+        "engineering_implication": "做在线补偿前，可按轴向分别保存预测残差，并在独立工况验证力预测和工件轮廓误差。一个方向预测更准，不能替代对整机定位精度的测量。"
+      }
+    },
+    {
+      "id": "20261213-09",
+      "title": "Qwen Code 0.29.10 支持按对话轮次追踪会话产物",
+      "category": "GitHub 值得关注的开源项目",
+      "source": "QwenLM/qwen-code",
+      "source_type": "GitHub 官方发布",
+      "published_at": "2026-12-12T13:17:00+08:00",
+      "event_time": "2026-12-12 发布 v0.29.10",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10",
+      "summary": "qwen serve 为会话产物加入 turnId、修订信息和跨轮次归属，支持通过 REST、ACP RPC 和 TypeScript SDK 按轮次筛选。",
+      "keywords": [
+        "Qwen",
+        "Code",
+        "会话追踪",
+        "回归测试"
+      ],
+      "technical_value": "接入自动化回归平台后，可把某一轮生成的文件与其输入、审批记录和测试结果对应起来，减少恢复会话后误用旧文件的情况。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "一手来源已核实",
+      "window_note": "近24小时"
+    }
+  ]
+}
