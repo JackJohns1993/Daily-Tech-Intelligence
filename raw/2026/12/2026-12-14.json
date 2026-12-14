@@ -1,0 +1,232 @@
+{
+  "report_date": "2026-12-14",
+  "timezone": "Asia/Shanghai",
+  "cutoff": "2026-12-14T08:00:00+08:00",
+  "total": 9,
+  "high_value_threshold": 4,
+  "high_value_count": 8,
+  "category_counts": {
+    "精密自动化与半导体装备": 3,
+    "AI 大模型与 Agent": 1,
+    "运动控制与机器视觉": 1,
+    "工业软件与智能制造": 1,
+    "科技界动态": 1,
+    "精密制造与装备论文": 1,
+    "GitHub 值得关注的开源项目": 1
+  },
+  "highlights": [
+    "先进封装有两项不同的铜工艺进展：CIT 披露平整铜面沉积的概念验证，TAESUNG 收到用于基板微孔填铜的设备订单。",
+    "线激光论文用六个深度位置检查外部补偿，提供了分开验证深度映射和坐标系安装偏差的方法。",
+    "Feynman 修复模型切换和 MCP 退出时的会话问题，可纳入内网 Agent 平台的回归用例。"
+  ],
+  "items": [
+    {
+      "id": "20261214-01",
+      "title": "CIT 与设备商联合开发面向先进封装的铜沉积设备",
+      "category": "精密自动化与半导体装备",
+      "source": "ChosunBiz",
+      "source_type": "企业负责人采访",
+      "published_at": "2026-12-13T05:00:00+08:00",
+      "event_time": "2026-12-04 在韩国仪旺受访；12 月 13 日刊发",
+      "url": "https://biz.chosun.com/en/en-it/2026/12/13/QXWPF26T2VCZ7M65REVKGROOIQ/",
+      "summary": "CIT 正尝试在沉积时直接形成平整铜面，以省去单独抛光。负责人称，对比合作方既有设备，概念验证中铜层电阻下降约 7%。合作方名称及量产验证结果未披露。",
+      "technical_value": "验证能否省去抛光，可在同批基板上同步测量面内粗糙度、铜厚分布和电阻，并观察这些指标是否随连续生产漂移。",
+      "keywords": [
+        "铜沉积",
+        "先进封装",
+        "玻璃基板"
+      ],
+      "relevance_score": 5,
+      "confidence": "中高",
+      "status": "媒体报道",
+      "window_note": "近7天补充"
+    },
+    {
+      "id": "20261214-02",
+      "title": "Obducat 获得四台湿法设备订单，分别用于刻蚀、剥离和掩模清洗",
+      "category": "精密自动化与半导体装备",
+      "source": "Obducat",
+      "source_type": "企业公告",
+      "published_at": "2026-12-11T23:15:00+08:00",
+      "event_time": "12 月 11 日披露订单；计划 2027 年第二、三季度交付",
+      "url": "https://www.obducat.com/mfn_news/obducat-receives-sek-30-3-million-order-from-a-european-customer-to-supply-multiple-wet-processing-tools/",
+      "summary": "欧洲客户订购三台全自动 Microcluster 和一台 QSW，合计 3,030 万瑞典克朗。前三台配置用于刻蚀和剥离，QSW 用于清洗掩模。",
+      "technical_value": "同属湿法设备，验收样片和终点判据应随工序设置：刻蚀看均匀性，剥离看残留，清洗看新增颗粒。",
+      "keywords": [
+        "湿法设备",
+        "刻蚀",
+        "掩模清洗"
+      ],
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "一手来源已核实",
+      "window_note": "近7天补充"
+    },
+    {
+      "id": "20261214-03",
+      "title": "TAESUNG 获 SIMMTECH 的 SOCAMM 基板铜电镀设备订单",
+      "category": "精密自动化与半导体装备",
+      "source": "韩国《电子新闻》",
+      "source_type": "行业媒体报道",
+      "published_at": "2026-12-11T15:17:00+08:00",
+      "event_time": "12 月 10 日收到订单；预计 2027-07-03 交付",
+      "url": "https://www.etnews.com/20261211000327",
+      "summary": "报道援引的合同金额为 45.92 亿韩元。设备用于基板微孔填铜，把不同线路层连通，服务于 SIMMTECH 的 SOCAMM 扩产线。",
+      "technical_value": "对填孔设备做工艺验收时，可按孔径、深宽比和板上位置抽取截面，联查孔内空洞与层间导通电阻。",
+      "keywords": [
+        "SOCAMM",
+        "基板电镀",
+        "微孔填铜"
+      ],
+      "relevance_score": 4,
+      "confidence": "中高",
+      "status": "媒体报道",
+      "window_note": "近7天补充"
+    },
+    {
+      "id": "20261214-04",
+      "title": "MiniMax 公布 M4 在昇腾上的长上下文推理优化结果",
+      "category": "AI 大模型与 Agent",
+      "source": "IT之家",
+      "source_type": "大会现场报道",
+      "published_at": "2026-12-13T12:38:53+08:00",
+      "event_time": "2026-12-12 昇腾开源软件大会",
+      "url": "https://www.ithome.com/1/041/126.htm",
+      "summary": "MiniMax 首席架构师介绍，团队与昇腾联合优化 MSA2 和 MFlashKV，使每个 token 所需的 KV 缓存约降至原来的四分之一。会上分别披露了预填充和解码的吞吐改善，属于厂商测试。",
+      "technical_value": "评估长设备日志问答时，可把首 token 等待时间、稳定解码速度和峰值显存分别记录；未掌握相同硬件、并发与输入长度时，不能直接套用会场数据。",
+      "keywords": [
+        "MiniMax",
+        "KV缓存",
+        "推理部署"
+      ],
+      "relevance_score": 4,
+      "confidence": "中高",
+      "status": "媒体报道",
+      "window_note": "近24小时"
+    },
+    {
+      "id": "20261214-05",
+      "title": "Vadzo 公布用于机器人零件朝向检查的彩色全局快门相机",
+      "category": "运动控制与机器视觉",
+      "source": "Vadzo Imaging",
+      "source_type": "企业新闻稿",
+      "published_at": "2026-12-08T19:00:00+08:00",
+      "event_time": "2026-12-08 发布机器人视觉应用说明",
+      "url": "https://www.newswire.com/newsroom/en/electronics-and-engineering/vadzo-imaging-positions-bolt-235cgs-as-a-2.3mp-robot-vision-camera-for-automa-1550644",
+      "summary": "Bolt-235CGS 使用 230 万像素 AR0235 彩色传感器，支持两路或四路 MIPI CSI-2。同步曝光可减少运动零件在逐行曝光下产生的轮廓倾斜。",
+      "technical_value": "对贴装前角度识别，可用同一标件做静止、匀速和反向运动三组试验，同时比较角度偏差、曝光拖影及姿态误判率。",
+      "keywords": [
+        "机器视觉",
+        "全局快门",
+        "朝向识别"
+      ],
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "一手来源已核实",
+      "window_note": "近7天补充"
+    },
+    {
+      "id": "20261214-06",
+      "title": "海油工程天津基地投用数字化智造管理系统",
+      "category": "工业软件与智能制造",
+      "source": "天津日报",
+      "source_type": "记者向企业核实",
+      "published_at": "2026-12-10",
+      "event_time": "报道时已投用，具体上线日期未披露",
+      "url": "https://epaper.tianjinwe.com/tjrb/resfile/2026-12-10/01/01.pdf#page=1",
+      "summary": "系统衔接生产、技术、质量和经营数据，为生产方案优化、运行参数校核与制造风险分析提供依据。报道未披露上线前后的产能或良率对照。",
+      "technical_value": "设备软件可用工单、工件序列号和配方版本串起工艺变更与质检记录，检验一次参数调整影响了哪些工件。",
+      "keywords": [
+        "制造执行",
+        "质量追溯",
+        "参数校核"
+      ],
+      "relevance_score": 4,
+      "confidence": "中高",
+      "status": "媒体报道",
+      "window_note": "近7天补充"
+    },
+    {
+      "id": "20261214-07",
+      "title": "中国电信董事长披露量子城域网和云平台进展",
+      "category": "科技界动态",
+      "source": "上海证券报·中国证券网",
+      "source_type": "大会报道",
+      "published_at": "2026-12-13",
+      "event_time": "2026-12-12 量子科技和产业大会致辞",
+      "url": "https://www.cnstock.com/commonDetail/842076",
+      "summary": "柯瑞文表示，中国电信已建成 40 余张量子城域网，量子通信用户规模达 900 万；“天衍”量子计算云平台覆盖超导与光量子两条技术路线。用户数字对应通信业务。",
+      "technical_value": "跟踪量子云的技术成熟度时，应另看可用计算资源、作业排队时长及重复运行结果；通信用户数衡量的是另一项业务。",
+      "keywords": [
+        "中国电信",
+        "量子通信",
+        "量子云"
+      ],
+      "relevance_score": 3,
+      "confidence": "中高",
+      "status": "媒体报道",
+      "window_note": "原文仅标日期，未按小时归类"
+    },
+    {
+      "id": "20261214-08",
+      "title": "专题选读｜线激光三维测量怎样区分深度漂移与安装角误差？",
+      "category": "精密制造与装备论文",
+      "source": "Optics & Laser Technology",
+      "source_type": "同行评议论文",
+      "published_at": "2026-08-07",
+      "event_time": "2026-08-07 在线发表；编入 2026 年 12 月卷期",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.116090",
+      "summary": "作者分两步标定：先用随深度变化的有理多项式建立像素到物理坐标的映射，再补偿传感器坐标系相对运动坐标系的旋转偏差。",
+      "technical_value": "用不同高度校准块留出独立验证层，再在各层重复测量直角。若误差随高度变，应优先检查映射；若跨层出现一致的角度偏差，可检查安装与坐标变换。",
+      "keywords": [
+        "线激光",
+        "三维标定",
+        "坐标变换"
+      ],
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "一手来源已核实",
+      "window_note": "专题选读",
+      "paper": {
+        "title": "Depth-adaptive calibration of line-laser 3D measurement systems using rational polynomial mapping and depth-independent misalignment compensation",
+        "authors": [
+          "Ling Cao",
+          "Zidong Lin",
+          "Yong Yang",
+          "Quan Tang",
+          "Zhipeng Gao",
+          "Daquan Feng",
+          "Wei Pan"
+        ],
+        "journal": "Optics & Laser Technology，第 204 卷 B 辑，116090",
+        "doi": "10.1016/j.optlastec.2026.116090",
+        "published_at": "2026-08-07",
+        "core_technology": "作者分两步标定：先用随深度变化的有理多项式建立像素到物理坐标的映射，再补偿传感器坐标系相对运动坐标系的旋转偏差。",
+        "authors_view": "将依赖深度的内部映射与不依赖深度的安装偏差分开辨识，便于逐项校正。",
+        "evidence_limits": "论文在六个深度位置、三种安装状态下，用角度测量和正交性两类任务评估外部补偿。该证据针对线激光三角测量，不能直接给出贴片机的整机定位精度。",
+        "engineering_implication": "用不同高度校准块留出独立验证层，再在各层重复测量直角。若误差随高度变，应优先检查映射；若跨层出现一致的角度偏差，可检查安装与坐标变换。"
+      }
+    },
+    {
+      "id": "20261214-09",
+      "title": "Feynman v0.5.83 修复模型切换后的提示残留及 MCP 退出挂起",
+      "category": "GitHub 值得关注的开源项目",
+      "source": "Companion-Inc/feynman",
+      "source_type": "GitHub 官方发布",
+      "published_at": "2026-12-13T22:42:00+08:00",
+      "event_time": "2026-12-13 发布 v0.5.83",
+      "url": "https://github.com/Companion-Inc/feynman/releases/tag/v0.5.83",
+      "summary": "版本更新了底层 Pi 组件，修复切换模型后系统提示仍保留旧模型片段，以及通过标准输入输出连接的 MCP 服务关闭时挂起等问题。",
+      "technical_value": "在内网 Agent 回归中，可分别测试“切换模型后继续原会话”和“退出时仍连接工具进程”，记录指令上下文及子进程是否正常回收。",
+      "keywords": [
+        "Agent",
+        "MCP",
+        "回归测试"
+      ],
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "一手来源已核实",
+      "window_note": "近24小时"
+    }
+  ]
+}
