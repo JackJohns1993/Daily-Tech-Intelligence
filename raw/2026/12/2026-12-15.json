@@ -1,0 +1,217 @@
+{
+  "report_date": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "cutoff": "2026-12-15T08:00:00+08:00",
+  "total": 9,
+  "high_value_threshold": 4,
+  "high_value_count": 8,
+  "category_counts": {
+    "精密自动化与半导体装备": 3,
+    "AI 大模型与 Agent": 1,
+    "运动控制与机器视觉": 1,
+    "工业软件与智能制造": 1,
+    "科技界动态": 1,
+    "精密制造与装备论文": 1,
+    "GitHub 值得关注的开源项目": 1
+  },
+  "highlights": [
+    "封装清洗订单和离子注入送样验证分别处于采购与研发阶段，两家客户公开的验证信息详见装备栏。",
+    "上海易卜晶圆缺陷检测设备采购已公布中标结果，制造商为 Camtek。",
+    "本期论文给出了一个设备验收视角：除了预测误差，还要检查测量区间的实际覆盖率。"
+  ],
+  "items": [
+    {
+      "id": "20261215-01",
+      "title": "积凯获得先进封装低间隙助焊剂清洗设备订单",
+      "category": "精密自动化与半导体装备",
+      "source": "经济日报",
+      "source_type": "媒体报道",
+      "published_at": "2026-12-14T10:01:52+08:00",
+      "event_time": "截至报道日已获订单，签约日期未披露",
+      "url": "https://money.udn.com/money/story/5735/9937316",
+      "summary": "据报道，客户用实际封装样品测试后订购 RAINSTORM。设备在芯片下方的窄间隙中主动置换清洗液，再进行干燥。",
+      "keywords": [
+        "先进封装",
+        "助焊剂",
+        "湿法清洗"
+      ],
+      "technical_value": "评估大尺寸芯片时，可按流路长度分组选样，分别测量中心和边缘的助焊剂残留。报道未披露客户名称或定量对比结果。",
+      "relevance_score": 5,
+      "confidence": "中",
+      "status": "媒体报道，未见客户官方确认"
+    },
+    {
+      "id": "20261215-02",
+      "title": "SK 海力士用送样晶圆验证 Ninebell 离子注入设备",
+      "category": "精密自动化与半导体装备",
+      "source": "The Elec",
+      "source_type": "媒体报道",
+      "published_at": "2026-12-14",
+      "event_time": "截至报道日正在验证；2027 年送入测试机为厂商计划",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66777",
+      "summary": "据报道，Ninebell 完成离子注入后送片，SK 海力士分析晶圆并反馈。设备采用两套扫描机械手，使换片与注入可以交替进行。",
+      "keywords": [
+        "离子注入",
+        "晶圆搬运",
+        "节拍"
+      ],
+      "technical_value": "评估双机械手的收益时，应同时记录换片等待时间、每小时处理片数和注入均匀性。现阶段公开的是送样验证，量产性能仍待实测。",
+      "relevance_score": 5,
+      "confidence": "中",
+      "status": "媒体报道，未见客户官方确认"
+    },
+    {
+      "id": "20261215-03",
+      "title": "上海易卜全自动晶圆缺陷检测项目公布中标结果",
+      "category": "精密自动化与半导体装备",
+      "source": "化工仪器网转载机电产品招标投标电子交易平台公告",
+      "source_type": "采购公告转载",
+      "published_at": "2026-12-14T16:16:35+08:00",
+      "event_time": "2026-12-14T10:29:00+08:00",
+      "url": "https://www.chem17.com/news/detail/171584.html",
+      "summary": "项目 0613-264028016484 于 12 月 3 日开标，12 月 14 日公布最终结果。中标人为 Camtek H.K. Limited，设备制造商为 Camtek Ltd.。",
+      "keywords": [
+        "晶圆检测",
+        "自动光学检测",
+        "采购"
+      ],
+      "technical_value": "公告可用于跟踪晶圆自动检测设备选型。后续需以验收文件核实缺陷尺寸下限、误报率和检测节拍。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已核对公告转载"
+    },
+    {
+      "id": "20261215-04",
+      "title": "OpenAI 推出 Skydive，可边操作 Mac 应用边接受用户纠正",
+      "category": "AI 大模型与 Agent",
+      "source": "OpenAI",
+      "source_type": "企业公告",
+      "published_at": "2026-12-14",
+      "event_time": "2026-12-14 宣布分批推出",
+      "url": "https://openai.com/index/meet-skydive/",
+      "summary": "用户可在 macOS 版 ChatGPT 中用语音或文字下达任务，观察跨应用操作并在执行中改变指令。",
+      "keywords": [
+        "桌面Agent",
+        "人机交互",
+        "macOS"
+      ],
+      "technical_value": "评估这类桌面 Agent 时，可把人工中断后的恢复、窗口切换和任务完成率列为独立测试项。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已核对原文"
+    },
+    {
+      "id": "20261215-05",
+      "title": "Winmate 公布仓储机器人多相机边缘计算方案",
+      "category": "运动控制与机器视觉",
+      "source": "Winmate（经 PR Newswire 发布）",
+      "source_type": "企业新闻稿",
+      "published_at": "2026-12-14T19:30:00+08:00",
+      "event_time": "2026-12-14 发布应用说明；设备首次上市日期未披露",
+      "url": "https://www.prnewswire.com/news-releases/powering-smarter-warehouse-robotics-with-the-winmate-wnai-e600-302966366.html",
+      "summary": "WNAI-E600 采用 Jetson AGX Orin，最多可连接八台选配 GMSL2 相机，在机器人本机完成感知计算。",
+      "keywords": [
+        "机器视觉",
+        "边缘计算",
+        "多相机"
+      ],
+      "technical_value": "多相机选型应以目标分辨率和并发路数实测端到端时延；接入口数量本身无法给出满载帧率。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已核对原文"
+    },
+    {
+      "id": "20261215-06",
+      "title": "Datalogic 与 Whisper 将周转器具追踪接入收发货手持终端",
+      "category": "工业软件与智能制造",
+      "source": "Datalogic",
+      "source_type": "企业新闻稿",
+      "published_at": "2026-12-14",
+      "event_time": "2026-12-14 公布合作",
+      "url": "https://www.datalogic.com/PdfCreate/News/8882/1",
+      "summary": "收货人员扫描货物时，运行 Whisper Enterprise 的终端可自动读取周转笼标签。调度人员随后可查到器具最后一次被读到的地点。",
+      "keywords": [
+        "工业物流",
+        "资产追踪",
+        "周转器具"
+      ],
+      "technical_value": "工厂物流可把物料收货和空箱回收关联到同一次作业。系统记录的是最近一次读数，应用界面应显示读数时间。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已核对原文"
+    },
+    {
+      "id": "20261215-07",
+      "title": "松下撤回以 Blue Yonder 为核心的供应链管理业务上市计划",
+      "category": "科技界动态",
+      "source": "松下控股",
+      "source_type": "董事会公告",
+      "published_at": "2026-12-14",
+      "event_time": "2026-12-14 董事会作出决议",
+      "url": "https://news.panasonic.com/uploads/tmg_block_page_image/file/41975/en261214-4-1.pdf",
+      "summary": "松下将 Blue Yonder 纳入集团业务增长战略，计划把供应链软件、AI 与已安装设备和现场工程服务结合。",
+      "keywords": [
+        "松下",
+        "BlueYonder",
+        "供应链软件"
+      ],
+      "technical_value": "值得跟踪的工程问题是设备现场数据将怎样进入供应链计划系统；此次决议尚未公布接口规格或交付时间。",
+      "relevance_score": 3,
+      "confidence": "高",
+      "status": "已核对原文"
+    },
+    {
+      "id": "20261215-08",
+      "title": "专题选读｜用机器学习做精密测量，怎样判断误差区间可信？",
+      "category": "精密制造与装备论文",
+      "source": "Metrology",
+      "source_type": "同行评议综述",
+      "published_at": "2026-12-02",
+      "event_time": "2026-12-02 发表",
+      "url": "https://doi.org/10.3390/metrology6040095",
+      "summary": "综述以光学轮廓测量和表面计量为例，讨论如何把模型输出与物理校准、不确定度及计量溯源联系起来。",
+      "keywords": [
+        "精密计量",
+        "不确定度",
+        "光学轮廓"
+      ],
+      "technical_value": "对视觉测高或表面轮廓模型，可用标准件按量程和表面材质验证区间覆盖率，并保留校准记录及模型版本。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "已核对原文",
+      "paper": {
+        "authors": [
+          "Humayun Kabir",
+          "Adelya Zhanbek",
+          "Erkhes Batjikh"
+        ],
+        "journal": "Metrology 6(4), 95",
+        "doi": "10.3390/metrology6040095",
+        "core_technology": "从区间覆盖率、计算代价和物理约束三个角度比较贝叶斯估计、深度集成、物理约束模型和保形预测。",
+        "authors_view": "模型预测准确只是第一步，部署在计量流程中还需要把校准检查与算法的不确定度传播结合。",
+        "evidence_limits": "证据来自既有文献比较。作者提出的框架不能直接证明某台设备满足特定精度或认证要求。",
+        "engineering_implication": "对视觉测高或表面轮廓模型，可用标准件按量程和表面材质验证区间覆盖率，并保留校准记录及模型版本。"
+      }
+    },
+    {
+      "id": "20261215-09",
+      "title": "Qwen Code 0.30.0 为并行子任务加入独立 Git 工作区",
+      "category": "GitHub 值得关注的开源项目",
+      "source": "QwenLM/qwen-code",
+      "source_type": "GitHub 官方发行说明",
+      "published_at": "2026-12-13",
+      "event_time": "2026-12-13 发布 v0.30.0（近七日补充）",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0",
+      "summary": "本地子会话可从父任务已提交的 HEAD 建立独立 worktree。服务端也可将活跃会话分散到多个 ACP 子进程，默认每个子进程承载八个会话。",
+      "keywords": [
+        "代码Agent",
+        "worktree",
+        "并发"
+      ],
+      "technical_value": "并行修改多个设备驱动或回归测试时，可按任务隔离改动；需提前提交作为基线的修改，避免子任务遗漏未提交代码。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已核对原文"
+    }
+  ]
+}
