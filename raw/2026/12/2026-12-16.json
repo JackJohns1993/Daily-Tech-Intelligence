@@ -1,0 +1,247 @@
+{
+  "report_date": "2026-12-16",
+  "timezone": "Asia/Shanghai",
+  "total": 10,
+  "high_value_threshold": 4,
+  "high_value_count": 9,
+  "category_counts": {
+    "精密自动化与半导体装备": 3,
+    "AI 大模型与 Agent": 1,
+    "运动控制与机器视觉": 1,
+    "工业软件与智能制造": 1,
+    "科技界动态": 1,
+    "精密制造与装备论文": 1,
+    "国际贸易政策变化": 1,
+    "GitHub 值得关注的开源项目": 1
+  },
+  "highlights": [
+    "据 The Elec 报道，AXBIS 获得一台 FC-BGA 激光钻孔试验机订单，客户将先验证加工质量与速度。",
+    "研华发布跨品牌相机同步架构；本期论文给出用三组偏置测量拆分转轴与主轴几何误差的方法。",
+    "美国背面供电软件与工艺技术出口规则已正式刊登，生效日为 12 月 15 日。"
+  ],
+  "items": [
+    {
+      "id": "20261216-01",
+      "title": "AXBIS 获首台 FC-BGA 基板激光钻孔试验机订单",
+      "category": "精密自动化与半导体装备",
+      "source": "The Elec",
+      "source_type": "行业媒体",
+      "published_at": "2026-12-15",
+      "event_time": "截至报道日已签约，签约日未披露",
+      "url": "https://www.thelec.net/news/articleView.html?idxno=16452",
+      "summary": "据产业消息，韩国客户评估三家设备商后，为试验线订购一台 AXBIS 钻孔机。其 VisionSCAN 将视觉系统和激光扫描头结合，在加工时检查质量。",
+      "keywords": [
+        "先进封装",
+        "激光钻孔",
+        "FC-BGA"
+      ],
+      "technical_value": "评估试验机时，可按板上位置同时绘制孔位偏差和单孔加工时间，检查提高速度后边缘区域的精度变化。",
+      "relevance_score": 5,
+      "confidence": "中",
+      "status": "媒体报道，未见客户官方确认"
+    },
+    {
+      "id": "20261216-02",
+      "title": "川宝披露面板级玻璃通孔加工布局，首阶段规划每月 500 片",
+      "category": "精密自动化与半导体装备",
+      "source": "钜亨网",
+      "source_type": "法说会媒体报道",
+      "published_at": "2026-12-15T09:36:00+08:00",
+      "event_time": "2026-12-15 法说会披露",
+      "url": "https://gfemobile.cnyes.com/news/id/6694421",
+      "summary": "川宝披露桃园芦竹玻璃通孔（TGV）加工布局，可处理最大 510 × 515 mm 的面板。首阶段每月 500 片是产能规划，实际良品出货量尚未披露。",
+      "keywords": [
+        "玻璃通孔",
+        "面板级封装",
+        "精度"
+      ],
+      "technical_value": "面板级通孔验证可把检测点分布到中央、四角与边缘，分别统计孔径、孔位和金属化缺陷，避免整板平均值掩盖区域差异。",
+      "relevance_score": 4,
+      "confidence": "中",
+      "status": "媒体转述公司法说会"
+    },
+    {
+      "id": "20261216-03",
+      "title": "Intekplus 再次修订半导体外观检测设备合同，结束日延至 2028 年",
+      "category": "精密自动化与半导体装备",
+      "source": "Intekplus（韩国 DART 申报，DartBrief 摘录）",
+      "source_type": "上市公司公告摘录",
+      "published_at": "2026-12-15T16:58:00+08:00",
+      "event_time": "2026-12-15 同日两次修订，以韩国时间 17:58 受理的版本为准",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901790",
+      "summary": "同日较早申报将金额调至约 193.8 亿韩元，后续申报再调至约 196.0 亿韩元，并将合同结束日从 2027 年 7 月 30 日延至 2028 年 4 月 10 日。",
+      "keywords": [
+        "外观检测",
+        "设备交付",
+        "合同修订"
+      ],
+      "technical_value": "跟踪设备交付时应保留同日修订顺序。合同结束日包含结算安排，不能据此推算设备安装或验收日。",
+      "relevance_score": 3,
+      "confidence": "中",
+      "status": "已交叉核对公告摘录；监管原文未能直接读取",
+      "supporting_url": "https://dartbrief.com/disclosures/20261215901790"
+    },
+    {
+      "id": "20261216-04",
+      "title": "OpenAI 公布企业 Agent 使用数据，披露使用量差距的统计口径",
+      "category": "AI 大模型与 Agent",
+      "source": "OpenAI",
+      "source_type": "厂商研究",
+      "published_at": "2026-12-15",
+      "event_time": "统计比较 2026 年 5 月与 11 月",
+      "url": "https://openai.com/index/enterprise-ai-in-2027/",
+      "summary": "在 OpenAI 的企业样本中，使用量居前一成的企业与典型企业相比，每活跃用户输出 token 数的比值由 4.9 倍升至 8.1 倍。报告用产品类别近似区分 Agent 与聊天用途。",
+      "keywords": [
+        "企业Agent",
+        "使用评估",
+        "部署"
+      ],
+      "technical_value": "研发团队评估部署效果时，可同时记录任务完成率、返工和人工复核耗时。仅凭 token 用量无法确定工程效率。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已核对公开来源"
+    },
+    {
+      "id": "20261216-05",
+      "title": "研华 UniCAM 支持跨品牌 GMSL2 相机配置与硬件同步",
+      "category": "运动控制与机器视觉",
+      "source": "研华（经美通社发布）",
+      "source_type": "企业新闻稿",
+      "published_at": "2026-12-15",
+      "event_time": "2026-12-15 公布",
+      "url": "https://en.prnasia.com/releases/global/advantech-introduces-unicam-to-unify-multi-camera-integration-for-robotics-and-physical-ai-560624.shtml",
+      "summary": "UniCAM 将受支持的多个品牌相机接入同一套串行器与解串器架构，统一配置，并提供硬件同步和 ROS 2 集成。",
+      "keywords": [
+        "GMSL2",
+        "多相机",
+        "硬件同步"
+      ],
+      "technical_value": "视觉工位换相机时，可用同一运动靶标检查曝光时差、帧号对应关系和换机后的外参残差，分别验收同步与空间精度。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "已核对公开来源"
+    },
+    {
+      "id": "20261216-06",
+      "title": "机床、刀具和 CAM 软件商与 gemineers 合作开发加工数字孪生",
+      "category": "工业软件与智能制造",
+      "source": "ModuleWorks",
+      "source_type": "企业公告",
+      "published_at": "2026-12-15",
+      "event_time": "2026-12-15 公布合作",
+      "url": "https://www.moduleworks.com/dmg-mori-kennametal-and-moduleworks-join-forces-with-gemineers-in-a-strategic-partnership/",
+      "summary": "DMG MORI、Kennametal 和 ModuleWorks 与 gemineers 合作。其平台采集机床高频实测数据，生成加工过程及零件的数字孪生。",
+      "keywords": [
+        "数字孪生",
+        "CNC",
+        "工艺追溯"
+      ],
+      "technical_value": "回放加工偏差时，可把实测记录、刀具编号和程序段关联起来，对比计划轨迹与实际加工发生差异的位置。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "已核对公开来源"
+    },
+    {
+      "id": "20261216-07",
+      "title": "瑞萨签约收购夏普龟山第二工厂，拟改造为功率半导体基地",
+      "category": "科技界动态",
+      "source": "夏普、瑞萨电子",
+      "source_type": "企业联合公告",
+      "published_at": "2026-12-15",
+      "event_time": "2026-12-15 公告签约；计划 2027-04-09 移交",
+      "url": "https://cgi.global.sharp/corporate/news/261215-a.html",
+      "summary": "交易金额为 850 亿日元，标的包括土地、建筑和附属设施。瑞萨计划改造洁净室、导入设备并完成认证，建设可容纳 300 mm 晶圆的前后道一体化生产线。",
+      "keywords": [
+        "瑞萨",
+        "功率半导体",
+        "300mm"
+      ],
+      "technical_value": "跟踪设备需求宜分别看厂房移交、设备进场和质量认证三个节点，公告目前确认的是资产购买协议。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已核对公开来源"
+    },
+    {
+      "id": "20261216-08",
+      "title": "专题选读｜三组测量怎样拆分转轴与主轴的几何误差？",
+      "category": "精密制造与装备论文",
+      "source": "International Journal of Precision Engineering and Manufacturing",
+      "source_type": "同行评议论文",
+      "published_at": "2020-11-09",
+      "event_time": "2020-11-09 在线发表，2020 年 12 月刊载",
+      "url": "https://doi.org/10.1007/s12541-020-00437-2",
+      "summary": "作者在混联机床上仅驱动回转轴，改变偏置条件采集三组数据，依次识别回转轴位置、回转轴方向及主轴方向误差。",
+      "keywords": [
+        "回转轴",
+        "几何误差",
+        "精度标定"
+      ],
+      "technical_value": "可借鉴到贴装头标定试验：改变测量偏置或测量臂长，观察随角度变化的残差。移植前须按实际轴系验证参数能否分别辨识。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "已核对公开来源",
+      "paper": {
+        "authors": [
+          "Seung-Han Yang",
+          "Dong-Mok Lee",
+          "Hoon-Hee Lee",
+          "Kwang-Il Lee"
+        ],
+        "journal": "International Journal of Precision Engineering and Manufacturing 21, 2391–2398",
+        "doi": "10.1007/s12541-020-00437-2",
+        "core_technology": "先在无偏置条件下测量，再引入位置偏置及刀具偏置，用三组数据分别辨识各轴误差。",
+        "authors_view": "用简单路径顺序测量，即可在所研究的混联机床上识别并补偿与轴位置无关的几何误差。",
+        "evidence_limits": "在一台混联机床上进行了测量和补偿。原文摘要未给出可引用的补偿后精度，也未验证贴装头的热漂移或高速动态误差。",
+        "engineering_implication": "可借鉴到贴装头标定试验：改变测量偏置或测量臂长，观察随角度变化的残差。移植前须按实际轴系验证参数能否分别辨识。"
+      }
+    },
+    {
+      "id": "20261216-09",
+      "title": "美国背面供电工艺技术出口规则正式刊登并生效",
+      "category": "国际贸易政策变化",
+      "source": "美国商务部工业与安全局（BIS）",
+      "source_type": "联邦公报正式文本",
+      "published_at": "2026-12-15",
+      "event_time": "2026-12-15 正式刊登并生效（美国当地日期）",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/FR-2026-12-15.pdf#page=31",
+      "summary": "12 月 12 日早报跟踪的预公开规则现已生效。美国对特定背面供电设计软件及开发、生产技术实施全球许可要求；3E005 的工艺配方条款区分了设备验证或维护用途。",
+      "keywords": [
+        "美国BIS",
+        "背面供电",
+        "设备验证"
+      ],
+      "technical_value": "设备项目在移交资料前，可按实际用途区分生产配方、设备验证记录和维护文档，并逐项对照 3E005 注释。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "已核对公开来源",
+      "policy": {
+        "jurisdiction": "美国联邦（EAR）",
+        "scope": "特定背面供电设计软件及开发、生产技术（3D007、3E005）",
+        "announcement_date": "2026-12-15（正式刊登；12-11 预公开）",
+        "effective_date": "2026-12-15",
+        "rule_status": "已生效的临时最终规则",
+        "official_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/FR-2026-12-15.pdf#page=31"
+      }
+    },
+    {
+      "id": "20261216-10",
+      "title": "Qwen Code 0.30.1 支持回看工具调用的参数、输出与差异",
+      "category": "GitHub 值得关注的开源项目",
+      "source": "QwenLM/qwen-code",
+      "source_type": "GitHub 官方发行说明",
+      "published_at": "2026-12-15",
+      "event_time": "2026-12-15 发布 v0.30.1",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.1",
+      "summary": "托管会话展开工具卡片时可载入保存的参数、输出、文件差异及错误。创建会话、读取状态与修改策略时，对审批模式的处理也已统一。",
+      "keywords": [
+        "代码Agent",
+        "回归测试",
+        "工具调用"
+      ],
+      "technical_value": "排查自动回归脚本失败时，可对照原始参数与实际改动，区分输入错误、脚本执行失败和代码变化。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已核对公开来源"
+    }
+  ]
+}
