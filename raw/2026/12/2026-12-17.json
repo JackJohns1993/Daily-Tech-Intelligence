@@ -1,0 +1,230 @@
+{
+  "report_date": "2026-12-17",
+  "timezone": "Asia/Shanghai",
+  "total": 9,
+  "high_value_threshold": 4,
+  "high_value_count": 8,
+  "category_counts": {
+    "精密自动化与半导体装备": 3,
+    "AI 大模型与 Agent": 1,
+    "运动控制与机器视觉": 1,
+    "工业软件与智能制造": 1,
+    "科技界动态": 1,
+    "精密制造与装备论文": 1,
+    "GitHub 值得关注的开源项目": 1
+  },
+  "highlights": [
+    "联电与 Silicon Box 合作整合晶圆键合和面板级封装。设备侧可关注晶圆对准误差与面板形变如何共同影响互连位置。",
+    "西门子开放场景级仿真 API，并支持导出指定时段的回放片段，便于复查产线仿真中的异常动作。",
+    "本期论文梳理对刀、几何、磨损与振动四类误差，适合用来设计残差分析的数据分组。"
+  ],
+  "items": [
+    {
+      "id": "20261217-01",
+      "title": "联电与 Silicon Box 将晶圆混合键合与面板级扇出封装纳入联合开发",
+      "category": "精密自动化与半导体装备",
+      "source": "联电、Silicon Box",
+      "source_type": "企业联合公告",
+      "published_at": "2026-12-16",
+      "event_time": "12 月 16 日公布合作，联合平台量产日未披露",
+      "url": "https://www.umc.com/en/News/press_release/Content/technology_related/20261216",
+      "summary": "联电提供晶圆整合、深沟槽电容和晶圆对晶圆混合键合技术，Silicon Box 提供面板级扇出封装。双方瞄准同时集成计算芯粒和高带宽存储器的封装。",
+      "keywords": [
+        "混合键合",
+        "面板级封装",
+        "芯粒"
+      ],
+      "technical_value": "设备联调时可把晶圆键合对准偏差与后续面板翘曲分别记录，再检查二者对最终互连位置的叠加影响。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "已核对公开原文",
+      "window_note": "本期更新"
+    },
+    {
+      "id": "20261217-02",
+      "title": "北京理工大学双室电子束蒸发系统采购公布中标结果",
+      "category": "精密自动化与半导体装备",
+      "source": "立方招采通转载采购公告",
+      "source_type": "公告转载",
+      "published_at": "2026-12-16",
+      "event_time": "12 月 16 日公布采购结果，验收日期未披露",
+      "url": "https://www.lfzct.com/info/omxImcdWrcPStk5Zx0M3gQ%3D%3D?city=%E5%8C%97%E4%BA%AC%E5%B8%82",
+      "summary": "项目 0873-2026HW2L0468 中标金额为 248.96 万元，标的为一套沈阳科仪 UPVD-EB 超高真空双室电子束蒸发薄膜沉积系统，供应商为北京华科天恒。",
+      "keywords": [
+        "薄膜沉积",
+        "电子束蒸发",
+        "真空设备"
+      ],
+      "technical_value": "双室设备的验收可分别记录腔体本底、传片后的真空恢复时间和跨批膜厚重复性，以区分真空系统与沉积工艺的波动。",
+      "relevance_score": 3,
+      "confidence": "中",
+      "status": "已核对中标公告转载及原始招标公告",
+      "window_note": "本期更新",
+      "supporting_url": "https://www.ccgp.gov.cn/cggg/zygg/gkzb/202610/t20261030_27596350.htm"
+    },
+    {
+      "id": "20261217-03",
+      "title": "Wintest 决定出借多台前道检测样机，供海外客户实机评估",
+      "category": "精密自动化与半导体装备",
+      "source": "Wintest（经 PR TIMES 发布）",
+      "source_type": "企业新闻稿",
+      "published_at": "2026-12-15T15:01:00+08:00",
+      "event_time": "12 月 15 日公布出借决定，客户评估结果待披露",
+      "url": "https://prtimes.jp/main/html/rd/p/000000045.000183285.html",
+      "summary": "Wintest 将向海外半导体相关企业出借多台前道检测样机，作为前道检测设备业务推进实用化与建立量产体系的一步。",
+      "keywords": [
+        "前道检测",
+        "样机验证",
+        "机间一致性"
+      ],
+      "technical_value": "多台样机并行评估时，值得用同一组样片检查机间偏差，再分别测量单机重复性；两者对应不同的校准问题。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已核对公开原文",
+      "window_note": "近七日补充"
+    },
+    {
+      "id": "20261217-04",
+      "title": "Gemini 个人 Agent 开始分批上线，支持多个任务并行",
+      "category": "AI 大模型与 Agent",
+      "source": "Google",
+      "source_type": "官方发行说明",
+      "published_at": "2026-12-14",
+      "event_time": "12 月 14 日宣布分地区分批推出",
+      "url": "https://gemini.google/release-notes/",
+      "summary": "用户可在同一对话中委托多个任务并查看进度，连接 Gmail 和日历后可使用相应上下文。公告列出了首批地区、语言和个人账号条件。",
+      "keywords": [
+        "Agent",
+        "多任务",
+        "人机确认"
+      ],
+      "technical_value": "测试长任务工作流时，可同时提交两个任务并中途修改其中一个，核对上下文、确认提示和最终结果是否始终对应正确任务。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已核对公开原文",
+      "window_note": "近七日补充"
+    },
+    {
+      "id": "20261217-05",
+      "title": "MicroVision 的 MOVIA Pro 获选用于汽车工厂内车辆自动移送",
+      "category": "运动控制与机器视觉",
+      "source": "MicroVision",
+      "source_type": "企业新闻稿",
+      "published_at": "2026-12-16",
+      "event_time": "12 月 16 日公布选用消息，首批传感器于 2026 年第四季度交付",
+      "url": "https://ir.microvision.com/news/press-releases/detail/497/microvisions-moviar-pro-selected-to-enable-driverless",
+      "summary": "该方案将近距激光雷达安装在厂房基础设施上，从固定位置感知车辆与环境，为兼容车辆在指定区域内自动移送提供输入。",
+      "keywords": [
+        "激光雷达",
+        "坐标配准",
+        "工厂物流"
+      ],
+      "technical_value": "固定传感器覆盖多个移动目标时，要验证相邻覆盖区的坐标配准和交接连续性，可用同一目标跨区行驶观察位置是否跳变。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已核对公开原文",
+      "window_note": "本期更新"
+    },
+    {
+      "id": "20261217-06",
+      "title": "西门子 Optimize my plant 2612 开放场景级 REST API",
+      "category": "工业软件与智能制造",
+      "source": "Siemens Digital Industries Software",
+      "source_type": "官方技术博客",
+      "published_at": "2026-12-16",
+      "event_time": "12 月 16 日发布版本说明",
+      "url": "https://blogs.sw.siemens.com/tecnomatix/discover-whats-new-in-optimize-my-plant-2612/",
+      "summary": "该版本增加场景级 API 和 KPI 配置读取接口，并正式提供 Digital Twin Composer 集成。用户可以指定仿真片段的起点和时长，导出动画回放。",
+      "keywords": [
+        "数字孪生",
+        "仿真回归",
+        "REST"
+      ],
+      "technical_value": "回归平台可为每次运行保存场景参数、KPI 定义和异常发生时段，让指标偏差对应到可以重放的现场动作。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "已核对公开原文",
+      "window_note": "本期更新"
+    },
+    {
+      "id": "20261217-07",
+      "title": "美光与苹果扩大合作，拟在弗吉尼亚生产调制解调器配套内存",
+      "category": "科技界动态",
+      "source": "美光",
+      "source_type": "企业公告",
+      "published_at": "2026-12-16",
+      "event_time": "12 月 16 日公布协议，预计 2028 年开始生产",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/",
+      "summary": "双方公布约 85 亿美元直接财务承诺，涉及从美光马纳萨斯工厂采购内存。用于苹果自研 5G 调制解调器的 LPDDR5X 计划采用美光 1α 工艺生产。",
+      "keywords": [
+        "美光",
+        "苹果",
+        "LPDDR5X"
+      ],
+      "technical_value": "工艺和产品路线已明确，可据此跟踪该厂低功耗 DRAM 的工艺导入与后续量产节点。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已核对公开原文",
+      "window_note": "本期更新"
+    },
+    {
+      "id": "20261217-08",
+      "title": "专题选读｜超精密加工中，四类刀具误差如何从表面形貌中辨认？",
+      "category": "精密制造与装备论文",
+      "source": "Journal of Manufacturing Processes",
+      "source_type": "同行评议综述",
+      "published_at": "2026-12-15",
+      "event_time": "12 月 15 日为卷期日期，在线首发日未核实",
+      "url": "https://doi.org/10.1016/j.jmapro.2026.10.066",
+      "summary": "综述按对刀、刀具几何、磨损和振动四类来源，梳理它们如何影响加工表面，以及如何利用多源传感信号识别误差并实施补偿。",
+      "keywords": [
+        "超精密加工",
+        "刀具误差",
+        "多传感器"
+      ],
+      "technical_value": "在残差分析软件中，可按工具、使用时长和运动速度保留原始数据，再检查固定偏置、慢变趋势和周期成分是否可重复出现。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "已核对公开原文",
+      "window_note": "专题选读，按卷期标注",
+      "paper": {
+        "authors": [
+          "Mingguo Peng",
+          "Guoqing Zhang",
+          "Wenqi Zhang",
+          "Tengfei Yin",
+          "Zejia Zhao",
+          "Rongfei Zou",
+          "Wenheng Huang"
+        ],
+        "journal": "Journal of Manufacturing Processes，179 卷，154–179 页",
+        "doi": "10.1016/j.jmapro.2026.10.066",
+        "core_technology": "把四类刀具误差的产生机理与加工表面特征关联，比较多传感器状态监测、智能识别和闭环补偿方法。",
+        "authors_view": "同时考虑误差机理和实时过程数据，是从单一误差修正走向多源自适应补偿的研究方向。",
+        "evidence_limits": "证据来自既有研究的综述。文中梳理的方法各有工况，无法从综述直接给出特定设备的补偿精度。",
+        "engineering_implication": "在残差分析软件中，可按工具、使用时长和运动速度保留原始数据，再检查固定偏置、慢变趋势和周期成分是否可重复出现。"
+      }
+    },
+    {
+      "id": "20261217-09",
+      "title": "llama.cpp 预发布版 b13382 修复 Qwen4-35B-A3B 的 DFlash2 支持",
+      "category": "GitHub 值得关注的开源项目",
+      "source": "ggml-org/llama.cpp",
+      "source_type": "GitHub 官方发行说明",
+      "published_at": "2026-12-16",
+      "event_time": "12 月 16 日发布预览构建 b13382",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13382",
+      "summary": "更新修正草稿模型转换时的分词器处理，以及推测解码所需混合注意力输入的采集，使目标模型和草稿模型可以使用匹配的输入。",
+      "keywords": [
+        "本地推理",
+        "推测解码",
+        "Qwen4"
+      ],
+      "technical_value": "本地部署回归可用同一提示与采样配置比较启用前后的输出一致性、草稿接受率和吞吐量；该发行说明没有给出特定 GPU 的提速实测值。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已核对公开原文",
+      "window_note": "本期更新"
+    }
+  ]
+}
