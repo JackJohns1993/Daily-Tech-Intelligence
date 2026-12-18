@@ -1,0 +1,226 @@
+{
+  "report_date": "2026-12-18",
+  "timezone": "Asia/Shanghai",
+  "total": 9,
+  "high_value_threshold": 4,
+  "high_value_count": 8,
+  "category_counts": {
+    "精密自动化与半导体装备": 3,
+    "AI 大模型与 Agent": 1,
+    "运动控制与机器视觉": 1,
+    "工业软件与智能制造": 1,
+    "科技界动态": 1,
+    "精密制造与装备论文": 1,
+    "GitHub 值得关注的开源项目": 1
+  },
+  "highlights": [
+    "美光计划先在已有洁净室设置 HBM 试产线，目标为 2028 年。新建马西基地计划从 2031 年起支持生产。",
+    "双桥柔性 XY 平台研究分别测得 14.66 和 14.42 倍的两轴位移放大倍率，跨轴耦合为 2.17%–2.79%。",
+    "Miravo 可向仿真产线注入已知故障，回放同一场景比较不同 Agent 的根因诊断结果。"
+  ],
+  "items": [
+    {
+      "id": "20261218-01",
+      "title": "三菱化学与日本制钢所以氨热法制得 6 英寸低缺陷 GaN 衬底",
+      "category": "精密自动化与半导体装备",
+      "source": "三菱化学、日本制钢所",
+      "source_type": "企业联合公告",
+      "published_at": "2026-12-17",
+      "event_time": "12 月 17 日公布研发结果，量产准备仍在进行",
+      "url": "https://www.mcgc.com/news_release/pdf/02822/03066.pdf",
+      "summary": "双方在室兰结晶生长示范设备上推进大口径化，以低压酸性氨热工艺制得 6 英寸氮化镓单晶衬底。工艺利用炉内温度梯度使溶质在籽晶上再结晶。",
+      "keywords": [
+        "晶体生长",
+        "GaN",
+        "衬底"
+      ],
+      "technical_value": "放大结晶设备时，可将炉温分布、晶片位置与缺陷密度图对应起来，判断口径扩大后哪些区域先出现不均匀。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "已核对公开来源",
+      "window_note": "本期更新"
+    },
+    {
+      "id": "20261218-02",
+      "title": "上海易卜重新招标全自动释放层涂胶设备",
+      "category": "精密自动化与半导体装备",
+      "source": "中国国际招标网公告（必联网刊载）",
+      "source_type": "招标公告",
+      "published_at": "2026-12-17",
+      "event_time": "12 月 17 日重新公开招标",
+      "url": "https://www.ebnew.com/businessShow/711138209.html",
+      "summary": "上海易卜半导体就全自动 Release Layer 涂胶设备重新招标，项目编号 0613-264028017537，代理机构为上海机电设备招标有限公司。",
+      "keywords": [
+        "涂胶",
+        "释放层",
+        "自动化"
+      ],
+      "technical_value": "释放层用于后续分离工序。设备评估可把膜厚均匀性和边缘覆盖情况与后段剥离结果配对记录。采购目前处于招标阶段。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已核对公开来源",
+      "window_note": "本期更新"
+    },
+    {
+      "id": "20261218-03",
+      "title": "东莞理工学院微纳加工平台公布薄膜沉积设备采购结果",
+      "category": "精密自动化与半导体装备",
+      "source": "采招网转载项目结果公告",
+      "source_type": "采购公告转载",
+      "published_at": "2026-12-17",
+      "event_time": "12 月 17 日公布二次采购结果",
+      "url": "https://m.bidcenter.com.cn/news-4-460692322.html",
+      "summary": "项目 DGUT-CG-2026-076 的货物明细列出一套德信科技 M300S 高真空双功能磁控溅射蒸镀设备。",
+      "keywords": [
+        "薄膜沉积",
+        "磁控溅射",
+        "蒸镀"
+      ],
+      "technical_value": "双工艺共用设备时，可分别用见证片验证溅射、蒸镀及两者切换后的膜厚重复性。公告转载页未公开完整成交金额。",
+      "relevance_score": 3,
+      "confidence": "中",
+      "status": "已核对公开转载的采购结果",
+      "window_note": "本期更新"
+    },
+    {
+      "id": "20261218-04",
+      "title": "Google 发布 Gemini Live Duplex 1，支持边说边听并持续接收画面",
+      "category": "AI 大模型与 Agent",
+      "source": "Google DeepMind",
+      "source_type": "企业技术公告",
+      "published_at": "2026-12-16",
+      "event_time": "12 月 16 日与 Gemini Live 1 一同公布",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "summary": "两款模型共享低延迟音视频对话基础，Duplex 版本可在输出语音期间继续处理输入语音与视频。",
+      "keywords": [
+        "全双工",
+        "语音Agent",
+        "多模态"
+      ],
+      "technical_value": "评估语音调试助手时，可在播报期间改变画面或纠正指令，测量系统停止旧回答和响应新指令各自的延迟。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已核对公开来源",
+      "window_note": "近七日补充"
+    },
+    {
+      "id": "20261218-05",
+      "title": "Vadzo 发布集成双路相机接口和九轴 IMU 的 GARUDA-Nano 载板",
+      "category": "运动控制与机器视觉",
+      "source": "Vadzo Imaging（经 Newswire 发布）",
+      "source_type": "企业新闻稿",
+      "published_at": "2026-12-18T01:00:00+08:00",
+      "event_time": "美国东部时间 12 月 17 日发布",
+      "url": "https://www.newswire.com/newsroom/en/electronics-and-engineering/vadzo-imaging-launches-garuda-nano-a-jetson-orin-nano-carrier-board-with-dual-1554997",
+      "summary": "这款 Jetson Orin Nano 载板提供两路四通道 MIPI CSI-2 接口、九轴惯性测量单元和 NVMe 存储，可在同一平台采集图像和姿态数据。",
+      "keywords": [
+        "机器视觉",
+        "IMU",
+        "时间同步"
+      ],
+      "technical_value": "双目与惯导联调时，可用周期运动靶标测量相机间曝光时差，再估计图像与 IMU 的时间偏移。接口配置本身没有给出同步误差。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已核对公开来源",
+      "window_note": "本期更新"
+    },
+    {
+      "id": "20261218-06",
+      "title": "西门子 Innexis ANA 开始在 Google Cloud 测试虚拟 SoC 开发环境",
+      "category": "工业软件与智能制造",
+      "source": "Siemens",
+      "source_type": "企业公告",
+      "published_at": "2026-12-17",
+      "event_time": "12 月 17 日公布 Beta 支持，生产版计划于 2027 年初提供",
+      "url": "https://news.siemens.com/en-us/siemens-innexis-google-cloud-arm/",
+      "summary": "嵌入式团队可以在 Google Axion 处理器支持的云端环境运行目标系统的虚拟模型，在物理样机到位前进行软件集成和验证。",
+      "keywords": [
+        "虚拟SoC",
+        "嵌入式回归",
+        "仿真"
+      ],
+      "technical_value": "适合提前验证启动流程和驱动状态机。对真实 I/O 时序、传感器噪声及执行器响应，应安排后续硬件在环对照。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "已核对公开来源",
+      "window_note": "本期更新"
+    },
+    {
+      "id": "20261218-07",
+      "title": "美光公布纽约州 HBM 封装投资计划，区分试产线与新厂投产时间",
+      "category": "科技界动态",
+      "source": "美光",
+      "source_type": "企业投资公告",
+      "published_at": "2026-12-17T22:20:00+08:00",
+      "event_time": "12 月 17 日公布计划，试产线目标为 2028 年，新址目标为 2031 年支持生产",
+      "url": "https://micron.gcs-web.com/node/51301/pdf",
+      "summary": "美光计划在马西投资 250 亿美元建设美国 HBM 先进封装基地，并与 Wolfspeed 达成协议，先利用其已有洁净室建立研发和小批量试产线。",
+      "keywords": [
+        "HBM",
+        "先进封装",
+        "美光"
+      ],
+      "technical_value": "对封装设备需求的跟踪应区分试产线工艺验证、新厂设备导入和规模生产。投资计划尚未给出各类设备订单。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已核对公开来源",
+      "window_note": "本期更新"
+    },
+    {
+      "id": "20261218-08",
+      "title": "专题选读｜双桥柔性 XY 平台的放大倍率与跨轴耦合实测",
+      "category": "精密制造与装备论文",
+      "source": "Results in Engineering",
+      "source_type": "同行评议研究论文",
+      "published_at": "2026-12",
+      "event_time": "期刊卷期为 2026 年 12 月，在线首发日未核实",
+      "url": "https://doi.org/10.1016/j.rineng.2026.111987",
+      "summary": "作者以压电驱动对称双桥柔性机构，用激光位移传感器测量输出。X、Y 实测放大倍率分别为 14.66 和 14.42，均低于有限元预测的 16.15。",
+      "keywords": [
+        "压电平台",
+        "柔性机构",
+        "跨轴耦合"
+      ],
+      "technical_value": "标定 XY 平台时，分别单轴扫程并同步记录另一轴位移，按行程位置绘制耦合曲线。把耦合、重复性和测量不确定度分开报告。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "已核对公开来源",
+      "window_note": "专题选读",
+      "paper": {
+        "authors": [
+          "Vijay Dilip Kolate",
+          "Pradipkumar Dudhajirao Darade",
+          "Suhas P. Deshmukh"
+        ],
+        "journal": "Results in Engineering，第 32 卷，111987",
+        "doi": "10.1016/j.rineng.2026.111987",
+        "core_technology": "以对称双桥机构放大压电行程，结合弹性梁模型、有限元与激光位移实测，分别量化主轴行程和横向串动。",
+        "authors_view": "作者将实测放大倍率低于模型的差距主要归因于加工公差、驱动器与机构连接处的柔顺性及装配误差。",
+        "evidence_limits": "铝合金样机的可用工作区约 349.8 × 342.6 μm，跨轴耦合为 2.17%–2.79%。这些结果对应该样机与论文测试工况。",
+        "engineering_implication": "标定 XY 平台时，分别单轴扫程并同步记录另一轴位移，按行程位置绘制耦合曲线。把耦合、重复性和测量不确定度分开报告。"
+      }
+    },
+    {
+      "id": "20261218-09",
+      "title": "Litmus 发布 Miravo，可注入产线故障并回放工业 Agent 的诊断过程",
+      "category": "GitHub 值得关注的开源项目",
+      "source": "Litmus Labs",
+      "source_type": "官方项目仓库及厂商发布",
+      "published_at": "2026-12-17T22:00:00+08:00",
+      "event_time": "12 月 17 日发布开源公告",
+      "url": "https://github.com/litmusautomation/miravo",
+      "summary": "Miravo 按工序之间的相互作用仿真，允许注入故障、加速时间并重放同一场景。仿真信号可经 OPC UA、Modbus 或 MQTT 等协议读取。",
+      "keywords": [
+        "开源",
+        "工厂仿真",
+        "故障注入"
+      ],
+      "technical_value": "可在同一条虚拟产线上注入已知故障，检查不同版本的 Agent 是否把下游报警错误地判作根因，同时记录定位耗时。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "已核对公开来源",
+      "window_note": "本期更新",
+      "announcement_url": "https://www.newswire.com/newsroom/en/industrial-and-manufacturing/litmus-releases-miravo-an-open-source-factory-simulator-for-testing-industri-1554945"
+    }
+  ]
+}
