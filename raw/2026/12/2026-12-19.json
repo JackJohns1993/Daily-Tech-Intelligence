@@ -1,0 +1,218 @@
+{
+  "report_date": "2026-12-19",
+  "timezone": "Asia/Shanghai",
+  "total": 9,
+  "high_value_threshold": 4,
+  "high_value_count": 7,
+  "category_counts": {
+    "精密自动化与半导体装备": 3,
+    "AI 大模型与 Agent": 1,
+    "运动控制与机器视觉": 1,
+    "工业软件与智能制造": 1,
+    "科技界动态": 1,
+    "精密制造与装备论文": 1,
+    "GitHub 值得关注的开源项目": 1
+  },
+  "highlights": [
+    "瑞萨拟通过 Aras 的产品生命周期管理平台连接需求、物料清单、审批与工程变更。公告确认签约，系统整合仍是后续目标。",
+    "相机采用 1280 × 1024 的 InGaAs 传感器，像元尺寸 10 μm，可用于短波红外检测。",
+    "作者使用齿形试件、触发式测头和多角度在机测量，从圆弧拟合中心的偏差中分离直线轴、C 轴和试件自身的几何误差。"
+  ],
+  "items": [
+    {
+      "id": "20261219-01",
+      "title": "美光与 Wolfspeed 联合开发 300 mm 碳化硅先进封装方案",
+      "category": "精密自动化与半导体装备",
+      "source": "Wolfspeed",
+      "source_type": "企业公告",
+      "published_at": "2026-12-17",
+      "event_time": "12 月 17 日公布多年合作，量产日期未披露",
+      "url": "https://www.wolfspeed.com/company/news-events/news/micron-and-wolfspeed-announce-600-million-strategic-collaboration/",
+      "summary": "双方将针对高功耗计算芯片的封装散热开发 300 mm SiC 方案。公告披露的是联合开发安排，尚无成品热阻或量产良率数据。",
+      "keywords": [
+        "先进封装",
+        "SiC",
+        "热管理"
+      ],
+      "technical_value": "评估封装设备时，可把大尺寸材料的翘曲、夹持和平面度列入验证，再用封装热阻衡量工艺收益。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "一手来源已核实"
+    },
+    {
+      "id": "20261219-02",
+      "title": "北京大学招标采购晶圆隐形切割机，预算 280 万元",
+      "category": "精密自动化与半导体装备",
+      "source": "北京大学采购公告（立达标讯转载）",
+      "source_type": "招标公告转载",
+      "published_at": "2026-12-17",
+      "event_time": "12 月 17 日发布招标，计划于 2027 年 1 月 7 日 09:00 截标（北京时间）",
+      "url": "https://www.arrbid.com/biddetail/2026-FDF95E3EF81D45F4862DEF9BC03E63A6.html",
+      "summary": "项目 BMCC-ZC26-1823 采购一台设备，通过聚焦激光在硅晶圆内部形成改质层，再经扩膜分离晶粒。280 万元为采购预算。",
+      "keywords": [
+        "隐形切割",
+        "晶圆",
+        "扩膜"
+      ],
+      "technical_value": "验收宜分开测量改质层的位置重复性与扩膜后的分离质量。仅检查激光划线轨迹，无法判断后续分离效果。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "公开招标，公告转载"
+    },
+    {
+      "id": "20261219-03",
+      "title": "东丽工程据报为英特尔开发定制键合设备",
+      "category": "精密自动化与半导体装备",
+      "source": "日经亚洲",
+      "source_type": "媒体报道，企业未确认",
+      "published_at": "2026-12-15",
+      "event_time": "合作及设备交付的具体日期未披露",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/intel-works-with-japan-s-toray-to-solve-chip-packaging-bottleneck",
+      "summary": "据日经亚洲引述知情人士，英特尔正与东丽工程合作开发先进封装键合设备，并参与协调供应商之间的设备分配。",
+      "keywords": [
+        "键合设备",
+        "先进封装",
+        "载板"
+      ],
+      "technical_value": "跨厂部署同类键合机时，设备数量只反映部分产能，还需比较对准精度、工艺配方复用和实际节拍。报道未披露这些指标。",
+      "relevance_score": 3,
+      "confidence": "中",
+      "status": "媒体报道，未经企业确认"
+    },
+    {
+      "id": "20261219-04",
+      "title": "Mendix 将编码 Agent 接入应用模型，CLI 进入公测",
+      "category": "AI 大模型与 Agent",
+      "source": "西门子",
+      "source_type": "企业公告",
+      "published_at": "2026-12-15",
+      "event_time": "公告列明公测自 12 月 18 日开始",
+      "url": "https://news.siemens.com/en-us/siemens-mendix-headless/",
+      "summary": "开发者可用外部编码 Agent 通过命令行创建或修改 Mendix 应用，随后在 Studio Pro 检查同一模型。",
+      "keywords": [
+        "Agent",
+        "Mendix",
+        "CLI"
+      ],
+      "technical_value": "团队可将 Agent 修改、人工模型检查和现有部署审批串在同一条流程中。试点时可用版本差异验证外部工具改动的范围。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "一手来源已核实"
+    },
+    {
+      "id": "20261219-05",
+      "title": "Exosens 发布 Ocelot 短波红外相机，全幅最高 160 Hz",
+      "category": "运动控制与机器视觉",
+      "source": "Exosens",
+      "source_type": "企业公告",
+      "published_at": "2026-12-17",
+      "event_time": "12 月 17 日发布 Ocelot",
+      "url": "https://www.exosens.com/sites/default/files/2026-12/Exosens_Ocelot_press_release_EN.pdf",
+      "summary": "相机采用 1280 × 1024 的 InGaAs 传感器，像元尺寸 10 μm，可用于短波红外检测。",
+      "keywords": [
+        "SWIR",
+        "机器视觉",
+        "曝光"
+      ],
+      "technical_value": "160 Hz 对应约 6.25 ms 的帧周期。移动工件的可用曝光时间还取决于速度、允许拖影和照明，选型时应在目标节拍下用缺陷样件验证。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "一手来源已核实"
+    },
+    {
+      "id": "20261219-06",
+      "title": "瑞萨签约收购 Aras，拟打通设计、物料和工程变更记录",
+      "category": "工业软件与智能制造",
+      "source": "瑞萨电子",
+      "source_type": "企业公告",
+      "published_at": "2026-12-18",
+      "event_time": "12 月 18 日签署收购协议",
+      "url": "https://www.renesas.com/en/about/newsroom/renesas-acquire-aras-connect-product-data-design-manufacturing-through-digital-thread",
+      "summary": "瑞萨拟通过 Aras 的产品生命周期管理平台连接需求、物料清单、审批与工程变更。公告确认签约，系统整合仍是后续目标。",
+      "keywords": [
+        "PLM",
+        "工程变更",
+        "追溯"
+      ],
+      "technical_value": "设备软件可把每次验收结果关联到机械版本、控制软件版本和物料清单。发生工程变更时，即可筛出需要重跑的测试。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "一手来源已核实"
+    },
+    {
+      "id": "20261219-07",
+      "title": "胜科与美光签订新加坡长期购电协议",
+      "category": "科技界动态",
+      "source": "胜科工业",
+      "source_type": "企业公告",
+      "published_at": "2026-12-18",
+      "event_time": "12 月 18 日公布协议，另两台发电机组目标于 2030 年投入商业运行",
+      "url": "https://www.sembcorp.com/media/udybjpfi/sembcorp-strengthens-singapore-portfolio-with-new-power-investments-and-lt-ppa.pdf",
+      "summary": "胜科宣布与美光签订长期购电协议。同一公告还披露其参股公司拟新增约 1 GW 联合循环发电容量，项目仍待批准。",
+      "keywords": [
+        "美光",
+        "电力",
+        "半导体产能"
+      ],
+      "technical_value": "新增约 1 GW 是两台机组合计的规划容量，不能直接作为美光的购电量或新增晶圆产能，用于产线规划时应区分这些口径。",
+      "relevance_score": 3,
+      "confidence": "高",
+      "status": "一手来源已核实"
+    },
+    {
+      "id": "20261219-08",
+      "title": "专题选读｜用十二段圆弧分离五轴机床的转轴误差与工件误差",
+      "category": "精密制造与装备论文",
+      "source": "Journal of Manufacturing Processes",
+      "source_type": "同行评议论文",
+      "published_at": "2026-02-15",
+      "event_time": "期刊卷期日期为 2 月 15 日，实验日期未披露",
+      "url": "https://doi.org/10.1016/j.jmapro.2026.01.041",
+      "summary": "作者使用齿形试件、触发式测头和多角度在机测量，从圆弧拟合中心的偏差中分离直线轴、C 轴和试件自身的几何误差。",
+      "keywords": [
+        "旋转轴",
+        "自标定",
+        "误差分离"
+      ],
+      "technical_value": "贴装头标定可借鉴重复装夹与多角度采样：固定同一标记，分组记录转角、装夹姿态与残差，再用留出的角度验证补偿。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "专题选读",
+      "paper": {
+        "authors": [
+          "Kejian Chen",
+          "Sitong Xiang",
+          "Juntao Ni",
+          "Hainan Zhang",
+          "Jianguo Yang"
+        ],
+        "journal": "Journal of Manufacturing Processes，第 159 卷，429–441 页",
+        "doi": "10.1016/j.jmapro.2026.01.041",
+        "core_technology": "用十二个圆弧面生成多角度观测，以方槽辅助重新装夹，模型辨识 C 轴四项位置无关误差和六项位置相关误差。",
+        "authors_view": "作者认为，通过改变观测姿态，粗加工试件自身的形状误差也可参与估计，使试件可用于周期性精度检查。",
+        "evidence_limits": "作者在 20 ± 0.5 °C 恒温实验室预热机床后，对双转台五轴机床进行试验，并与球杆仪及特征试件方法比对。结果不能直接代表高速贴装头的动态误差。",
+        "engineering_implication": "贴装头标定可借鉴重复装夹与多角度采样：固定同一标记，分组记录转角、装夹姿态与残差，再用留出的角度验证补偿。"
+      }
+    },
+    {
+      "id": "20261219-09",
+      "title": "Qwen Code 0.30.6 按工作区展示子会话并支持停止后台命令",
+      "category": "GitHub 值得关注的开源项目",
+      "source": "QwenLM/qwen-code",
+      "source_type": "GitHub 官方发布",
+      "published_at": "2026-12-17",
+      "event_time": "12 月 17 日发布 v0.30.6（GitHub 页面日期）",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6",
+      "summary": "Web Shell 可按工作区和父会话组织子会话。终端命令有单独卡片，显示工作目录、实时输出和停止操作。",
+      "keywords": [
+        "Qwen Code",
+        "回归测试",
+        "子会话"
+      ],
+      "technical_value": "并行运行多个设备模拟器或回归任务时，可先确认工作目录与父会话，再停止指定任务，减少误停其他测试的机会。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "一手来源已核实"
+    }
+  ]
+}
