@@ -1,0 +1,227 @@
+{
+  "report_date": "2026-12-20",
+  "timezone": "Asia/Shanghai",
+  "total": 9,
+  "high_value_threshold": 4,
+  "high_value_count": 7,
+  "category_counts": {
+    "精密自动化与半导体装备": 3,
+    "AI 大模型与 Agent": 1,
+    "运动控制与机器视觉": 1,
+    "工业软件与智能制造": 1,
+    "科技界动态": 1,
+    "精密制造与装备论文": 1,
+    "GitHub 值得关注的开源项目": 1
+  },
+  "highlights": [
+    "精密平台标定论文报告，使用亚像素靶标中心并补偿后，其试验平台的最大定位误差从 15.601 μm 降至 0.783 μm。",
+    "Amesim 2612 开放 ameopen Python API，设备团队可将同一模型用于多参数回归。",
+    "北京人形公布五年 30 亿元生态资源计划，后续观察测试本体和场景的开放进度。"
+  ],
+  "items": [
+    {
+      "id": "20261220-01",
+      "title": "Genesem 披露 SK 海力士后道设备订单，合同期至明年 4 月",
+      "category": "精密自动化与半导体装备",
+      "source": "Genesem 公告（AWAKEPLUS 转载）",
+      "source_type": "公司披露转载",
+      "published_at": "2026-12-17T16:16:27+08:00",
+      "event_time": "合同期为 2026-12-16 至 2027-04-30",
+      "url": "https://www.awakeplus.co.kr/data/view/20261217900732",
+      "summary": "合同金额约 79.7 亿韩元，涉及半导体后道设备。公告确认了交易对手和期限，具体机型及每种设备的数量仍未核实。",
+      "keywords": [
+        "后道设备",
+        "封装",
+        "SK 海力士"
+      ],
+      "technical_value": "可将这笔订单计入封装后道设备需求；细分到切割、搬运或检测时，需要型号或工艺清单佐证。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "公司合同披露转载",
+      "window_note": "近7日补充"
+    },
+    {
+      "id": "20261220-02",
+      "title": "北京大学第三次招标采购全自动晶圆减薄机",
+      "category": "精密自动化与半导体装备",
+      "source": "北京大学采购公告（立达标讯转载）",
+      "source_type": "采购公告转载",
+      "published_at": "2026-12-15T17:45:00+08:00",
+      "event_time": "12 月 15 日公告，投标截止为 2027-01-06 09:40（北京时间）",
+      "url": "https://www.arrbid.com/biddetail/2026-0586D63CEA0649A3A85918C96AADA674.html",
+      "summary": "采购正文列明减薄机一套、预算 465 万元，用于教学科研，包含安装调试和培训。该项目仍处于招标阶段。",
+      "keywords": [
+        "晶圆减薄",
+        "设备验收",
+        "采购"
+      ],
+      "technical_value": "对减薄工序，可用同片多点厚度、片间重复性和薄片破损率分别评价均匀性、稳定性及搬运能力。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "采购公告，招标中",
+      "window_note": "近7日补充"
+    },
+    {
+      "id": "20261220-03",
+      "title": "GigaVis 披露半导体基板检测设备合同",
+      "category": "精密自动化与半导体装备",
+      "source": "The Herald Business",
+      "source_type": "媒体报道公司披露",
+      "published_at": "2026-12-14",
+      "event_time": "12 月 14 日公布合同，履约期至 2029-10-15",
+      "url": "https://biz.heraldcorp.com/article/10968500",
+      "summary": "据报道，GigaVis 与一家中国半导体基板制造商签订约 540.1 亿韩元的检测设备合同。公开报道未列出设备台数和检测分辨率。",
+      "keywords": [
+        "基板检测",
+        "半导体装备",
+        "订单"
+      ],
+      "technical_value": "多年合同可帮助跟踪基板检测需求；评估设备能力还需缺陷尺寸、漏检率和节拍，合同金额本身不能给出这些指标。",
+      "relevance_score": 4,
+      "confidence": "中高",
+      "status": "媒体报道公司公告",
+      "window_note": "近7日补充"
+    },
+    {
+      "id": "20261220-04",
+      "title": "Google 发布面向高频调用的 Gemini Helium",
+      "category": "AI 大模型与 Agent",
+      "source": "Google DeepMind",
+      "source_type": "企业技术博客",
+      "published_at": "2026-12-18",
+      "event_time": "12 月 18 日宣布通过 Gemini API 与 Google AI Studio 提供",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "summary": "Google 称，Helium 相比 Hydrogen 可少用超过 40% 的输出 token。该比例来自厂商测试，实际收益随任务变化。",
+      "keywords": [
+        "Gemini",
+        "推理成本",
+        "工作流"
+      ],
+      "technical_value": "评估设备日志归类或代码修复工作流时，可固定样例和通过标准，同时比较每个成功任务的总费用与耗时，把重试计入。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "官方已发布",
+      "window_note": "近7日补充"
+    },
+    {
+      "id": "20261220-05",
+      "title": "LUCID 发布 8K 线扫相机 Triton10，最高行频 55 kHz",
+      "category": "运动控制与机器视觉",
+      "source": "LUCID Vision Labs",
+      "source_type": "厂商公告",
+      "published_at": "2026-12-15",
+      "event_time": "12 月 15 日发布",
+      "url": "https://thinklucid.com/lucid-launches-compact-triton10-8k-line-scan-ip67-camera/",
+      "summary": "Triton10 将 8K 线扫、10GigE 和 GigE Vision 3.0 RDMA 整合到 IP67 机身，面向连续运动中的表面检测。",
+      "keywords": [
+        "线扫",
+        "机器视觉",
+        "运动同步"
+      ],
+      "technical_value": "沿运动方向的采样间距取决于线速度与实际行频之比。选型时应在目标速度下同步检查编码器触发、曝光余量和主机丢行。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "官方已发布",
+      "window_note": "近7日补充"
+    },
+    {
+      "id": "20261220-06",
+      "title": "Simcenter Amesim 2612 新增 Python API，可批量复用仿真参数",
+      "category": "工业软件与智能制造",
+      "source": "西门子数字化工业软件",
+      "source_type": "企业技术博客",
+      "published_at": "2026-12-18",
+      "event_time": "12 月 18 日官方说明版本已可用",
+      "url": "https://blogs.sw.siemens.com/simcenter/whats-new-in-simcenter-amesim-2612/",
+      "summary": "新版提供 ameopen Python API，允许从模型调用 Python 脚本，并支持复用或嵌入参数集。",
+      "keywords": [
+        "系统仿真",
+        "Python",
+        "回归测试"
+      ],
+      "technical_value": "设备回归测试可以固定模型版本，按负载或摩擦参数批量跑同一动作，自动对比跟随误差和整定时间。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "官方已发布",
+      "window_note": "近7日补充"
+    },
+    {
+      "id": "20261220-07",
+      "title": "北京人形公布五年生态扶持计划，覆盖本体、算力与场景验证",
+      "category": "科技界动态",
+      "source": "新浪科技（发布会报道）",
+      "source_type": "媒体现场报道",
+      "published_at": "2026-12-19T10:27:00+08:00",
+      "event_time": "12 月 19 日北京人形全球生态伙伴大会发布",
+      "url": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrww2153522.shtml",
+      "summary": "北京人形机器人创新中心提出未来五年投入 30 亿元生态资源，并招募马拉松联合战队。该数字是计划规模，实际投入仍需后续披露。",
+      "keywords": [
+        "人形机器人",
+        "研发协作",
+        "测试场景"
+      ],
+      "technical_value": "对运动控制团队，后续值得跟踪的是能否取得试验本体、赛事数据和统一测试条件，以便跨团队复现控制效果。",
+      "relevance_score": 3,
+      "confidence": "中高",
+      "status": "媒体报道，计划待落实",
+      "window_note": "近24小时"
+    },
+    {
+      "id": "20261220-08",
+      "title": "专题选读｜用亚像素靶标中心校准精密运动平台",
+      "category": "精密制造与装备论文",
+      "source": "中国机械工程",
+      "source_type": "同行评议论文",
+      "published_at": "2026-10-21",
+      "event_time": "期刊标注 2026-09-25 在线、2026-10-21 出版，未披露试验日期",
+      "url": "https://doi.org/10.3969/j.issn.1004-132X.2026.09.002",
+      "summary": "研究把视觉靶标中心的提取与平台定位校准连起来，在作者实验平台上，补偿后的最大定位误差从 15.601 μm 降至 0.783 μm。",
+      "keywords": [
+        "亚像素",
+        "定位误差",
+        "视觉标定"
+      ],
+      "technical_value": "在视觉工作台上用同一批原图比较不同算法库，分别记录像素中心重复性与未参与拟合点的位移误差，便于定位改善来自哪一步。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "专题选读",
+      "window_note": "专题选读",
+      "paper": {
+        "authors": [
+          "邓书朝",
+          "胡奥康",
+          "童宝宏",
+          "郑近德",
+          "王璐"
+        ],
+        "journal": "《中国机械工程》2026 年第 37 卷第 9 期，2092–2100 页",
+        "doi": "10.3969/j.issn.1004-132X.2026.09.002",
+        "core_technology": "先用形态特征选取候选边缘，再用梯度采样、高斯拟合与自适应 Zernike 矩求亚像素中心，联合标定图像坐标与平台位移的关系。",
+        "authors_view": "作者认为，把成像参数与靶标位置变化联合建模，可以改善微米级运动平台的定位校准。",
+        "evidence_limits": "作者报告边缘检测精度相对其传统方法基线提高 47.41%。0.783 μm 是其平台校准后的最大定位误差；跨相机、跨算法库或高速动态贴装的效果仍需单独验证。",
+        "engineering_implication": "在视觉工作台上用同一批原图比较不同算法库，分别记录像素中心重复性与未参与拟合点的位移误差，便于定位改善来自哪一步。"
+      }
+    },
+    {
+      "id": "20261220-09",
+      "title": "llama.cpp 预发布版 b13494 支持调整 WebGPU 量化算子的工作组大小",
+      "category": "GitHub 值得关注的开源项目",
+      "source": "ggml-org/llama.cpp",
+      "source_type": "GitHub 官方发布",
+      "published_at": "2026-12-19",
+      "event_time": "12 月 19 日发布预发布构建 b13494",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13494",
+      "summary": "此构建为 WebGPU 的 MMVQ 计算路径开放工作组大小调优。发布说明没有给出可通用的加速比例。",
+      "keywords": [
+        "WebGPU",
+        "量化推理",
+        "llama.cpp"
+      ],
+      "technical_value": "适合在 WebGPU 部署端用固定模型、提示词和上下文长度做对照测试。CUDA 后端的性能应另测。",
+      "relevance_score": 3,
+      "confidence": "高",
+      "status": "官方预发布",
+      "window_note": "12月19日发布"
+    }
+  ]
+}
