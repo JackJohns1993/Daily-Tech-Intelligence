@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-23",
+  "timezone": "Asia/Shanghai",
+  "total": 10,
+  "high_value_threshold": 4,
+  "high_value_count": 9,
+  "category_counts": {
+    "精密自动化与半导体装备": 3,
+    "AI 大模型与 Agent": 1,
+    "运动控制与机器视觉": 1,
+    "工业软件与智能制造": 1,
+    "科技界动态": 1,
+    "精密制造与装备论文": 1,
+    "国际贸易政策变化": 1,
+    "GitHub 值得关注的开源项目": 1
+  },
+  "items": [
+    {
+      "id": "20261223-01",
+      "title": "SK海力士两笔HBM4晶圆测试相关订单合计848.4亿韩元",
+      "category": "精密自动化与半导体装备",
+      "source": "VLSI Korea 据韩国DART公告整理",
+      "source_type": "媒体核对公告",
+      "published_at": "2026-12-22T15:52:00+08:00",
+      "event_time": "12月18日接单，12月21日披露",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800244",
+      "summary": "Digital Frontier订单为492亿韩元，包含HBM4晶圆测试机及其他测试设备；UniTest订单为356.4亿韩元。两笔合同的期限均至2027年6月。",
+      "keywords": [
+        "HBM4",
+        "晶圆测试"
+      ],
+      "technical_value": "两笔金额覆盖的设备范围不同，无法直接换算测试机台数。规划测试软件时，可按设备分别验证探针接触、测试程序版本和晶圆图追溯。",
+      "relevance_score": 5,
+      "confidence": "中高",
+      "status": "订单披露",
+      "details": {
+        "另一份公告": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900126",
+        "报道": "https://www.vlsi.kr/en/supply-chain-check-2026-12-22-en/"
+      }
+    },
+    {
+      "id": "20261223-02",
+      "title": "JT披露三星电子分选机订单",
+      "category": "精密自动化与半导体装备",
+      "source": "VLSI Korea 据韩国DART公告整理",
+      "source_type": "媒体核对公告",
+      "published_at": "2026-12-22T15:52:00+08:00",
+      "event_time": "合同期自2026年12月21日至2027年12月31日，12月22日披露",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900175",
+      "summary": "订单金额121.44亿韩元。报道列明交货后支付90%，验收后支付余款。",
+      "keywords": [
+        "分选机",
+        "后道设备"
+      ],
+      "technical_value": "设备联调可分别验收分选结果与实物料位的一致性、异常停机后的批次恢复和持续运行节拍。",
+      "relevance_score": 4,
+      "confidence": "中高",
+      "status": "订单披露",
+      "details": {
+        "报道": "https://www.vlsi.kr/en/supply-chain-check-2026-12-22-en/"
+      }
+    },
+    {
+      "id": "20261223-03",
+      "title": "北京大学三层晶圆键合系统以215万元定标",
+      "category": "精密自动化与半导体装备",
+      "source": "北京大学采购公告（立达标讯转载）",
+      "source_type": "采购公告转载",
+      "published_at": "2026-12-21T16:45:00+08:00",
+      "event_time": "12月21日公布结果，交付时间未披露",
+      "url": "https://www.arrbid.com/biddetail/2026-1367D2073B474A5B8E5A5EE9D87BC350.html",
+      "summary": "苏州美图半导体技术有限公司中标一套定制系统，项目编号CG1000120260644。",
+      "keywords": [
+        "先进封装",
+        "晶圆键合"
+      ],
+      "technical_value": "三层键合验收可分开测量第一、第二界面的对准残差，再测总叠层偏移，避免两次反向误差在总值中相互抵消。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "近七日补充"
+    },
+    {
+      "id": "20261223-04",
+      "title": "Kimi K3.2 Flash支持百万词元上下文与图像、视频输入",
+      "category": "AI 大模型与 Agent",
+      "source": "月之暗面",
+      "source_type": "厂商技术博客",
+      "published_at": "2026-12-22",
+      "event_time": "Kimi Code更新日志标注12月21日上线；12月22日发布介绍",
+      "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "summary": "模型先向Kimi自有产品推出，API及开放权重列为后续计划。厂商称复杂任务上K3.1 Pro仍有优势。",
+      "keywords": [
+        "Kimi",
+        "多模态",
+        "Agent"
+      ],
+      "technical_value": "可用同一段调试录像和日志测试跨模态时间定位，再比较短上下文与长上下文的召回率。内网部署评估需等权重实际发布。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "产品分批上线"
+    },
+    {
+      "id": "20261223-05",
+      "title": "深视智能发布SRI9022三维激光轮廓仪",
+      "category": "运动控制与机器视觉",
+      "source": "SinceVision（深视智能）",
+      "source_type": "厂商发布",
+      "published_at": "2026-12-22",
+      "event_time": "12月22日宣布面向国际市场开放订购",
+      "url": "https://www.sincevision.com/news/press-center/sincevision-launches-sri9000-series-sri9022-3d-laser-profiler",
+      "summary": "厂商标称Z向重复性0.1微米，X向每条轮廓6400个点、点间距2微米，扫描频率可在620至13000赫兹之间调整。",
+      "keywords": [
+        "激光轮廓仪",
+        "高度测量"
+      ],
+      "technical_value": "检测微小台阶时，先用标准台阶核对高度偏差，再用实际走带速度验证运动方向采样间距。Z向重复性不能代替整机高度准确度。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "厂商规格"
+    },
+    {
+      "id": "20261223-06",
+      "title": "西门子介绍在版图完成前提取寄生参数的仿真流程",
+      "category": "工业软件与智能制造",
+      "source": "Siemens EDA／Omar Elabd",
+      "source_type": "官方技术博客",
+      "published_at": "2026-12-21",
+      "event_time": "12月21日发表技术说明",
+      "url": "https://blogs.sw.siemens.com/calibre/2026/12/21/your-schematic-is-done-why-is-parasitic-extraction-still-waiting-on-layout/",
+      "summary": "工程师可把未完成的版图与原理图匹配，先生成可仿真的网表，提前开展时序和信号完整性分析，并随布线迭代跟踪收敛。",
+      "keywords": [
+        "EDA",
+        "寄生提取",
+        "仿真"
+      ],
+      "technical_value": "在回归平台同时保存网表版本、已匹配网络比例和关键路径结果，有助于区分布线完善引起的变化与真实设计退化。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "近七日补充"
+    },
+    {
+      "id": "20261223-07",
+      "title": "ASML维持2027年浸没式DUV产能提高30%的计划",
+      "category": "科技界动态",
+      "source": "ASML",
+      "source_type": "公司声明",
+      "published_at": "2026-12-22",
+      "event_time": "12月22日重申产能计划",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+      "summary": "ASML表示仍拟在2027年提高浸没式DUV设备产能，2028年进一步扩产仍在评估。",
+      "keywords": [
+        "DUV",
+        "光刻机",
+        "产能"
+      ],
+      "technical_value": "这项指标是制造能力。判断设备供给时，应与实际出货、安装调试及客户验收分别跟踪。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "公司计划"
+    },
+    {
+      "id": "20261223-08",
+      "title": "专题选读｜用实测刀具位姿迭代修正五轴机床各轴位移",
+      "category": "精密制造与装备论文",
+      "source": "Xiaoxiang Wang 等",
+      "source_type": "期刊论文",
+      "published_at": "2026-10",
+      "event_time": "2026年10月刊期，实验日期未披露",
+      "url": "https://doi.org/10.1016/j.precisioneng.2026.07.021",
+      "summary": "作者依据实际刀具位姿，在轴位移空间直接更新补偿量。S形试件两个直纹面的轮廓误差分别下降超过34%和32%。",
+      "keywords": [
+        "五轴机床",
+        "位姿误差",
+        "迭代补偿"
+      ],
+      "technical_value": "设备标定软件可把末端残差、各轴修正量、复测残差按次保存，并用未参与拟合的姿态检查补偿效果。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "专题选读",
+      "details": {
+        "作者": "Xiaoxiang Wang、Dan Zhang、San Li、Qiang Guan、Huijian Lu、Xishui Zhou、Jiajun Wang、Yuli Sun、Dunwen Zuo",
+        "期刊": "Precision Engineering",
+        "DOI": "10.1016/j.precisioneng.2026.07.021",
+        "核心技术与作者观点": "将补偿更新直接表达为执行轴位移，可减少求解实际逆运动学的复杂性，使修正量与控制轴执行量对应。",
+        "实验边界": "结果来自论文中的五轴机床和S形切削试件。贴装设备的转塔传动、吸嘴偏心及热漂移需要独立建模与验证。"
+      }
+    },
+    {
+      "id": "20261223-09",
+      "title": "美国公布S.6088两院通过的正式文本",
+      "category": "国际贸易政策变化",
+      "source": "美国政府出版局 GovInfo",
+      "source_type": "国会法案正式文本",
+      "published_at": "2026-12-22",
+      "event_time": "12月22日形成两院通过的正式文本（Enrolled Bill）",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+      "summary": "继前一期报道众议院表决后，现可核对两院通过的统一文本。法案涉及关键半导体制造设备出口管制的多边协调。",
+      "keywords": [
+        "美国",
+        "半导体装备",
+        "出口管制"
+      ],
+      "technical_value": "可锁定ENR版本供设备分类及售后团队逐条比对；具体设备的许可要求仍应查对应的有效规则。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "立法进展",
+      "details": {
+        "司法辖区": "美国",
+        "适用范围": "涉及关键半导体制造设备及受关注国家相关设施的审查与管制协调。",
+        "公布日期": "2026-12-22（ENR文本）",
+        "生效日期": "截至截稿未核实总统签署或生效日期。"
+      }
+    },
+    {
+      "id": "20261223-10",
+      "title": "llama.cpp预发布版b13633调整CUDA量化矩阵向量运算",
+      "category": "GitHub 值得关注的开源项目",
+      "source": "ggml-org/llama.cpp",
+      "source_type": "GitHub发行说明",
+      "published_at": "2026-12-23T02:51:00+08:00",
+      "event_time": "12月22日18:51 UTC发布",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13633",
+      "summary": "CUDA后端将共享同一输入（src1）的量化矩阵向量乘运算分组。发行说明未给出可通用于不同显卡的加速比例。",
+      "keywords": [
+        "CUDA",
+        "llama.cpp",
+        "量化推理"
+      ],
+      "technical_value": "在本地GPU上固定模型量化格式、上下文长度和并发数，用旧版与新版分别测量解码速度、显存占用并核对输出。",
+      "relevance_score": 3,
+      "confidence": "高",
+      "status": "预发布"
+    }
+  ]
+}
