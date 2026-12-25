@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-25",
+  "timezone": "Asia/Shanghai",
+  "total": 9,
+  "high_value_threshold": 4,
+  "high_value_count": 8,
+  "category_counts": {
+    "精密自动化与半导体装备": 3,
+    "AI 大模型与 Agent": 1,
+    "运动控制与机器视觉": 1,
+    "工业软件与智能制造": 1,
+    "科技界动态": 1,
+    "精密制造与装备论文": 1,
+    "GitHub 值得关注的开源项目": 1
+  },
+  "items": [
+    {
+      "id": "20261225-01",
+      "title": "广东省科学院半导体研究所公布面板级激光直写曝光机采购意向",
+      "category": "精密自动化与半导体装备",
+      "source": "广东省科学院半导体研究所（采购意向转载）",
+      "source_type": "采购意向转载",
+      "published_at": "2026-12-24",
+      "event_time": "12月24日公布初步采购安排",
+      "url": "https://www.ixbang.com/bid/detail/79BFA61B9B85625564B8C2A42F317648.html",
+      "summary": "拟采购1台无掩膜激光直写设备，用于310 × 310毫米面板及12英寸晶圆，兼容8英寸晶圆。面向扇出封装再布线层工艺，提出最小解析度不大于4微米、自动寻焦、涨缩补偿和基板偏移纠正等要求。",
+      "keywords": [
+        "先进封装",
+        "LDI",
+        "再布线层"
+      ],
+      "technical_value": "验收时可分别测线宽解析度、全板套刻偏差和边缘焦面偏差。用同一批面板比较涨缩补偿前后的误差分布，才能判断补偿是否有效。",
+      "relevance_score": 5,
+      "confidence": "中高",
+      "status": "采购意向"
+    },
+    {
+      "id": "20261225-02",
+      "title": "TESEC披露海外半导体厂测试分选设备大额订单",
+      "category": "精密自动化与半导体装备",
+      "source": "TESEC",
+      "source_type": "公司公告",
+      "published_at": "2026-12-24",
+      "event_time": "2026-12-23 接单",
+      "url": "https://www.tesec.co.jp/wp-content/uploads/2026/12/%E3%83%8F%E3%83%B3%E3%83%89%E3%83%A9%E3%81%AE%E5%A4%A7%E5%8F%A3%E5%8F%97%E6%B3%A8%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf",
+      "summary": "日本TESEC收到海外大型半导体制造商的handler订单，金额达到截至2026年3月财年销售额的10%以上。公司按保密约定未披露客户名称和具体金额。",
+      "keywords": [
+        "分选设备",
+        "handler",
+        "半导体测试"
+      ],
+      "technical_value": "这类设备负责将器件送入测试工位并分选。评估系统节拍时，可把上料、接触、测试等待和下料分别计时，以区分机械搬运与测试机等待。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已接单"
+    },
+    {
+      "id": "20261225-03",
+      "title": "麦斯克8英寸硅片项目公示脱胶插片一体机评标结果",
+      "category": "精密自动化与半导体装备",
+      "source": "必联网",
+      "source_type": "采购评标公示",
+      "published_at": "2026-12-24T13:16:00+08:00",
+      "event_time": "12月24日公示候选人排名",
+      "url": "https://www.ebnew.com/businessShow/711229966.html",
+      "summary": "郑州特色硅抛光片项目公布脱胶插片一体机的候选人排名。年产360万片是硅片项目的规划规模，设备交付和实际产能尚待披露。",
+      "keywords": [
+        "晶圆搬运",
+        "脱胶",
+        "插片"
+      ],
+      "technical_value": "把脱胶、取片、槽位确认和插片分别记录，可判断碎片或错槽发生在哪个动作。验收时宜同时检查残胶和晶片边缘损伤。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "评标公示"
+    },
+    {
+      "id": "20261225-04",
+      "title": "OpenAI通过Voyager计划向合作方限量开放GPT-Ada",
+      "category": "AI 大模型与 Agent",
+      "source": "OpenAI",
+      "source_type": "官方发布说明",
+      "published_at": "2026-12-21",
+      "event_time": "12月21日宣布合作计划",
+      "url": "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596",
+      "summary": "GPT-Ada是Voyager计划首个模型，面向获邀合作机构开展研发，其中包括计算内核优化。",
+      "keywords": [
+        "GPT-Ada",
+        "Voyager",
+        "模型访问"
+      ],
+      "technical_value": "对内核优化案例，应同时记录正确性、硬件型号和端到端耗时。该预览的访问范围有限，本地部署选型仍需核对可取得的模型与运行时。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "近七日补充"
+    },
+    {
+      "id": "20261225-05",
+      "title": "尼康双视野工业相机同时覆盖全局与局部放大成像",
+      "category": "运动控制与机器视觉",
+      "source": "Photonics Spectra",
+      "source_type": "行业媒体产品介绍",
+      "published_at": "2026-12-21",
+      "event_time": "12月21日刊登产品介绍，首次上市日期未披露",
+      "url": "https://www.photonics.com/Products/Dual-Vision-Machine-Vision-Camera/p15/pr72476",
+      "summary": "两枚810万像素彩色CMOS分别采集广角和放大画面，局部通道支持6倍光学放大，适用于先找工件、再检查细节的工位。",
+      "keywords": [
+        "双视野",
+        "工业相机",
+        "坐标变换"
+      ],
+      "technical_value": "视觉任务可用全局图定位，再把候选缺陷投影到放大图。验收时用独立靶点测两个视野之间的坐标变换残差，尤其检查边缘区域。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "近七日补充"
+    },
+    {
+      "id": "20261225-06",
+      "title": "Simcenter 3D Rotor Dynamics 2612更新轴承系数与模型复用流程",
+      "category": "工业软件与智能制造",
+      "source": "Siemens Digital Industries Software",
+      "source_type": "官方版本技术说明",
+      "published_at": "2026-12-21",
+      "event_time": "12月21日公布2612版功能说明",
+      "url": "https://blogs.sw.siemens.com/simcenter/simcenter-3d-rotor-dynamics-2612-towards-more-efficient-workflows-for-bearings-coefficients-and-reusable-superelements/",
+      "summary": "新版改进随工况变化的轴承建模，允许调整、复用已降阶的结构模型，并支持从循环对称扇区取得完整结构结果。",
+      "keywords": [
+        "转子动力学",
+        "仿真",
+        "轴承"
+      ],
+      "technical_value": "可在相同转速扫频条件下，比较固定轴承系数和随载荷变化的系数对共振峰的影响，再用实测振动谱选择模型。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "近七日补充"
+    },
+    {
+      "id": "20261225-07",
+      "title": "SK海力士拟于2027年向AI与半导体基金投入100亿美元",
+      "category": "科技界动态",
+      "source": "华尔街日报",
+      "source_type": "财经媒体援引公司说明",
+      "published_at": "2026-12-24T09:26:00+08:00",
+      "event_time": "12月24日披露计划，拟于2027年分季度出资",
+      "url": "https://www.wsj.com/tech/ai/sk-hynix-to-begin-next-year-with-10-billion-ai-bet-41ec24cd",
+      "summary": "据报道，SK海力士计划以现金分期向新基金出资，投资范围涵盖人工智能及半导体。具体组合和设备采购去向尚未披露。",
+      "keywords": [
+        "SK海力士",
+        "产业基金",
+        "半导体"
+      ],
+      "technical_value": "跟踪资金向设备需求的传导，可观察后续披露的投资对象、晶圆厂项目与采购公告；基金规模不能直接折算成设备订单。",
+      "relevance_score": 3,
+      "confidence": "中高",
+      "status": "媒体报道"
+    },
+    {
+      "id": "20261225-08",
+      "title": "用两个高度标定主轴跳动，再用第三个高度验证预测",
+      "category": "精密制造与装备论文",
+      "source": "Kamil Kubiak、Krzysztof Stępień",
+      "source_type": "期刊研究论文",
+      "published_at": "2026-12-22",
+      "event_time": "12月22日在线发表，编入2027年第17卷第1期",
+      "url": "https://www.mdpi.com/2076-3417/17/1/19",
+      "summary": "研究者在气浮转台的70和216毫米高度用六步法分离主轴误差，以线性插值预测中间高度的误差轮廓。在单独测量的135毫米高度，总圆度偏差RONt的绝对预测误差为0.010微米，均方根圆度偏差RONq为0.004微米。",
+      "keywords": [
+        "主轴跳动",
+        "圆度",
+        "误差分离"
+      ],
+      "technical_value": "标定软件可把测量高度与旋转角度一同保存，预留未参与拟合的高度检查预测误差。设备结构或负载改变后，应重新检验误差随高度变化的规律。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "近七日论文",
+      "details": {
+        "作者": "Kamil Kubiak、Krzysztof Stępień",
+        "期刊": "Applied Sciences，17(1)，文章19",
+        "核心技术": "在两个边界高度分别分离主轴与工件误差，再构建随角度和高度变化的圆柱误差图。",
+        "作者观点": "单一截面的补偿忽略主轴跳动随高度的变化。标定范围内的插值有望减少重复标定工作。",
+        "实验边界": "结果来自一台气浮转台及一个独立中间高度；论文指出相应差异尚未与仪器测量不确定度比较。所报数值是两个圆度指标的预测误差。"
+      }
+    },
+    {
+      "id": "20261225-09",
+      "title": "Qwen Code v0.31.1将MCP事件传入ACP会话",
+      "category": "GitHub 值得关注的开源项目",
+      "source": "QwenLM",
+      "source_type": "GitHub官方发行说明",
+      "published_at": "2026-12-24T16:30:00+08:00",
+      "event_time": "12月24日发布v0.31.1",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1",
+      "summary": "新版在Agent Client Protocol会话中传递Model Context Protocol事件，使使用ACP接入编码Agent的客户端可以接收这类事件。",
+      "keywords": [
+        "Qwen-Code",
+        "MCP",
+        "ACP"
+      ],
+      "technical_value": "在开发工具集成测试里，可分别记录服务端发出的事件及客户端收到的事件，检查重连后的缺失或重复。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已发布"
+    }
+  ]
+}
