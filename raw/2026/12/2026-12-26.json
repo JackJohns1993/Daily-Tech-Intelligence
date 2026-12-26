@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-26",
+  "timezone": "Asia/Shanghai",
+  "cutoff": "2026-12-26T08:00:00+08:00",
+  "highlights": [
+    "12 月 25 日的三份招标公告分别披露了晶圆氧化退火、12 英寸晶圆激光打标，以及 SEM 与 EDX 联合检测需求。",
+    "百炼调整部分嵌入和重排模型的新人额度，新账号验证 RAG 流程时需重新估算调用成本。",
+    "专题论文在三轴加工中心上将平均绝对定位误差降至 2.43 μm，最大残差仍有 8.67 μm。"
+  ],
+  "statistics": {
+    "total": 9,
+    "news": 8,
+    "papers": 1,
+    "high_value": 8,
+    "high_value_min_score": 4,
+    "by_category": {
+      "精密自动化与半导体装备": 3,
+      "AI 大模型与 Agent": 1,
+      "运动控制与机器视觉": 1,
+      "工业软件与智能制造": 1,
+      "科技界动态": 1,
+      "精密制造与装备论文": 1,
+      "GitHub 值得关注的开源项目": 1
+    }
+  },
+  "items": [
+    {
+      "id": "20261226-01",
+      "title": "重硼晶圆高温氧化退火炉启动国际招标",
+      "category": "精密自动化与半导体装备",
+      "source": "苏美达国际技术贸易有限公司（必联网刊载）",
+      "source_type": "招标公告",
+      "published_at": "2026-12-25T20:45:00+08:00",
+      "event_time": "2026-12-25",
+      "url": "https://www.ebnew.com/businessShow/711250623.html",
+      "summary": "采购要求覆盖氧化和退火两类工艺。前者在晶圆表面形成二氧化硅层，后者通过温度和气氛控制实现离子激活、损伤修复或应力释放。",
+      "keywords": [
+        "晶圆",
+        "氧化",
+        "退火"
+      ],
+      "technical_value": "审核炉控软件时，可分别验证氧化配方的气氛切换与退火配方的温度曲线，并保存每批实际工艺记录。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "招标中"
+    },
+    {
+      "id": "20261226-02",
+      "title": "两台激光打标机招标，要求在 12 英寸晶圆上刻写 SEMI 标识",
+      "category": "精密自动化与半导体装备",
+      "source": "中国远东国际招标有限公司（必联网刊载）",
+      "source_type": "招标公告",
+      "published_at": "2026-12-25T14:35:00+08:00",
+      "event_time": "2026-12-25",
+      "url": "https://www.ebnew.com/businessShow/711244897.html",
+      "summary": "公告明确采购两台设备，以脉冲激光在晶圆表面刻写符合 SEMI 标准的标识及条码。",
+      "keywords": [
+        "激光打标",
+        "晶圆追溯",
+        "SEMI"
+      ],
+      "technical_value": "验收时可将刻写后的读码结果与晶圆身份、工单逐片核对，同时记录无法识读和误读两类失败。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "招标中"
+    },
+    {
+      "id": "20261226-03",
+      "title": "厦门安捷利美维采购扫描电镜与能谱仪",
+      "category": "精密自动化与半导体装备",
+      "source": "上海机电设备招标有限公司（必联网刊载）",
+      "source_type": "招标公告",
+      "published_at": "2026-12-25T12:27:00+08:00",
+      "event_time": "2026-12-25",
+      "url": "https://www.ebnew.com/businessShow/711243669.html",
+      "summary": "项目同时面向工艺研发和量产检测，采购对象包括扫描电子显微镜（SEM）与能量色散 X 射线能谱仪（EDX）。",
+      "keywords": [
+        "SEM",
+        "EDX",
+        "缺陷分析"
+      ],
+      "technical_value": "对失效分析软件，可将缺陷位置、电镜图像和对应能谱绑定在同一记录中，便于复核同一位置的形貌与元素组成。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "招标中"
+    },
+    {
+      "id": "20261226-04",
+      "title": "百炼调整部分模型的新人免费额度，涉及向量检索与重排",
+      "category": "AI 大模型与 Agent",
+      "source": "阿里云百炼",
+      "source_type": "官方文档",
+      "published_at": "2026-12-23",
+      "event_time": "2026-12-23",
+      "url": "https://help.aliyun.com/zh/model-studio/removed-free-quotas",
+      "summary": "12 月 23 日批次包括 text-embedding-v4、qwen3-rerank 等模型。新开通用户不再获得相应额度，已发额度可用至耗尽或到期。",
+      "keywords": [
+        "RAG",
+        "重排",
+        "部署成本"
+      ],
+      "technical_value": "新建 RAG 测试账号时，嵌入与重排应分别核算费用，避免把旧账号的试用成本当作新部署预算。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "官方已公布"
+    },
+    {
+      "id": "20261226-05",
+      "title": "Vadzo 公布全局快门相机四组曝光控制验证",
+      "category": "运动控制与机器视觉",
+      "source": "Vadzo Imaging（Newswire 发布）",
+      "source_type": "厂商新闻稿",
+      "published_at": "2026-12-22",
+      "event_time": null,
+      "url": "https://www.newswire.com/newsroom/en/electronics-and-engineering/vadzo-imaging-validates-falcon-900mgh-quad-shutter-control-camera-for-high-sp-1563496",
+      "summary": "厂商评估了 Falcon-900MGH 黑白全局快门相机的多组曝光控制。高速运动件同时含高反光与暗表面时，各组曝光的时间差会影响特征对齐。",
+      "keywords": [
+        "多曝光",
+        "全局快门",
+        "高速检测"
+      ],
+      "technical_value": "测试应让工件以目标线速通过，量出各曝光组的像素位移及重复性，再决定能否直接融合图像。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "厂商验证"
+    },
+    {
+      "id": "20261226-06",
+      "title": "Simcenter 3D Thermal Multiphysics 2612 更新热仿真求解",
+      "category": "工业软件与智能制造",
+      "source": "Siemens Digital Industries Software",
+      "source_type": "官方技术博客",
+      "published_at": "2026-12-21",
+      "event_time": null,
+      "url": "https://blogs.sw.siemens.com/simcenter/whats-new-in-simcenter-3d-thermal-multiphysics-2612-shortening-the-loop-from-model-to-margin/",
+      "summary": "西门子介绍了共享内存并行热求解和动态联合仿真交换间隔，面向包含细网格、辐射换热或多物理场耦合的模型。",
+      "keywords": [
+        "热仿真",
+        "联合仿真",
+        "回归测试"
+      ],
+      "technical_value": "设备热漂移仿真可选用同一升温循环，对比新旧设置的计算时间、峰值温度和与实测的偏差，再调整回归测试规模。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "版本技术说明"
+    },
+    {
+      "id": "20261226-07",
+      "title": "瑞萨与 ATOM 签署人形机器人合作备忘录",
+      "category": "科技界动态",
+      "source": "瑞萨电子",
+      "source_type": "官方新闻稿",
+      "published_at": "2026-12-24",
+      "event_time": null,
+      "url": "https://www.renesas.com/ja/about/newsroom/atom-renesas-collaboration",
+      "summary": "双方将研究人形机器人用半导体及实机搭载，也将评估在瑞萨半导体制造现场应用机器人的可行性。具体签署日未单列。",
+      "keywords": [
+        "人形机器人",
+        "制造现场",
+        "半导体"
+      ],
+      "technical_value": "后续可关注能否披露实机的实时控制延迟、功耗，以及制造现场首个验证工序。当前进展为签署备忘录。",
+      "relevance_score": 3,
+      "confidence": "高",
+      "status": "签署备忘录"
+    },
+    {
+      "id": "20261226-08",
+      "title": "专题选读｜数控机床误差补偿后，平均误差与最差点相差多少？",
+      "category": "精密制造与装备论文",
+      "source": "Limin Song、Guijun Gao，《Array》",
+      "source_type": "期刊论文",
+      "published_at": "2026-07-09",
+      "event_time": "2026-07-09",
+      "url": "https://doi.org/10.1016/j.array.2026.101074",
+      "summary": "作者在三轴立式加工中心上验证 MEPINO，用温度传感器之间的空间关系和随时间变化的信号估计定位误差场。",
+      "keywords": [
+        "数控机床",
+        "热误差",
+        "神经算子"
+      ],
+      "technical_value": "验收补偿算法时，应同时检查平均误差、最差位置和不同热状态下的残差分布。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "专题选读",
+      "paper": {
+        "题名": "Deep learning-based error compensation for high-precision CNC machining",
+        "作者": "Limin Song、Guijun Gao",
+        "期刊": "Array",
+        "在线发表": "2026-07-09",
+        "DOI": "10.1016/j.array.2026.101074",
+        "核心技术": "先分解不同时间尺度的误差，以传感器图描述空间关联，再用 Mamba 编码时间序列、用傅里叶神经算子重建误差场。",
+        "作者观点": "作者认为，将误差场的空间结构和物理关系纳入模型有助于补偿精度，但局部极值仍需改进。",
+        "实验证据与边界": "三轴立式加工中心实测，补偿后平均绝对定位误差为 2.43 μm，最大残差为 8.67 μm。若验收要求每个位置均满足 ±5 μm，平均值不足以证明达标。",
+        "工程启发": "验收补偿算法时，应同时检查平均误差、最差位置和不同热状态下的残差分布。"
+      }
+    },
+    {
+      "id": "20261226-09",
+      "title": "llama.cpp b13712 调整 OpenCL 最大池化实现",
+      "category": "GitHub 值得关注的开源项目",
+      "source": "ggml-org/llama.cpp",
+      "source_type": "GitHub 发布记录",
+      "published_at": "2026-12-26T00:03:00+08:00",
+      "event_time": "2026-12-26T00:03:00+08:00",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13712",
+      "summary": "该构建在宽度为 128 的最大池化操作中使用 OpenCL 子组。发布记录给出了对应变更 #35794。",
+      "keywords": [
+        "OpenCL",
+        "边缘推理",
+        "算子"
+      ],
+      "technical_value": "采用 OpenCL 后端的设备可针对该算子复测输出一致性和耗时。发布记录未提供整模型加速数据。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "预发布构建"
+    }
+  ]
+}
