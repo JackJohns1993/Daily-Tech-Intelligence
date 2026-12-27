@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-28",
+  "timezone": "Asia/Shanghai",
+  "highlights": [
+    "京仪装备拟投资约 11.55 亿元建设半导体温控设备和真空泵产线，土地与审批手续仍待落实。",
+    "德明利披露已与宏祺芯签订增资认购及战略合作协议，双方合作涉及存储主控和晶圆制造。",
+    "抛光实验中的超声辅助降低了瞬态力峰值，但最终粗糙度没有改善。对设备验收，两个指标值得分开看。"
+  ],
+  "statistics": {
+    "total": 9,
+    "news": 8,
+    "papers": 1,
+    "high_value": 8,
+    "high_value_min_score": 4,
+    "by_category": {
+      "精密自动化与半导体装备": 3,
+      "AI 大模型与 Agent": 1,
+      "运动控制与机器视觉": 1,
+      "工业软件与智能制造": 1,
+      "科技界动态": 1,
+      "精密制造与装备论文": 1,
+      "GitHub 值得关注的开源项目": 1
+    }
+  },
+  "items": [
+    {
+      "id": "20261228-01",
+      "title": "京仪装备拟投约 11.55 亿元，布局半导体温控设备及真空泵产线",
+      "category": "精密自动化与半导体装备",
+      "source": "京仪装备",
+      "source_type": "上市公司公告",
+      "published_at": "2026-12-26",
+      "event_time": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225747535.PDF",
+      "summary": "董事会已审议通过北京经开区产业化项目，预计整体建设周期为四年，涵盖取得土地、工程建设、设备安装及调试。取得用地及相关审批仍是前置条件。",
+      "keywords": [
+        "温控",
+        "真空泵",
+        "产业化"
+      ],
+      "technical_value": "跟踪国产温控及真空配套能力，可把产线建成、样机验证和客户导入分别记录，本次披露支持的是投资计划。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "投资计划获董事会通过"
+    },
+    {
+      "id": "20261228-02",
+      "title": "山东有研艾斯为 12 英寸硅片项目招标四套线切片机",
+      "category": "精密自动化与半导体装备",
+      "source": "亚太建设科技信息研究院（必联网刊载）",
+      "source_type": "招标公告",
+      "published_at": "2026-12-25",
+      "event_time": "2026-12-25",
+      "url": "https://www.ebnew.com/businessShow/711251334.html",
+      "summary": "设备使用线网与砂浆液对 12 英寸晶棒作多片精密切割。此次公告对应三期线切片环节，与此前公布的双面抛光设备分属不同标段。",
+      "keywords": [
+        "线切片",
+        "硅片",
+        "机间一致性"
+      ],
+      "technical_value": "四台机可使用相同抽样方案，按机台、棒号和片序关联切割参数与实测厚度，区分机间偏差和同一棒内的波动。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "招标中"
+    },
+    {
+      "id": "20261228-03",
+      "title": "6 英寸硅抛光片扩产项目重新招标表面颗粒检测仪",
+      "category": "精密自动化与半导体装备",
+      "source": "山东有研半导体材料、亚太建设科技信息研究院（必联网刊载）",
+      "source_type": "招标公告",
+      "published_at": "2026-12-25T22:07:00+08:00",
+      "event_time": "2026-12-25",
+      "url": "https://www.ebnew.com/businessShow/711251179.html",
+      "summary": "采购清单列出一台硅片表面颗粒检测仪，计划于 2027 年 1 月 15 日开标。公告的简要规格未列出可检粒径。",
+      "keywords": [
+        "表面颗粒",
+        "硅片检测",
+        "量测重复性"
+      ],
+      "technical_value": "评估时可用已知粒径的标准片，分别记录检出率、误报和重复扫描的位置偏移；只比较颗粒总数会掩盖漏检与误报的抵消。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "重新招标"
+    },
+    {
+      "id": "20261228-04",
+      "title": "范式智能开放 Phai-E1 端侧机器人规划模型权重",
+      "category": "AI 大模型与 Agent",
+      "source": "Phai 官方模型网站；新浪科技报道发布进展",
+      "source_type": "厂商模型说明及媒体报道",
+      "published_at": "2026-12-25",
+      "event_time": null,
+      "url": "https://phai.phanthy.com/",
+      "summary": "12 月 25 日的报道确认团队已发布 Phai-E1。模型在 PhanthyMotus 框架中承担任务分解与规划，可在无外网条件下运行。具体首发时刻未披露。",
+      "keywords": [
+        "端侧模型",
+        "机器人规划",
+        "离线部署"
+      ],
+      "technical_value": "验证端侧规划时，可给定一组固定设备动作，在断网条件下测量规划耗时、不可执行动作比例和前置条件遗漏率。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "权重已公布；日期取自媒体报道",
+      "additional_source": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfkfzc6971302.shtml"
+    },
+    {
+      "id": "20261228-05",
+      "title": "Vadzo 公布 4K 定焦相机逐台调焦的验证要点",
+      "category": "运动控制与机器视觉",
+      "source": "Vadzo Imaging（ACCESS Newswire 发布）",
+      "source_type": "厂商新闻稿",
+      "published_at": "2026-12-24",
+      "event_time": null,
+      "url": "https://www.accessnewswire.com/newsroom/en/electronics-and-engineering/vadzo-imaging-validates-fixed-focus-performance-on-falcon-1335crs-onsem-1564805",
+      "summary": "Falcon-1335CRS 采用 AR1335 传感器。厂商说明定焦组件装配时的镜头位置、倾斜、工作温度和图像处理都会影响最终清晰度。",
+      "keywords": [
+        "定焦",
+        "装调",
+        "机器视觉"
+      ],
+      "technical_value": "视觉工位可固定曝光和锐化设置，分别留存中心及四角靶标图，再在热稳态复测，避免用中心清晰度代替整幅一致性。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "厂商验证"
+    },
+    {
+      "id": "20261228-06",
+      "title": "西门子与埃森哲讨论制造现场部署工业 AI 的数据前提",
+      "category": "工业软件与智能制造",
+      "source": "西门子 Tecnomatix",
+      "source_type": "官方技术博客",
+      "published_at": "2026-12-22",
+      "event_time": null,
+      "url": "https://blogs.sw.siemens.com/tecnomatix/industrial-ai-and-the-future-of-manufacturing-operations-siemens-and-accenture-whitepaper-video/",
+      "summary": "西门子发布访谈解读，强调连接工程、生产和设备生命周期数据，使现场能够判断模型输入是否准确、及时且可追溯。文章介绍方法与观点，未给出单条产线的实测收益。",
+      "keywords": [
+        "工业AI",
+        "数据治理",
+        "追溯"
+      ],
+      "technical_value": "可用一条历史报警验证数据质量：按当时的软件版本、配方版本和采样时间重建模型输入，再检查是否能复现原判断。",
+      "relevance_score": 3,
+      "confidence": "高",
+      "status": "白皮书与访谈解读"
+    },
+    {
+      "id": "20261228-07",
+      "title": "德明利披露已与宏祺芯签订增资认购及战略合作协议",
+      "category": "科技界动态",
+      "source": "巨潮资讯；第一财经晚间公告汇总（东方财富转载）",
+      "source_type": "公司公告索引及媒体报道",
+      "published_at": "2026-12-27T18:19:00+08:00",
+      "event_time": null,
+      "url": "https://finance.eastmoney.com/a/202612273965249663.html",
+      "summary": "12 月 27 日晚间报道披露协议签订进展。合作方向是将德明利的存储主控与宏祺芯的存储晶圆制造衔接，推动新型存储器产业化。发布时间为报道时刻，协议签署日未单列。",
+      "keywords": [
+        "存储主控",
+        "晶圆制造",
+        "战略合作"
+      ],
+      "technical_value": "可把签约、样片验证及量产交付作为三个独立里程碑跟踪，依据后续披露判断产品成熟度。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "已披露签约",
+      "additional_source": "https://www.cninfo.com.cn/new/commonUrl/pageOfSearch?code=001309&endDate=2026-12-28&name=%E5%BE%B7%E6%98%8E%E5%88%A9&orgId=nssc1000644&startDate=2026-12-28&url=disclosure%2Flist%2Fsearch"
+    },
+    {
+      "id": "20261228-08",
+      "title": "专题选读｜将抛光力信号映射回轨迹，找出颤振发生的位置",
+      "category": "精密制造与装备论文",
+      "source": "Journal of Robotics and Mechatronics",
+      "source_type": "期刊论文",
+      "published_at": "2026-12-20",
+      "event_time": "2026-12-20",
+      "url": "https://doi.org/10.20965/jrm.2026.p1643",
+      "summary": "研究在五关节闭链机器人上用音圈电机施加抛光力，比较有无 Z 向超声振动时的力信号，并将颤振事件对应到工具轨迹。",
+      "keywords": [
+        "颤振",
+        "力控",
+        "轨迹定位"
+      ],
+      "technical_value": "装备调试时可同步采集轴位置和力信号，按轨迹位置比较异常峰值，再单独检查成品粗糙度。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "专题选读",
+      "paper": {
+        "题名": "Ultrasonic Vibration-Assisted Chatter Suppression in Fixed Fine Abrasive Robotic Polishing with a Five-Joint Closed-Link Robot",
+        "作者": "Yuan Tong、Masao Nakagawa、Toshiki Hirogaki",
+        "期刊": "Journal of Robotics and Mechatronics，38(6)，1643–1652",
+        "发表日期": "2026-12-20",
+        "DOI": "10.20965/jrm.2026.p1643",
+        "核心技术": "用压电传感器采集抛光力，通过短时傅里叶变换追踪约 2150 Hz 的颤振成分，并与利萨如抛光轨迹配准。",
+        "作者观点": "超声辅助减弱黏滑，使抛光过程中的瞬态受力更稳定。",
+        "实验证据与边界": "在载玻片和 #8000 金刚石磨料的试验中，60 分钟抛光过程的峰值力下降；独立低速滑动试验测得静、动摩擦力之差减少 63.8%。最终表面粗糙度未优于对照组。"
+      }
+    },
+    {
+      "id": "20261228-09",
+      "title": "llama.cpp b13734 修正旧版 CUDA 编译器忽略循环展开指令的问题",
+      "category": "GitHub 值得关注的开源项目",
+      "source": "ggml-org/llama.cpp",
+      "source_type": "GitHub 发布记录",
+      "published_at": "2026-12-28T01:43:00+08:00",
+      "event_time": "2026-12-28T01:43:00+08:00",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13734",
+      "summary": "维护者在 ggml-cuda 中调整了代码，绕开 nvcc 12.6 及更早版本在特定条件分支后忽略循环展开指令的问题。发布说明指出 CUDA 12.8 已修复该编译器行为。",
+      "keywords": [
+        "CUDA",
+        "本地推理",
+        "回归测试"
+      ],
+      "technical_value": "内网自编译推理服务可先核对构建日志中的 nvcc 版本，再对同一模型、上下文长度和批量大小复测吞吐。显卡驱动显示的 CUDA 版本不能代替编译记录。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "预发布构建"
+    }
+  ]
+}
