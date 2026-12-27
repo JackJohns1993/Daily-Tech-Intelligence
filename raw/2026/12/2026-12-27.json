@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-27",
+  "timezone": "Asia/Shanghai",
+  "cutoff": "2026-12-27T08:00:00+08:00",
+  "highlights": [
+    "山东有研艾斯将双面抛光与自动上下料一起采购，验收同时涉及硅片表面几何和搬运过程。",
+    "百灵新模型每词元激活 25B 参数，但完整权重有 560B，评估内网部署时应按后者计算权重容量。",
+    "本期论文发现，大范围角度测量中的线缆牵拉足以改变重复性。分度误差试验应先量出测量装置自身的波动。"
+  ],
+  "statistics": {
+    "total": 9,
+    "news": 8,
+    "papers": 1,
+    "high_value": 8,
+    "high_value_min_score": 4,
+    "by_category": {
+      "精密自动化与半导体装备": 3,
+      "AI 大模型与 Agent": 1,
+      "运动控制与机器视觉": 1,
+      "工业软件与智能制造": 1,
+      "科技界动态": 1,
+      "精密制造与装备论文": 1,
+      "GitHub 值得关注的开源项目": 1
+    }
+  },
+  "items": [
+    {
+      "id": "20261227-01",
+      "title": "12 英寸硅片双面抛光机连同自动上下料设备招标",
+      "category": "精密自动化与半导体装备",
+      "source": "亚太建设科技信息研究院（必联网刊载）",
+      "source_type": "招标公告",
+      "published_at": "2026-12-25T22:24:00+08:00",
+      "event_time": "2026-12-25",
+      "url": "https://www.ebnew.com/businessShow/711251330.html",
+      "summary": "山东有研艾斯项目各采购一套双面抛光机和自动上下料设备。工艺目标包括去除磨削损伤层，并控制硅片的全局和局部平整度。",
+      "keywords": [
+        "硅片",
+        "双面抛光",
+        "自动上下料"
+      ],
+      "technical_value": "联合验收可把每片的上下料位置、加工批次与平整度图关联，检查局部异常是否集中在同一搬运位置。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "招标公告"
+    },
+    {
+      "id": "20261227-02",
+      "title": "上海芯源创新中心重启半加成布线电镀系统招标",
+      "category": "精密自动化与半导体装备",
+      "source": "上海国际招标有限公司（必联网刊载）",
+      "source_type": "招标公告",
+      "published_at": "2026-12-25T13:31:00+08:00",
+      "event_time": "2026-12-25",
+      "url": "https://www.ebnew.com/businessShow/711244246.html",
+      "summary": "项目采购一套电镀系统。掩膜开口处的种子层须加厚到 15–20 μm，再由下道闪蚀工序形成线路。",
+      "keywords": [
+        "先进封装",
+        "电镀",
+        "布线"
+      ],
+      "technical_value": "可把电镀后的实测厚度与闪蚀后的线宽分开记录，方便追查最终线宽偏差出在哪道工序。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "重新招标"
+    },
+    {
+      "id": "20261227-03",
+      "title": "江苏项目采购两台二氧化硅薄膜生长设备",
+      "category": "精密自动化与半导体装备",
+      "source": "中国远东国际招标有限公司（必联网刊载）",
+      "source_type": "招标公告",
+      "published_at": "2026-12-25T14:37:00+08:00",
+      "event_time": "2026-12-25",
+      "url": "https://www.ebnew.com/businessShow/711244899.html",
+      "summary": "公告列出两台常压化学气相沉积（APCVD）设备，用于生长二氧化硅薄膜，项目编号为 0722-264FE6018ZB5。",
+      "keywords": [
+        "APCVD",
+        "薄膜",
+        "设备一致性"
+      ],
+      "technical_value": "两台设备的同配方一致性可单独验收，例如使用同一套抽样位置分别比较片内膜厚分布和机台间偏差。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "招标公告"
+    },
+    {
+      "id": "20261227-04",
+      "title": "蚂蚁百灵发布 Ling-3.3-flash，支持百万词元图文视频上下文",
+      "category": "AI 大模型与 Agent",
+      "source": "inclusionAI 模型卡；IT之家报道公布时间",
+      "source_type": "模型卡及媒体报道",
+      "published_at": "2026-12-26T15:11:34+08:00",
+      "event_time": "2026-12-26",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "summary": "据 IT之家报道，百灵于 26 日宣布发布。官方模型卡列出总参数 560B、每词元激活 25B，支持文字、图像和视频输入。所列发布时间为媒体发稿时刻。",
+      "keywords": [
+        "多模态",
+        "MoE",
+        "离线部署"
+      ],
+      "technical_value": "估算离线部署容量时要计入全部专家权重。以理想 4 位权重粗算约 280 GB，双 46 GB 显卡全显存加载仍有明显缺口，长上下文还需另算缓存。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "官方模型卡可查",
+      "additional_source": "https://www.ithome.com/1/047/889.htm"
+    },
+    {
+      "id": "20261227-05",
+      "title": "Vadzo 验证 Falcon-544MRH 在近红外光下的自动对焦",
+      "category": "运动控制与机器视觉",
+      "source": "Vadzo Imaging（ACCESS Newswire 发布）",
+      "source_type": "厂商新闻稿",
+      "published_at": "2026-12-23",
+      "event_time": null,
+      "url": "https://www.accessnewswire.com/newsroom/en/electronics-and-engineering/vadzo-imaging-validates-nir-autofocus-on-falcon-544mrh-5mp-vcm-autofocu-1564043",
+      "summary": "这款 500 万像素单色相机用音圈电机沿光轴移动镜头，可在切换至近红外光源后通过软件重新对焦。厂商说明效果受波长、光强、对比度和工作距离影响。",
+      "keywords": [
+        "近红外",
+        "自动对焦",
+        "机器视觉"
+      ],
+      "technical_value": "视觉工位可以用同一靶标分别记录可见光、近红外光下的最佳焦位与重复性，再验证焦位变化是否影响像素到工件坐标的转换。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "厂商验证"
+    },
+    {
+      "id": "20261227-06",
+      "title": "Simcenter Simlab 2612 提供 MCP 接口并加强网格控制",
+      "category": "工业软件与智能制造",
+      "source": "Siemens Digital Industries Software",
+      "source_type": "官方技术博客",
+      "published_at": "2026-12-20",
+      "event_time": null,
+      "url": "https://blogs.sw.siemens.com/simcenter/simcenter-simlab-2612/",
+      "summary": "西门子介绍了与 NX 更紧密的集成、辅助几何形状搜索、更细的网格控制，以及供 AI Agent 访问 Simlab 的 MCP 服务。",
+      "keywords": [
+        "仿真",
+        "网格",
+        "MCP"
+      ],
+      "technical_value": "可先用固定 CAD 样件比较手工流程和自动流程选中的几何面、网格规模与求解结果，再决定哪些前处理步骤可交给 Agent。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "版本技术说明"
+    },
+    {
+      "id": "20261227-07",
+      "title": "珂玛科技披露拟收购沈阳晶润 66.69% 股权",
+      "category": "科技界动态",
+      "source": "上海证券报·中国证券网（东方财富转载）",
+      "source_type": "媒体报道上市公司公告",
+      "published_at": "2026-12-24",
+      "event_time": "2026-12-24",
+      "url": "https://finance.eastmoney.com/a/202612243963676097.html",
+      "summary": "据公告报道，交易标的为 12 英寸半导体制造设备提供高纯石英零部件，涉及立式炉和外延设备。公司披露的是收购方案。",
+      "keywords": [
+        "石英零部件",
+        "设备供应链",
+        "拟收购"
+      ],
+      "technical_value": "对热处理设备供应链，可跟踪交易进度及后续客户认证披露，分别判断股权变化和零部件实际导入进展。",
+      "relevance_score": 4,
+      "confidence": "中高",
+      "status": "媒体报道，交易尚属拟议"
+    },
+    {
+      "id": "20261227-08",
+      "title": "圆周扫描测分度角：线缆拉力能给测量引入多大误差？",
+      "category": "精密制造与装备论文",
+      "source": "Journal of Robotics and Mechatronics",
+      "source_type": "期刊论文",
+      "published_at": "2026-12-20",
+      "event_time": "2026-12-20",
+      "url": "https://doi.org/10.20965/jrm.2026.p1508",
+      "summary": "作者让激光位移传感器沿圆周扫描斜面，利用距离信号的正弦相位变化估算转角，并在倾斜回转台实验装置上检验重复性。",
+      "keywords": [
+        "分度误差",
+        "相位",
+        "测量重复性"
+      ],
+      "technical_value": "为分度轴设计验证试验时，可固定指令角和运动方向，仅改变线缆布置，观察误差随角度的分布是否也随之变化。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "期刊已发表",
+      "paper": {
+        "题名": "Rotary Angle Detection Using Circular Scan Method (CircS): Principle and Experimental Validation",
+        "作者": "Kazuteru Tobita、Naoyuki Takahashi、Tsukasa Watanabe",
+        "期刊": "Journal of Robotics and Mechatronics，38(6)，1508–1519",
+        "发表日期": "2026-12-20",
+        "DOI": "10.20965/jrm.2026.p1508",
+        "核心技术": "测量斜面转动前后两次扫描的相位差。距离信号的绝对零点无需直接作为转角读数。",
+        "作者观点": "传感器安装角误差和线缆张力都会影响测量。作者对安装角误差的仿真趋势与实验相近。",
+        "证据与边界": "在 ±200 角秒的小角位移范围内，标准差为 4 角秒。大范围扫描时，个别位置标准差超过 100 角秒；减弱线缆牵拉后降至约 10 角秒。这些数值描述试验装置的离散程度，不能直接当作贴装头的绝对精度。"
+      }
+    },
+    {
+      "id": "20261227-09",
+      "title": "llama.cpp b13722 跳过 Granite 模型中倍率为 1 的缩放运算",
+      "category": "GitHub 值得关注的开源项目",
+      "source": "ggml-org/llama.cpp",
+      "source_type": "GitHub 发布记录",
+      "published_at": "2026-12-27T01:25:00+08:00",
+      "event_time": "2026-12-27T01:25:00+08:00",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13722",
+      "summary": "预发布构建合入 #35790，在部分 Granite 模型路径中跳过倍率为 1 的残差或嵌入缩放。",
+      "keywords": [
+        "本地推理",
+        "Granite",
+        "回归验证"
+      ],
+      "technical_value": "运行对应模型时，可在相同量化权重和输入下复测输出与延迟。此变更没有给出其他模型的性能收益。",
+      "relevance_score": 3,
+      "confidence": "高",
+      "status": "预发布构建"
+    }
+  ]
+}
