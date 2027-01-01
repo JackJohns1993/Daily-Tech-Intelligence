@@ -1,0 +1,195 @@
+{
+  "date": "2027-01-01",
+  "timezone": "Asia/Shanghai",
+  "total": 8,
+  "high_value_threshold": 4,
+  "high_value_count": 7,
+  "category_counts": {
+    "精密自动化与半导体装备": 3,
+    "AI 大模型与 Agent": 1,
+    "运动控制与机器视觉": 1,
+    "工业软件与智能制造": 1,
+    "科技界动态": 1,
+    "精密制造与装备论文": 1
+  },
+  "highlights": [
+    "SK 海力士披露 DUV 光刻机引进计划，交付安排延续至 2028 年。",
+    "智程的申报材料给出高翘曲晶圆清洗边界，并披露先进封装电镀设备的客户验证进展。",
+    "六自由度计量论文用两类光学传感器捕捉振动台共振时的跨轴运动，为工件台扫频验收提供参考。"
+  ],
+  "items": [
+    {
+      "id": "20270101-1",
+      "title": "SK 海力士披露至 2028 年的 ASML 深紫外光刻机引进计划",
+      "category": "精密自动化与半导体装备",
+      "source": "路透社引述 SK 海力士声明",
+      "source_type": "媒体引述企业声明",
+      "published_at": "2026-12-30",
+      "event_time": "2026-12-30 披露，计划延续至 2028 年",
+      "url": "https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-acquire-duv-scanners-asml-69-billion-2026-12-30/",
+      "summary": "协议金额为 65.3 亿欧元，设备交付时付款。披露未细分机型、数量或对应产线。",
+      "keywords": [
+        "DUV",
+        "光刻",
+        "存储扩产"
+      ],
+      "technical_value": "跟踪存储厂扩产时，应把协议金额、设备交付和产线形成可用光刻产能分开记录。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "公司声明经媒体转述"
+    },
+    {
+      "id": "20270101-2",
+      "title": "智程披露先进封装电镀验证与高翘曲晶圆清洗能力",
+      "category": "精密自动化与半导体装备",
+      "source": "上海证券交易所披露的智程半导体上市保荐书",
+      "source_type": "交易所申报文件",
+      "published_at": "2026-12-30",
+      "event_time": "2026-12-30 披露；客户验证日期未公开",
+      "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202612/010110_20261230_JHKZ.pdf#page=5",
+      "summary": "保荐书称，水平式电镀设备已向头部厂商批量出货，客户验证涉及性能参数和综合良率；用于超薄晶圆的单片背面清洗设备可兼容最大 ±20 mm 翘曲。",
+      "keywords": [
+        "先进封装",
+        "电镀",
+        "晶圆翘曲"
+      ],
+      "technical_value": "堆叠前的超薄晶圆容易翘曲。评估清洗设备时，可把搬送成功率、药液反渗与清洗后良率放在同一组测试中。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "申报材料披露，客户原始数据未公开"
+    },
+    {
+      "id": "20270101-3",
+      "title": "韩媒称三星与 TechWing 完成封装存储器测试分选机组装",
+      "category": "精密自动化与半导体装备",
+      "source": "The Elec",
+      "source_type": "行业媒体",
+      "published_at": "2026-12-29",
+      "event_time": "组装完成日期未披露；拟于 2027 年 1 至 2 月演示",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67522",
+      "summary": "报道指新机改进温控与自动化，计划先做内部验证，再到三星温阳基地演示。",
+      "keywords": [
+        "存储测试",
+        "测试分选机",
+        "温控"
+      ],
+      "technical_value": "评估测试分选机时，温度稳定时间和自动上下料节拍共同决定有效吞吐量。此次披露仍在验证前期。",
+      "relevance_score": 4,
+      "confidence": "中",
+      "status": "媒体报道，尚待厂商确认"
+    },
+    {
+      "id": "20270101-4",
+      "title": "阿里云在美国弗吉尼亚地域列出 Qwen3.7 文本向量模型",
+      "category": "AI 大模型与 Agent",
+      "source": "阿里云百炼",
+      "source_type": "官方产品文档",
+      "published_at": "2026-12-31",
+      "event_time": "2026-12-31 地域更新",
+      "url": "https://www.alibabacloud.com/help/zh/model-studio/newly-released-models",
+      "summary": "弗吉尼亚地域新增 qwen3.7-text-embedding，支持在 256 至 2560 维之间选择文档列出的输出规格。此次更新针对地域可用性。",
+      "keywords": [
+        "文本向量",
+        "RAG",
+        "地域部署"
+      ],
+      "technical_value": "部署设备手册检索时，可在同一组故障问句上比较不同维度的召回率、索引体积与响应时间，再决定向量配置。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "官方文档"
+    },
+    {
+      "id": "20270101-5",
+      "title": "Vadzo 验证 Falcon-521CRH 多相机外部同步",
+      "category": "运动控制与机器视觉",
+      "source": "Vadzo Imaging，经 Newswire 发布",
+      "source_type": "企业新闻稿",
+      "published_at": "2026-12-31",
+      "event_time": "验证完成，具体试验日期未披露",
+      "url": "https://www.newswire.com/newsroom/en/electronics-and-engineering/vadzo-imaging-validates-falcon-521crh-external-camera-synchronization-for-mul-1567704",
+      "summary": "厂商宣布已在 Falcon-521CRH 上验证外部同步，可用于需要多视角同时采样的视觉系统。",
+      "keywords": [
+        "机器视觉",
+        "外触发",
+        "多相机"
+      ],
+      "technical_value": "运动工件上，两台相机曝光时间差会转化为空间误差。选型时可用实际线速和允许偏差推导同步容差，再测曝光偏移与抖动。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "厂商验证"
+    },
+    {
+      "id": "20270101-6",
+      "title": "摩尔线程展示从仿真训练到端侧部署的机器人开发流程",
+      "category": "工业软件与智能制造",
+      "source": "北京市科学技术委员会、中关村科技园区管理委员会网站",
+      "source_type": "政府网站报道",
+      "published_at": "2026-12-30",
+      "event_time": "2026-12-29 发布活动",
+      "url": "https://kw.beijing.gov.cn/xwdt/kcyx/xwdtyqqy/202612/t20261230_5028373.html",
+      "summary": "MT LambdaX 将仿真、训练和部署串联起来。报道以 Anchor 1 为例，训练侧使用 S5000，边缘部署侧使用 E300。",
+      "keywords": [
+        "设备仿真",
+        "机器人",
+        "边缘部署"
+      ],
+      "technical_value": "可据此设计仿真回放与端侧推理的对照测试。厂商展示之外，实际工站还需测量节拍、轨迹偏差及异常恢复表现。",
+      "relevance_score": 4,
+      "confidence": "高",
+      "status": "公开活动报道"
+    },
+    {
+      "id": "20270101-7",
+      "title": "华为徐直军预计 2026 年销售收入超过一万亿元",
+      "category": "科技界动态",
+      "source": "华为",
+      "source_type": "公司管理层致辞",
+      "published_at": "2026-12-30",
+      "event_time": "2026 年度经营预估；致辞展望 2027 年",
+      "url": "https://www.huawei.com/cn/special-release/new-year-message-2027",
+      "summary": "徐直军在新年致辞中给出年度营收预估，并称昇腾 950 系列已开始规模服务互联网企业和模型公司。",
+      "keywords": [
+        "华为",
+        "昇腾",
+        "经营预估"
+      ],
+      "technical_value": "这为跟踪训练与推理基础设施的客户采用提供了线索。年度营收是公司整体预估，不能据此推算昇腾收入或出货量。",
+      "relevance_score": 3,
+      "confidence": "高",
+      "status": "管理层预估"
+    },
+    {
+      "id": "20270101-8",
+      "title": "专题选读｜用两类光学传感器测出六自由度振动台的寄生运动",
+      "category": "精密制造与装备论文",
+      "source": "Applied Sciences",
+      "source_type": "期刊论文",
+      "published_at": "2026-12-09",
+      "event_time": "2026-12-09 在线发表；试验日期未披露",
+      "url": "https://www.mdpi.com/2076-3417/16/24/12224",
+      "summary": "三个激光多普勒测振仪测视线方向位移，三个二维位置敏感探测器记录光斑位置。作者用含安装误差补偿的线性模型解算平台六自由度位姿。",
+      "keywords": [
+        "六自由度",
+        "振动",
+        "光学计量"
+      ],
+      "technical_value": "对精密工件台做扫频验收时，可同步记录指令轴、横向轴及角位移，用独立参考区分结构共振与测量误差。",
+      "relevance_score": 5,
+      "confidence": "高",
+      "status": "专题选读",
+      "authors": [
+        "Meiyi Zhu",
+        "Ying Zhang",
+        "De-Zhi Zheng",
+        "Shuai Wang"
+      ],
+      "journal": "Applied Sciences 16(24), 12224",
+      "doi": "10.3390/app162412224",
+      "paper_title": "Dual-Source Heterogeneous Metrology Architecture for Wideband 6-DOF Dynamic Pose Evaluation",
+      "core_technology": "三个激光多普勒测振仪测视线方向位移，三个二维位置敏感探测器记录光斑位置。作者用含安装误差补偿的线性模型解算平台六自由度位姿。",
+      "author_view": "作者认为，视线位移与平面光斑位置互补，有助于区分测量串扰与台体自身的摇摆模态。",
+      "experimental_evidence": "在受测振动台上，主要工作频带（高于 20 Hz）的频率识别相对误差在 0.15% 以内，绝对跟踪偏差在 12.7 μm 以内；20 Hz 共振处观察到约 11.8% 至 21.2% 的跨轴耦合。",
+      "limitations": "结果来自特定台体。作者将独立外部基准验证和闭环补偿列为后续工作。"
+    }
+  ]
+}
